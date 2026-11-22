@@ -4,7 +4,7 @@
 # Category: Audio, Tool
 
 Name: fmit
-Version: 1.2.14
+Version: 1.4.7
 Release: 1%{?dist}
 Summary: Free Music Instrument Tuner
 URL: https://github.com/gillesdegottex/fmit
@@ -17,12 +17,14 @@ Distribution: Audinux
 Source0: https://github.com/gillesdegottex/fmit/archive/refs/tags/v%{version}.tar.gz#/%{name}-%{version}.tar.gz
 
 BuildRequires: gcc gcc-c++
-BuildRequires: itstool
+BuildRequires: git
 BuildRequires: gettext
-BuildRequires: qt5-qtbase-devel
-BuildRequires: qt5-qtbase-gui
-BuildRequires: qt5-qtsvg-devel
-BuildRequires: qt5-qtmultimedia-devel
+BuildRequires: itstool
+BuildRequires: qt6-qtbase-devel
+BuildRequires: qt6-qtdeclarative-devel
+BuildRequires: qt6-qttools-devel
+BuildRequires: qt6-qtmultimedia-devel
+BuildRequires: qt6-qtsvg-devel
 BuildRequires: alsa-lib-devel
 BuildRequires: pkgconfig(jack)
 BuildRequires: libsndfile-devel
@@ -42,7 +44,7 @@ the interface can also be very simple.
 
 %build
 
-%qmake_qt5 fmit.pro
+%qmake_qt6 fmit.pro
 %make_build
 
 %install
@@ -84,9 +86,11 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/*.desktop
 %{_metainfodir}/*
 %{_datadir}/applications/*
 %{_datadir}/icons/hicolor/scalable/apps/*
-%{_datadir}/fmit/
 %{_datadir}/fmit/scales/*
 
 %changelog
+* Sun Nov 22 2026 Yann Collette <ycollette.nospam@free.fr> - 1.4.7-1
+- update to 1.4.7-1
+
 * Sat Aug 13 2022 Yann Collette <ycollette.nospam@free.fr> - 1.2.14-1
 - Initial spec file
