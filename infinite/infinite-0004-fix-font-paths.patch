@@ -1,0 +1,36 @@
+From f4560f3a52f596ca24ae0d691ec0df165a50ef78 Mon Sep 17 00:00:00 2001
+From: Yann Collette <yc@example.com>
+Date: Sun, 22 Nov 2026 20:33:53 +0100
+Subject: [PATCH] fix font paths
+
+---
+ src/app/Startup.cpp | 8 +++-----
+ 1 file changed, 3 insertions(+), 5 deletions(-)
+
+diff --git a/src/app/Startup.cpp b/src/app/Startup.cpp
+index 7989708..5996e5a 100644
+--- a/src/app/Startup.cpp
++++ b/src/app/Startup.cpp
+@@ -87,16 +87,14 @@ void MergePlatformFallbackFonts(ImGuiIO& io, float bakedPx, bool ja)
+    addFamily("Noto Sans Symbols");
+    addFamily("Noto Sans Symbols 2");
+    addFamily("DejaVu Sans");
+-   addPath("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf");
+-   addPath("/usr/share/fonts/TTF/DejaVuSans.ttf");
++   addPath("/usr/share/fonts/dejavu-sans-fonts/DejaVuSans.ttf");
+    if (ja)
+       addFamily("Noto Sans CJK JP");
+    addFamily("Noto Sans CJK SC");
+    addFamily("Noto Sans CJK JP");
+    addFamily("WenQuanYi Zen Hei");
+-   addPath("/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc");
+-   addPath("/usr/share/fonts/noto-cjk/NotoSansCJK-Regular.ttc");
+-   addPath("/usr/share/fonts/truetype/wqy/wqy-zenhei.ttc");
++   addPath("/usr/share/fonts/google-noto-sans-cjk-fonts/NotoSansCJK-Regular.ttc");
++   addPath("/usr/share/fonts/wqy-zenhei-fonts/wqy-zenhei.ttc");
+ #endif
+ 
+    for (const std::string& p : paths)
+-- 
+2.56.1
+

@@ -5,7 +5,7 @@
 # Screenshot: infinite.png
 
 Name: infinite
-Version: 1.2.0
+Version: 2.0.0
 Release: 4%{?dist}
 Summary: Infinite is a node-based audiovisual workstation — real-time GPU video compositing, procedural 3D geometry, modular synths, DSP, and VST3 plugin hosting
 License: MIT
@@ -16,7 +16,7 @@ Vendor:       Audinux
 Distribution: Audinux
 
 # Usage: ./infinite-source.sh <TAG>
-#        ./infinite-source.sh v1.2.0
+#        ./infinite-source.sh v2.0.0
 
 Source0: Infinite.tar.gz
 Source1: https://github.com/n1m21n/Infinite/releases/download/v%{version}/Field_Language_Manual.pdf
@@ -26,6 +26,7 @@ Source4: infinite-source.sh
 Patch0: infinite-0001-devendor.patch
 Patch1: infinite-0002-add-missing-cstdint-header.patch
 Patch2: infinite-0003-put-resources-in-share-directory.patch
+Patch3: infinite-0004-fix-font-paths.patch
 
 BuildRequires: gcc gcc-c++
 BuildRequires: cmake
@@ -45,6 +46,9 @@ BuildRequires: libglvnd-devel
 BuildRequires: desktop-file-utils
 
 Requires: rsms-inter-fonts
+Requires: wqy-zenhei-fonts
+Requires: google-noto-sans-cjk-fonts
+Requires: dejavu-sans-fonts
 Requires: kdialog
 
 %description
@@ -84,9 +88,10 @@ install -m 755 %{__cmake_builddir}/_deps/onnxruntime_linux-src/runtimes/linux-ar
 # Install bundle
 install -m 755 -d %{buildroot}/%{_datadir}/infinite/fonts/
 install -m 644 ./external/fonts/Inter/*.ttf %{buildroot}/%{_datadir}/infinite/fonts/
+install -m 644 ./external/fonts/GeistMono/*.ttf %{buildroot}/%{_datadir}/infinite/fonts/
+install -m 644 ./external/fonts/Noto/*.otf %{buildroot}/%{_datadir}/infinite/fonts/
 
 install -m 755 -d %{buildroot}/%{_datadir}/infinite/icons/
-install -m 644 ./external/icons/Lucide/lucide.ttf %{buildroot}/%{_datadir}/infinite/icons/
 install -m 644 ./external/icons/Infinite/infinite-glyphs.ttf %{buildroot}/%{_datadir}/infinite/icons/
 install -m 644 ./assets/icon_1024.png %{buildroot}/%{_datadir}/infinite/icons/
 
@@ -105,8 +110,14 @@ cp -ra ./resources/lang/* %{buildroot}/%{_datadir}/infinite/lang/
 install -m 755 -d %{buildroot}/%{_datadir}/infinite/drumkits/
 cp -ra ./assets/drumkits/* %{buildroot}/%{_datadir}/infinite/drumkits/
 
+install -m 755 -d %{buildroot}/%{_datadir}/infinite/plugin/
+cp -ra ./assets/plugin/* %{buildroot}/%{_datadir}/infinite/plugin/
+
 install -m 755 -d %{buildroot}/%{_datadir}/infinite/templates/
 cp -ra ./assets/templates/* %{buildroot}/%{_datadir}/infinite/templates/
+
+install -m 755 -d %{buildroot}/%{_datadir}/infinite/starter-profile/
+cp -ra ./resources/starter-profile/* %{buildroot}/%{_datadir}/infinite/starter-profile/
 
 # Install PDf
 install -m 755 -d %{buildroot}/%{_datadir}/infinite/docs/
@@ -149,14 +160,20 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}.desktop
 %{_datadir}/infinite/icons/*.png
 %{_datadir}/infinite/icons/*.ttf
 %{_datadir}/infinite/fonts/*.ttf
+%{_datadir}/infinite/fonts/*.otf
 %{_datadir}/infinite/examples/*
 %{_datadir}/infinite/models/*
 %{_datadir}/infinite/docs/*
 %{_datadir}/infinite/lang/*
 %{_datadir}/infinite/templates/*
 %{_datadir}/infinite/drumkits/*
+%{_datadir}/infinite/plugin/*
+%{_datadir}/infinite/starter-profile/*
 
 %changelog
+* Sun Nov 22 2026 Yann Collette <ycollette.nospam@free.fr> - 2.0.0-4
+- update to 2.0.0-4
+
 * Mon Nov 09 2026 Yann Collette <ycollette.nospam@free.fr> - 1.2.0-4
 - update to 1.2.0-4
 
