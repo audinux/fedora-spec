@@ -4,7 +4,7 @@
 # Category: Audio, Effect, Tool
 
 Name: dsp4guitar
-Version: 1.1
+Version: 1.2
 Release: 1%{?dist}
 Summary: Multi-Effect for guitar
 License: MIT
@@ -15,7 +15,7 @@ Vendor:       Audinux
 Distribution: Audinux
 
 # Usage: ./dsp4guitar-source.sh <TAG>
-#        ./dsp4guitar-source.sh 1.1
+#        ./dsp4guitar-source.sh 1.2
 
 Source0: DSP4Guitar.tar.gz
 Source1: dsp4guitar-source.sh
@@ -123,5 +123,8 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}.desktop
 %{_libdir}/vst3/*
 
 %changelog
+* Wed Nov 18 2026 Yann Collette <ycollette.nospam@free.fr> - 1.2-1
+- update to 1.2-1
+
 * Fri May 15 2026 Yann Collette <ycollette.nospam@free.fr> - 1.1-1
 - Initial spec file
