@@ -1,10 +1,10 @@
 # Status: active
-# Tag: Jack, Alsa, Distortion
-# Type: Plugin, Standalone, VST3
-# Category: Effect
+# Tag: Editor, Audio, MIDI, Sequencer
+# Type: Standalone
+# Category: DAW, MIDI
 
 Name: lynx-share
-Version: 0.1.29
+Version: 0.1.30
 Release: 1%{?dist}
 Summary: Lightweight open-source DAW with the FL Studio workflow: Channel Rack, Piano Roll, Playlist, Mixer and .flp import
 License: AGPL-3.0-or-later
@@ -35,7 +35,11 @@ BuildRequires: libcurl-devel
 BuildRequires: alsa-lib-devel
 BuildRequires: pkgconfig(jack)
 BuildRequires: gtk3-devel
+BuildRequires: onnxruntime-devel
 BuildRequires: desktop-file-utils
+
+Requires: open-sans-fonts
+Requires: onnxruntime
 
 %description
 Lightweight open-source DAW with the FL Studio workflow: Channel Rack, Piano Roll, Playlist, Mixer and .flp import.
@@ -46,6 +50,9 @@ Lightweight open-source DAW with the FL Studio workflow: Channel Rack, Piano Rol
 # Remove the use of static libs
 sed -i -e "/-static-libgcc/d" CMakeLists.txt
 
+# Use system ONNXRuntime
+sed -i -e "s|third_party/onnxruntime|/usr/include/onnxruntime|g" CMakeLists.txt
+
 %build
 
 %cmake
@@ -55,6 +62,13 @@ sed -i -e "/-static-libgcc/d" CMakeLists.txt
 
 install -m 755 -d %{buildroot}%{_bindir}/
 cp -ra %{__cmake_builddir}/LYNX_artefacts/LYNX %{buildroot}/%{_bindir}/
+
+# Install examples
+install -m 755 -d %{buildroot}/%{_datadir}/%{name}/examples/
+install -m 644 resources/examples/* %{buildroot}/%{_datadir}/%{name}/examples/
+
+install -m 755 -d %{buildroot}/%{_datadir}/%{name}/controllers/
+install -m 644 resources/controllers/* %{buildroot}/%{_datadir}/%{name}/controllers/
 
 # Install icon
 install -m 755 -d %{buildroot}/%{_datadir}/pixmaps/
@@ -88,8 +102,13 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/lynx.desktop
 %{_metainfodir}/*
 %{_datadir}/mime/applications/*
 %{_datadir}/applications/*
+/%{_datadir}/%{name}/examples/*
+/%{_datadir}/%{name}/controllers/*
 
 %changelog
+* Sun Nov 15 2026 Yann Collette <ycollette.nospam@free.fr> - 0.1.30-1
+- update to 0.1.30-1
+
 * Sun Nov 15 2026 Yann Collette <ycollette.nospam@free.fr> - 0.1.29-1
 - update to 0.1.29-1
 
