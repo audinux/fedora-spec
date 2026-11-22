@@ -7,15 +7,15 @@
 %define use_static_rtaudio 0
 
 # Global variables for github repository
-%global commit0 f5844762cccd44caed2109c4f0d91654434d1aab
-%global gittag0 2.0.0
+%global commit0 117388aa50a09e26f433384786e064d1db3f3825
+%global gittag0 2.1.0
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-Liminal_Intent
-Version: 2.0.0
+Version: 2.1.0
 Release: 2%{?dist}
 Summary: Liminal_Intent plugin for Rack
 License: GPL-2.0-or-later
@@ -154,5 +154,5 @@ cp -r Liminal_Intent_plugin/dist/Liminal_Intent/* %{buildroot}%{_libexecdir}/Rac
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.0.0-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.1.0-1
 - initial specfile

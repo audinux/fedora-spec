@@ -7,15 +7,15 @@
 %define use_static_rtaudio 0
 
 # Global variables for github repository
-%global commit0 4ac8a064a38b8f5ac215cf79c59c172cd348b989
-%global gittag0 2.0.0
+%global commit0 d61877cf11ed917aecaca5c73caab0b0d7b084d8
+%global gittag0 2.1.0
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-HemiolaAudio
-Version: 2.0.0
+Version: 2.1.0
 Release: 2%{?dist}
 Summary: HemiolaAudio plugin for Rack
 License: GPL-2.0-or-later
@@ -154,5 +154,5 @@ cp -r HemiolaAudio_plugin/dist/HemiolaAudio/* %{buildroot}%{_libexecdir}/Rack2/p
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.0.0-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.1.0-1
 - initial specfile
