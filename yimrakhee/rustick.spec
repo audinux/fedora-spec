@@ -7,7 +7,7 @@
 %global debug_package %{nil}
 
 Name: rustick
-Version: 0.3.3
+Version: 0.4.1
 Release: 1%{?dist}
 Summary: Rusty DrumGizmo is a modern Rust port of the acclaimed DrumGizmo acoustic drum sampler
 License: GPL-3.0-or-later
@@ -93,13 +93,13 @@ cargo build --release
 %install
 
 install -m 755 -d %{buildroot}%{_libdir}/vst3/rustick.vst3/Contents/%{_target}/
-cp -ra target/release/librustydrumgizmo.so %{buildroot}/%{_libdir}/vst3/rustick.vst3/Contents/%{_target}/
+cp -ra target/release/librustick.so %{buildroot}/%{_libdir}/vst3/rustick.vst3/Contents/%{_target}/
 
 install -m 755 -d %{buildroot}%{_libdir}/clap/
-cp -ra target/release/librustydrumgizmo.so %{buildroot}/%{_libdir}/clap/rustick.clap
+cp -ra target/release/librustick.so %{buildroot}/%{_libdir}/clap/rustick.clap
 
 install -m 755 -d %{buildroot}%{_bindir}/
-install -m 755 target/release/rustydrumgizmo %{buildroot}%{_bindir}/
+install -m 755 target/release/rustick %{buildroot}%{_bindir}/
 
 %files
 %{_bindir}/*
@@ -115,6 +115,9 @@ install -m 755 target/release/rustydrumgizmo %{buildroot}%{_bindir}/
 %{_libdir}/clap/*
 
 %changelog
+* Sun Nov 22 2026 Yann Collette <ycollette.nospam@free.fr> - 0.4.1-2
+- update to 0.4.1-2
+
 * Mon Jul 20 2026 Yann Collette <ycollette.nospam@free.fr> - 0.3.3-2
 - update to 0.3.3-2 - rename from rustydrumgizmo to rustick
 
