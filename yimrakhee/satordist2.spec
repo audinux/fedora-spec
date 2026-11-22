@@ -6,7 +6,7 @@
 %global debug_package %{nil}
 
 Name: satordist2
-Version: 0.6.5
+Version: 0.9.0
 Release: 1%{?dist}
 Summary: SatorDist is a high-performance saturation and distortion LV2 plugin
 License: GPL-3.0-or-later
@@ -125,5 +125,8 @@ cp -ra target/release/satordist2 %{buildroot}/%{_bindir}/
 %{_libdir}/clap/*
 
 %changelog
+* Wed Nov 18 2026 Yann Collette <ycollette.nospam@free.fr> - 0.9.0-1
+- update to 0.9.0-1
+
 * Mon Jul 06 2026 Yann Collette <ycollette.nospam@free.fr> - 0.6.3-1
 - Initial spec file
