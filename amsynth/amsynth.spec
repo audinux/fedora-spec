@@ -5,7 +5,7 @@
 
 Summary: Software Synthesizer
 Name: amsynth
-Version: 2.0.0
+Version: 2.0.1
 Release: 3%{?dist}
 License: GPL-2.0-or-later
 URL: https://github.com/amsynth/amsynth
@@ -15,7 +15,7 @@ Vendor:       Audinux
 Distribution: Audinux
 
 # Usage: ./amsynth-source.sh <TAG>
-#        ./amsynth-source.sh release-2.0.0
+#        ./amsynth-source.sh release-2.0.1
 
 Source0: amsynth.tar.gz
 Source1: amsynth-source.sh
@@ -126,6 +126,9 @@ appstream-util validate-relax --nonet %{buildroot}%{_datadir}/appdata/%{name}.ap
 %{_datadir}/appdata/vst-%{name}-plugin.metainfo.xml
 
 %changelog
+* Sun Nov 22 2026 Yann Collette <ycollette dot nospam at free.fr> 2.0.1-3
+- update to 2.0.1-3
+
 * Sat Jul 11 2026 Yann Collette <ycollette dot nospam at free.fr> 2.0.0-3
 - update to 2.0.0-3
 
