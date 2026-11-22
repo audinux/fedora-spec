@@ -4,7 +4,7 @@
 # Category: Audio, Effect
 
 Name: noise-repellent
-Version: 0.4.1
+Version: 0.4.2
 Release: 6%{?dist}
 Summary: A lv2 plug-in for broadband noise reduction.
 License: GPL-2.0-or-later
@@ -93,10 +93,10 @@ LV2 version of %{name}
 %install
 
 install -m 755 -d %{buildroot}%{_libdir}/vst3/
-cp -ra %{__cmake_builddir}/NoiseRepellent_artefacts/VST3/*  %{buildroot}/%{_libdir}/vst3/
+cp -ra %{__cmake_builddir}/NoiseRepellent_artefacts/VST3/* %{buildroot}/%{_libdir}/vst3/
 
 install -m 755 -d %{buildroot}%{_libdir}/lv2/
-cp -ra %{__cmake_builddir}/NoiseRepellent_artefacts/LV2/*  %{buildroot}/%{_libdir}/lv2/
+cp -ra %{__cmake_builddir}/NoiseRepellent_artefacts/LV2/* %{buildroot}/%{_libdir}/lv2/
 
 %files -n license-%{name}
 %doc README.md
@@ -109,6 +109,9 @@ cp -ra %{__cmake_builddir}/NoiseRepellent_artefacts/LV2/*  %{buildroot}/%{_libdi
 %{_libdir}/vst3/*
 
 %changelog
+* Tue Nov 17 2026 Yann Collette <ycollette.nospam@free.fr> - 0.4.2-6
+- update to 0.4.2-6
+
 * Mon Sep 21 2026 Yann Collette <ycollette.nospam@free.fr> - 0.4.1-6
 - update to 0.4.1-6
 
