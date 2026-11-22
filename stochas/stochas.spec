@@ -4,7 +4,7 @@
 # Category: DAW, Sequencer
 
 Name: stochas
-Version: 1.3.13
+Version: 1.4.0
 Release: 5%{?dist}
 Summary: A VST3 MIDI sequencer
 License: GPL-3.0-only
@@ -15,7 +15,7 @@ Vendor:       Audinux
 Distribution: Audinux
 
 # To get the sources:
-# ./source-stochas.sh v1.3.13
+# ./source-stochas.sh v1.4.0
 
 Source0: stochas.tar.gz
 Source1: source-stochas.sh
@@ -94,6 +94,9 @@ install -m 644 -p %{__cmake_builddir}/stochas_artefacts/Standalone/Stochas %{bui
 %{_libdir}/clap/*
 
 %changelog
+* Sun Nov 22 2026 Yann Collette <ycollette.nospam@free.fr> - 1.4.0-5
+- update to 1.4.0-5
+
 * Tue Sep 30 2025 Yann Collette <ycollette.nospam@free.fr> - 1.3.13-5
 - update to 1.3.13-5 - remove unused dep
 
