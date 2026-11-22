@@ -765,10 +765,10 @@ https://git.laborejo.org/lss/argodejo
 https://gitlab.xiph.org/xiph/postfish
 https://git.open-music-kontrollers.ch/lv2/mephisto.lv2
 https://git.open-music-kontrollers.ch/lv2/tracker.lv2
-https://git.savannah.gnu.org/git/solfege
-https://git.savannah.gnu.org/git/traverso
-https://git.savannah.nongnu.org/git/dino
-https://git.savannah.nongnu.org/git/getfem
+https://git.savannah.gnu.org/git/solfege.git
+https://git.savannah.gnu.org/git/traverso.git
+https://git.savannah.nongnu.org/git/dino.git
+https://git.savannah.nongnu.org/git/getfem.git
 https://git.s-ol.nu/vcvmods
 https://github.com/zrythm/libaudec
 https://github.com/zrythm/ZLFO
