@@ -519,6 +519,8 @@
 | oxo_synth2                               | https://github.com/chab/oxo_synth2                                                                                                                          |
 | Betong-VSTi                              | https://github.com/phunkshunz/Betong-VSTi                                                                                                                   |
 | Maermel                                  | https://github.com/bjoernbojahr/Maermel                                                                                                                     |
+| sapf                                     | https://github.com/lfnoise/sapf                                                                                                                             |
+| kabelsalat                               | https://github.com/ssalentin/kabelsalat                                                                                                                     |
 
 Check the following URL:
 - https://github.com/jmantra/LogicalArdour
@@ -535,6 +537,13 @@ Check the following URL:
 - https://github.com/CoconutAudio
 - https://github.com/FreeMixer
 - https://github.com/odoare
+
+Circuit simulator:
+- https://github.com/amirsafiallah/falstad-circuit-simulator
+- https://github.com/lantertronics/guitar-amplification-and-effects
+
+Extras:
+- https://github.com/lantertronics/b700ish
 
 Add dead package:
 - gmixer
