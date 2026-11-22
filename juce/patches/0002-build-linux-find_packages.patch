@@ -1,17 +1,17 @@
-From d1c8297faab92ff894dac26fb1e74b7cf8fb1f2e Mon Sep 17 00:00:00 2001
-From: Yann Collette <ycollette.nospam@free.fr>
-Date: Mon, 15 Sep 2025 22:10:32 +0200
-Subject: [PATCH] build
+From c3dd36fa4de0782ccbf6dba3a171dd1b2c22881b Mon Sep 17 00:00:00 2001
+From: Yann Collette <yc@example.com>
+Date: Sun, 22 Nov 2026 21:13:25 +0100
+Subject: [PATCH] pkgconfig
 
 ---
  extras/Build/CMake/JUCEModuleSupport.cmake | 23 ++++++++++++++++++++++
  1 file changed, 23 insertions(+)
 
 diff --git a/extras/Build/CMake/JUCEModuleSupport.cmake b/extras/Build/CMake/JUCEModuleSupport.cmake
-index 03378a2..13f88b4 100644
+index e3adde0..401f4fd 100644
 --- a/extras/Build/CMake/JUCEModuleSupport.cmake
 +++ b/extras/Build/CMake/JUCEModuleSupport.cmake
-@@ -388,6 +388,29 @@ function(_juce_create_pkgconfig_target name)
+@@ -372,6 +372,29 @@ function(_juce_create_pkgconfig_target name)
          return()
      endif()
  
@@ -42,5 +42,5 @@ index 03378a2..13f88b4 100644
      pkg_check_modules(${name} ${JUCE_ARG_UNPARSED_ARGUMENTS})
  
 -- 
-2.51.0
+2.56.1
 

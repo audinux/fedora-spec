@@ -4,7 +4,7 @@
 # Category: Audio, Programming, Graphic
 
 Name: JUCE
-Version: 9.0.5
+Version: 9.0.6
 Release: 10%{?dist}
 Summary: JUCE Framework
 URL: https://github.com/juce-framework/JUCE
@@ -110,6 +110,9 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/*.desktop
 %{_libexecdir}/juce/juceaide
 
 %changelog
+* Sun Nov 22 2026 Yann Collette <ycollette.nospam@free.fr> - 9.0.6-10
+- update to 9.0.6-10
+
 * Mon Nov 02 2026 Yann Collette <ycollette.nospam@free.fr> - 9.0.5-10
 - update to 9.0.5-10
 
