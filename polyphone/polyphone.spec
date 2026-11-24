@@ -4,7 +4,7 @@
 # Category: Audio, Tool
 
 Name: polyphone
-Version: 2.6.0
+Version: 2.7.3
 Release: 4%{?dist}
 Summary: Sound font editor
 URL: https://www.polyphone.io
@@ -17,6 +17,7 @@ Distribution: Audinux
 Source0: https://github.com/davy7125/polyphone/archive/refs/tags/%{version}.tar.gz#/%{name}-%{version}.tar.gz
 
 BuildRequires: gcc gcc-c++
+BuildRequires: cmake
 BuildRequires: qt6-qtbase-devel
 BuildRequires: qt6-qtbase-gui
 BuildRequires: qt6-qtsvg-devel
@@ -26,6 +27,7 @@ BuildRequires: pkgconfig(jack)
 BuildRequires: portaudio-devel
 BuildRequires: libsndfile-devel
 BuildRequires: rtmidi-devel
+BuildRequires: rtaudio-devel
 BuildRequires: stk-devel
 BuildRequires: libvorbis-devel
 BuildRequires: libogg-devel
@@ -63,33 +65,20 @@ Main features:
 %prep
 %autosetup -n %{name}-%{version}
 
-sed -i -e "s/-std=c++17 -O3 -msse2/-std=c++17 -O3/g" sources/polyphone.pro
-
 %build
 
 cd sources
 
-%qmake_qt6 "DEFINES+=USE_LOCAL_RTMIDI USE_LOCAL_QCUSTOMPLOT" polyphone.pro
-%make_build
+%cmake
+%cmake_build
 
 %install
 
-install -m 755 -d %{buildroot}/%{_bindir}/
-install -m 755 sources/bin/polyphone %{buildroot}%{_bindir}/
+cd sources
 
-install -m 755 -d %{buildroot}/%{_datadir}/applications/
-install -m 644 packaging/io.polyphone.polyphone.desktop %{buildroot}%{_datadir}/applications/
+%cmake_install
 
-install -m 755 -d %{buildroot}/%{_datadir}/mime/packages/
-install -m 644 packaging/%{name}.xml %{buildroot}%{_datadir}/mime/packages/%{name}.xml
-
-install -m 755 -d %{buildroot}/%{_datadir}/icons/hicolor/128x128/apps/
-install -m 644 packaging/polyphone.png %{buildroot}/%{_datadir}/icons/hicolor/128x128/apps/%{name}.png
-
-install -m 755 -d %{buildroot}/%{_mandir}/
-cp -ra packaging/man/* %{buildroot}/%{_mandir}/
-
-cp sources/readme.md sources/readme_source.md
+cp readme.md readme_source.md
 
 desktop-file-install --vendor '' \
         --add-category=X-Drumming \
@@ -113,8 +102,12 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/*.desktop
 %{_datadir}/mime/packages/%{name}.xml
 %{_datadir}/icons/hicolor/*
 %{_mandir}/*
+%{_datadir}/metainfo/*
 
 %changelog
+* Mon Nov 23 2026 Yann Collette <ycollette.nospam@free.fr> - 2.7.3-4
+- update to 2.7.3-4
+
 * Fri May 15 2026 Yann Collette <ycollette.nospam@free.fr> - 2.6.0-4
 - update to 2.6.0-4
 
