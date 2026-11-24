@@ -3,8 +3,10 @@
 # Type: Standalone
 # Category: DAW, MIDI
 
+%define _lto_cflags %{nil}
+
 Name: lynx-share
-Version: 0.1.30
+Version: 0.1.31
 Release: 1%{?dist}
 Summary: Lightweight open-source DAW with the FL Studio workflow: Channel Rack, Piano Roll, Playlist, Mixer and .flp import
 License: AGPL-3.0-or-later
@@ -64,8 +66,8 @@ install -m 755 -d %{buildroot}%{_bindir}/
 cp -ra %{__cmake_builddir}/LYNX_artefacts/LYNX %{buildroot}/%{_bindir}/
 
 # Install examples
-install -m 755 -d %{buildroot}/%{_datadir}/%{name}/examples/
-install -m 644 resources/examples/* %{buildroot}/%{_datadir}/%{name}/examples/
+install -m 755 -d %{buildroot}/%{_datadir}/%{name}/demos/
+install -m 644 resources/demos/* %{buildroot}/%{_datadir}/%{name}/demos/
 
 install -m 755 -d %{buildroot}/%{_datadir}/%{name}/controllers/
 install -m 644 resources/controllers/* %{buildroot}/%{_datadir}/%{name}/controllers/
@@ -102,10 +104,13 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/lynx.desktop
 %{_metainfodir}/*
 %{_datadir}/mime/applications/*
 %{_datadir}/applications/*
-/%{_datadir}/%{name}/examples/*
+/%{_datadir}/%{name}/demos/*
 /%{_datadir}/%{name}/controllers/*
 
 %changelog
+* Mon Nov 23 2026 Yann Collette <ycollette.nospam@free.fr> - 0.1.31-1
+- update to 0.1.31-1
+
 * Sun Nov 15 2026 Yann Collette <ycollette.nospam@free.fr> - 0.1.30-1
 - update to 0.1.30-1
 
