@@ -3,11 +3,11 @@
 # Type: Plugin, VST
 # Category: Audio, Effect
 
-%global commit0 143a86df3642881e0be4bf827815050721063b41
+%global commit0 9ee15bc3f2d6461bdf2d7830c4544c71f300c341
 
 Name: airwindows
 Version: 0.0.1
-Release: 122%{?dist}
+Release: 123%{?dist}
 Summary: A huge set of VST2 plugins
 License: MIT
 URL: https://github.com/airwindows/airwindows
@@ -71,6 +71,9 @@ install -m 755 %{__cmake_builddir}/*.so %{buildroot}/%{_libdir}/vst/
 %{_libdir}/*
 
 %changelog
+* Mon Nov 23 2026 Yann Collette <ycollette.nospam@free.fr> - 0.0.1-123
+- update to 9ee15bc3f2d6461bdf2d7830c4544c71f300c341
+
 * Mon Nov 16 2026 Yann Collette <ycollette.nospam@free.fr> - 0.0.1-122
 - update to 143a86df3642881e0be4bf827815050721063b41
 
