@@ -520,7 +520,10 @@
 | Betong-VSTi                              | https://github.com/phunkshunz/Betong-VSTi                                                                                                                   |
 | Maermel                                  | https://github.com/bjoernbojahr/Maermel                                                                                                                     |
 | sapf                                     | https://github.com/lfnoise/sapf                                                                                                                             |
-| kabelsalat                               | https://github.com/ssalentin/kabelsalat                                                                                                                     |
+| DSP-Ports-JSFX                           | https://github.com/chmaha/DSP-Ports-JSFX                                                                                                                    |
+| NeoOrgan                                 | https://github.com/mtyas/NeoOrgan                                                                                                                           |
+| device                                   | https://github.com/devicedaw/device                                                                                                                         |
+| beatcrafter                              | https://github.com/innermost47/beatcrafter                                                                                                                  |
 
 Check the following URL:
 - https://github.com/jmantra/LogicalArdour
