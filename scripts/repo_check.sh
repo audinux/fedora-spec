@@ -1226,7 +1226,10 @@ https://github.com/Ka1-S/LYNX-SHARE
 https://github.com/ycollet/sstv-rust
 https://github.com/odoare/Mango
 https://github.com/MrGilfy/leggio
-https://github.com/robw-nl/QJams"
+https://github.com/robw-nl/QJams
+https://github.com/atomikfactory/atomik-rack
+https://github.com/ssalentin/kabelsalat
+https://github.com/innermost47/grm-guitar-vst"
 
 # Missing repositories:
 # https://github.com/smbolton/stretchplayer (source on ycollet)
