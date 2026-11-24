@@ -7,7 +7,7 @@
 %global debug_package %{nil}
 
 Name: bytebeat
-Version: 1.2.1
+Version: 1.3.0
 Release: 2%{?dist}
 Summary: Bytebeat player in Rust with a collection of many formulas from around the internet.
 License: MIT
@@ -95,11 +95,11 @@ EOF
 
 desktop-file-install                         \
   --delete-original                          \
-  --dir=%{buildroot}%{_datadir}/applications \
+  --dir=%{buildroot}/%{_datadir}/applications \
   %{buildroot}/%{_datadir}/applications/%{name}.desktop
 
 %check
-desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}.desktop
+desktop-file-validate %{buildroot}/%{_datadir}/applications/%{name}.desktop
 
 %files
 %doc README.md DOCUMENTATION.md
@@ -110,6 +110,12 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}.desktop
 %{_datadir}/bytebeat/data/*
 
 %changelog
+* Tue Nov 24 2026 Yann Collette <ycollette.nospam@free.fr> - 1.3.0-2
+- update to 1.3.0-2
+
+* Mon Nov 23 2026 Yann Collette <ycollette.nospam@free.fr> - 1.2.2-2
+- update to 1.2.2-2
+
 * Thu Nov 05 2026 Yann Collette <ycollette.nospam@free.fr> - 1.2.1-2
 - update to 1.2.1-2 - add missing dependency
 
