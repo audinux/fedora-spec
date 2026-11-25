@@ -6,11 +6,11 @@
 
 %global debug_package %{nil}
 
-%global commit0 8ba5a75ddf0d7f705d447796a8eda631a0e97a6f
+%global commit0 12cd0cb12c5c554c8886ae23871fedaea29a2b9a
 
 Name: hydra-rust
 Version: 0.0.1
-Release: 24%{?dist}
+Release: 25%{?dist}
 Summary: Prototype of hydra remade in Rust
 License: AGPL-3.0-or-later
 URL: https://github.com/sova-org/hydra-rust
@@ -107,7 +107,7 @@ rustup-init -y --no-modify-path --default-toolchain nightly-aarch64-unknown-linu
 %endif
 source cargo/env
 
-cargo build --release --features webcam,audio,image_url,midi,video,stream,osc
+cargo build --release --features javascript,webcam,jack,image_url,midi,osc,video,stream
 
 cargo xtask bundle hydra-plugin --release
 
@@ -143,6 +143,9 @@ tar xvfz %{SOURCE2}
 %{_libdir}/clap/*
 
 %changelog
+* Wed Nov 25 2026 Yann Collette <ycollette.nospam@free.fr> - 0.0.1-25
+- update to 0.0.1-25 - update to last master
+
 * Thu Nov 12 2026 Yann Collette <ycollette.nospam@free.fr> - 0.0.1-24
 - update to 0.0.1-24 - update to last master
 
