@@ -3,11 +3,12 @@
 # Type: Plugin, VST3, CLAP, LV2
 # Category: Audio, Effect
 
-%global commit0 4ded9cca19e238f32e411c93525a6f9927e10c49
+%global commit0 f2cce9145bcf15dc4520692f2d275b9aabb52d97
 
 Name: airwin2rack
-Version: 2.12.0
-Release: 3%{?dist}
+Version: 1.0.0
+Epoch: 1
+Release: 1%{?dist}
 Summary: Airwindows, Consolidated into a single Library, Rack Plugin and DAW Plugin
 License: MIT
 URL: https://github.com/baconpaul/airwin2rack
@@ -109,6 +110,9 @@ cp -rav %{__cmake_builddir}/src-juce/airwin-consolidated_artefacts/Standalone/* 
 %{_libdir}/lv2/*
 
 %changelog
+* Tue Nov 24 2026 Yann Collette <ycollette.nospam@free.fr> - 1:1.0.0-1
+- update to 1:1.0.0-1 - update to f2cce9145bcf15dc4520692f2d275b9aabb52d97
+
 * Mon May 25 2026 Yann Collette <ycollette.nospam@free.fr> - 2.12.0-3
 - update to 2.12.0-3 - update to 4ded9cca19e238f32e411c93525a6f9927e10c49
 
