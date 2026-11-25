@@ -5,7 +5,7 @@
 
 Name: context-free
 Summary: Context Free is a program that generates images from written instructions called a grammar.
-Version: 3.5.0
+Version: 3.5.1
 Release: 1%{?dist}
 License: GPL-2.0-or-later
 URL: https://github.com/MtnViewJohn/context-free
@@ -62,6 +62,9 @@ cp -ra input/* %{buildroot}/%{_datadir}/%{name}/examples/
 %{_datadir}/*
 
 %changelog
+* Tue Nov 24 2026 Yann Collette <ycollette dot nospam at free.fr> 3.5.1-1
+- update to 3.5.1-1
+
 * Sat Oct 31 2026 Yann Collette <ycollette dot nospam at free.fr> 3.5.0-1
 - update to 3.5.0-1
 
