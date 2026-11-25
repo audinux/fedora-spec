@@ -7,15 +7,15 @@
 %define use_static_rtaudio 0
 
 # Global variables for github repository
-%global commit0 761b9c036dd55a6b70ccf22acb4788a63d6ca602
-%global gittag0 2.0.11
+%global commit0 7401a300a1f673f1ded126ae1efd85b954507c90
+%global gittag0 2.1.1
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-Tessera
-Version: 2.0.11
+Version: 2.1.1
 Release: 2%{?dist}
 Summary: Tessera plugin for Rack
 License: GPL-2.0-or-later
@@ -154,5 +154,5 @@ cp -r Tessera_plugin/dist/Tessera/* %{buildroot}%{_libexecdir}/Rack2/plugins/Tes
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.0.11-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.1.1-1
 - initial specfile
