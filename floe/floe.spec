@@ -7,7 +7,7 @@
 %global zig_version 0.14.0
 
 Name: floe
-Version: 2.0.5
+Version: 2.0.7
 Release: 2%{?dist}
 Summary: Sample library platform with a simple, powerful interface
 License: GPL-3.0-or-later
@@ -81,7 +81,6 @@ git commit -m "init"
 %set_build_flags
 
 zig-bin/zig build install -Dbuild-mode=production
-# zig-bin/zig build release
 
 %install
 
@@ -89,7 +88,6 @@ install -m 755 -d %{buildroot}/%{_libdir}/vst3/
 install -m 755 -d %{buildroot}/%{_libdir}/clap/
 cp -vfr zig-out/.vst3/* %{buildroot}/%{_libdir}/vst3/
 cp -vfr zig-out/.clap/* %{buildroot}/%{_libdir}/clap/
-
 
 %files -n license-%{name}
 %doc readme.md 
@@ -102,6 +100,12 @@ cp -vfr zig-out/.clap/* %{buildroot}/%{_libdir}/clap/
 %{_libdir}/clap/*
 
 %changelog
+* Wed Nov 25 2026 Yann Collette <ycollette.nospam@free.fr> - 2.0.7-2
+- update to 2.0.7-2
+
+* Wed Nov 25 2026 Yann Collette <ycollette.nospam@free.fr> - 2.0.6-2
+- update to 2.0.6-2
+
 * Sun Nov 08 2026 Yann Collette <ycollette.nospam@free.fr> - 2.0.5-2
 - update to 2.0.5-2
 
