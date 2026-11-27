@@ -4,9 +4,9 @@
 # Category: Synthesizer
 
 Summary: Software Synthesizer
-Name: amsynth
+Name: amsynth-mao
 Version: 2.0.1
-Release: 3%{?dist}
+Release: 1%{?dist}
 License: GPL-2.0-or-later
 URL: https://github.com/amsynth/amsynth
 ExclusiveArch: x86_64 aarch64
@@ -38,42 +38,51 @@ BuildRequires: gettext-devel
 BuildRequires: desktop-file-utils
 BuildRequires: libappstream-glib
 
-Requires: license-amsynth
+# This package is intentionally named amsynth-mao (instead of amsynth) so it
+# never shadows/conflicts with Fedora's own amsynth/amsynth-data/lv2-amsynth-plugin
+# packages during a normal `dnf upgrade` (see audinux/fedora-spec#100).
+Requires: license-amsynth-mao
+Conflicts: amsynth
+Conflicts: amsynth-data
+Conflicts: lv2-amsynth-plugin
 
 %description
 amSynth is a software synthesizer, taking inspiration from the
 original synths and latest digital ones, while keeping an intuitive
 interface.
 
-%package -n license-amsynth
+%package -n license-amsynth-mao
 Summary: License and documentations for %{name}
 
-%description -n license-amsynth
-License and documentations for %{amsynth}
+%description -n license-amsynth-mao
+License and documentations for %{name}
 
-%package -n lv2-amsynth
+%package -n lv2-amsynth-mao
 Summary: amsynth lv2 plugin
-Requires: license-amsynth
+Requires: license-amsynth-mao
+Conflicts: lv2-amsynth-plugin
 
-%description -n lv2-amsynth
+%description -n lv2-amsynth-mao
 Amsynth LV2 plugin
 
-%package -n vst-amsynth
+%package -n vst-amsynth-mao
 Summary: amsynth vst plugin
-Requires: license-amsynth
+Requires: license-amsynth-mao
+Conflicts: vst-amsynth-plugin
 
-%description -n vst-amsynth
+%description -n vst-amsynth-mao
 Amsynth VST plugin
 
-%package -n dssi-amsynth
+%package -n dssi-amsynth-mao
 Summary: amsynth DSSI plugin
-Requires: license-amsynth
+Requires: license-amsynth-mao
+Conflicts: dssi-amsynth-plugin
 
-%description -n dssi-amsynth
+%description -n dssi-amsynth-mao
 Amsynth DSSI plugin
 
 %prep
-%autosetup -n %{name}
+%autosetup -n amsynth
 
 %build
 
@@ -91,17 +100,17 @@ desktop-file-install                         \
   --add-category="Audio;AudioVideo"	     \
   --delete-original                          \
   --dir=%{buildroot}%{_datadir}/applications \
-  %{buildroot}/%{_datadir}/applications/%{name}.desktop
+  %{buildroot}/%{_datadir}/applications/amsynth.desktop
 
 %check
-desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}.desktop
-appstream-util validate-relax --nonet %{buildroot}%{_datadir}/appdata/%{name}.appdata.xml
+desktop-file-validate %{buildroot}%{_datadir}/applications/amsynth.desktop
+appstream-util validate-relax --nonet %{buildroot}%{_datadir}/appdata/amsynth.appdata.xml
 
 %files
 %{_bindir}/amsynth
 %dir %{_datadir}/amsynth/
-%{_datadir}/appdata/%{name}.appdata.xml
-%{_datadir}/applications/*%{name}.desktop
+%{_datadir}/appdata/amsynth.appdata.xml
+%{_datadir}/applications/*amsynth.desktop
 %{_datadir}/icons/hicolor/48x48/apps/amsynth.png
 %{_datadir}/icons/hicolor/scalable/apps/amsynth.svg
 %{_datadir}/locale/*
@@ -109,23 +118,28 @@ appstream-util validate-relax --nonet %{buildroot}%{_datadir}/appdata/%{name}.ap
 %{_datadir}/amsynth/banks/*
 %{_datadir}/amsynth/skins/*
 
-%files -n license-amsynth
+%files -n license-amsynth-mao
 %doc AUTHORS CHANGELOG.md README.md CONTRIBUTING.md
 %license COPYING
 
-%files -n dssi-amsynth
+%files -n dssi-amsynth-mao
 %{_libdir}/dssi/*
-%{_datadir}/appdata/dssi-%{name}-plugin.metainfo.xml
+%{_datadir}/appdata/dssi-amsynth-plugin.metainfo.xml
 
-%files -n lv2-amsynth
+%files -n lv2-amsynth-mao
 %{_libdir}/lv2/*
-%{_datadir}/appdata/lv2-%{name}-plugin.metainfo.xml
+%{_datadir}/appdata/lv2-amsynth-plugin.metainfo.xml
 
-%files -n vst-amsynth
+%files -n vst-amsynth-mao
 %{_libdir}/vst/*
-%{_datadir}/appdata/vst-%{name}-plugin.metainfo.xml
+%{_datadir}/appdata/vst-amsynth-plugin.metainfo.xml
 
 %changelog
+* Thu Nov 26 2026 Yann Collette <ycollette dot nospam at free.fr> 2.0.1-1
+- rename package to amsynth-mao to avoid conflicting with Fedora's own
+  amsynth/amsynth-data/lv2-amsynth-plugin packages during dnf upgrades
+  (fixes audinux/fedora-spec#100)
+
 * Sun Nov 22 2026 Yann Collette <ycollette dot nospam at free.fr> 2.0.1-3
 - update to 2.0.1-3
 
