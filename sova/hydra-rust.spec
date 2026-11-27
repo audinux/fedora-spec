@@ -6,11 +6,11 @@
 
 %global debug_package %{nil}
 
-%global commit0 12cd0cb12c5c554c8886ae23871fedaea29a2b9a
+%global commit0 45b2017cf8dea37e56da68926089c97662626d81
 
 Name: hydra-rust
 Version: 0.0.1
-Release: 25%{?dist}
+Release: 26%{?dist}
 Summary: Prototype of hydra remade in Rust
 License: AGPL-3.0-or-later
 URL: https://github.com/sova-org/hydra-rust
@@ -107,7 +107,7 @@ rustup-init -y --no-modify-path --default-toolchain nightly-aarch64-unknown-linu
 %endif
 source cargo/env
 
-cargo build --release --features javascript,webcam,jack,image_url,midi,osc,video,stream
+cargo build --release --features all
 
 cargo xtask bundle hydra-plugin --release
 
@@ -123,9 +123,13 @@ install -m 755 -d %{buildroot}/%{_libdir}/clap/
 cp -ra target/bundled/Hydra.clap %{buildroot}/%{_libdir}/clap/
 
 install -m 755 -d %{buildroot}/%{_datadir}/%{name}/
-cd %{buildroot}/%{_datadir}/%{name}/
+pushd %{buildroot}/%{_datadir}/%{name}/
 tar xvfz %{SOURCE1}
 tar xvfz %{SOURCE2}
+popd
+
+install -m 755 -d %{buildroot}/%{_datadir}/%{name}/examples/
+cp -ra examples/* %{buildroot}/%{_datadir}/%{name}/examples/
 
 %files -n license-%{name}
 %doc README.md CHANGELOG.md SPEC.md DOCUMENTATION.md
@@ -135,6 +139,7 @@ tar xvfz %{SOURCE2}
 %{_bindir}/*
 %{_datadir}/%{name}/hydra-examples/*
 %{_datadir}/%{name}/hydra-sketches/*
+%{_datadir}/%{name}/examples/*
 
 %files -n vst3-%{name}
 %{_libdir}/vst3/*
@@ -143,6 +148,9 @@ tar xvfz %{SOURCE2}
 %{_libdir}/clap/*
 
 %changelog
+* Thu Nov 26 2026 Yann Collette <ycollette.nospam@free.fr> - 0.0.1-26
+- update to 0.0.1-26 - update to last master
+
 * Wed Nov 25 2026 Yann Collette <ycollette.nospam@free.fr> - 0.0.1-25
 - update to 0.0.1-25 - update to last master
 
