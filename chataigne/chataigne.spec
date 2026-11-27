@@ -4,7 +4,7 @@
 # Category: Audio, DAW, Sequencer
 
 Name: chataigne
-Version: 1.10.4
+Version: 1.10.5
 Release: 1%{?dist}
 Summary: Artist-friendly Modular Machine for Art and Technology
 License: GPL-3.0-only
@@ -15,7 +15,7 @@ Vendor:       Audinux
 Distribution: Audinux
 
 # To get the sources, use:
-# $ ./source-chataigne.sh 1.10.4
+# $ ./source-chataigne.sh 1.10.5
 
 Source0: Chataigne.tar.gz
 Source1: JUCE.tar.gz
@@ -55,6 +55,7 @@ BuildRequires: bluez-libs-devel
 BuildRequires: SDL2-devel
 BuildRequires: libusb1-devel
 BuildRequires: webkit2gtk4.1-devel
+BuildRequires: mpv-devel
 BuildRequires: chrpath
 BuildRequires: desktop-file-utils
 
@@ -119,6 +120,12 @@ chrpath --delete %{buildroot}%{_bindir}/Chataigne
 %{_datadir}/applications/*
 
 %changelog
+* Thu Nov 26 2026 Yann Collette <ycollette.nospam@free.fr> - 1.10.5-1
+- Update to 1.10.5-1
+
+* Sun Sep 13 2026 Yann Collette <ycollette.nospam@free.fr> - 1.10.4-1
+- Update to 1.10.4-1
+
 * Sun Sep 13 2026 Yann Collette <ycollette.nospam@free.fr> - 1.10.4-1
 - Update to 1.10.4-1
 
