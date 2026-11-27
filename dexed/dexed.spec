@@ -4,7 +4,7 @@
 # Category: Synthesizer
 
 Name: dexed
-Version: 1.1.0
+Version: 1.1.1
 Release: 4%{?dist}
 Summary: DX7 FM multi plaform/multi format plugin
 License: GPL-3.0-or-later
@@ -15,7 +15,7 @@ Vendor:       Audinux
 Distribution: Audinux
 
 # Usage: ./dexed-source.sh <TAG>
-#        ./dexed-source.sh v1.1.0
+#        ./dexed-source.sh v1.1.1
 
 Source0: dexed.tar.gz
 Source1: dexed-icon-250.png
@@ -142,6 +142,9 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}.desktop
 %{_libdir}/clap/*
 
 %changelog
+* Fri Nov 27 2026 Yann Collette <ycollette.nospam@free.fr> - 1.1.1-4
+- update to 1.1.1-4
+
 * Sat Oct 31 2026 Yann Collette <ycollette.nospam@free.fr> - 1.1.0-4
 - update to 1.1.0-4
 
