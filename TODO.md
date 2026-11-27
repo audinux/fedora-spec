@@ -524,6 +524,8 @@
 | NeoOrgan                                 | https://github.com/mtyas/NeoOrgan                                                                                                                           |
 | device                                   | https://github.com/devicedaw/device                                                                                                                         |
 | beatcrafter                              | https://github.com/innermost47/beatcrafter                                                                                                                  |
+| textura                                  | https://github.com/leonardoMirabal/textura                                                                                                                  |
+| frodhes                                  | https://github.com/leonardoMirabal/frodhes                                                                                                                  |
 
 Check the following URL:
 - https://github.com/jmantra/LogicalArdour
