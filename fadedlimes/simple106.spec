@@ -4,7 +4,7 @@
 # Category: Synthesizer
 
 Name: simple106
-Version: 1.1.2
+Version: 1.1.5
 Release: 1%{?dist}
 Summary: Custom Virtual Analogue Synthesizer
 License: MIT
@@ -89,5 +89,8 @@ cp -vfr %{__cmake_builddir}/Simple106_artefacts/VST3/* %{buildroot}/%{_libdir}/v
 %{_libdir}/vst3/*
 
 %changelog
+* Fri Nov 27 2026 Yann Collette <ycollette.nospam@free.fr> - 1.1.5-1
+- update to 1.1.5-1
+
 * Sun Sep 06 2026 Yann Collette <ycollette.nospam@free.fr> - 1.1.2-1
 - Initial spec file
