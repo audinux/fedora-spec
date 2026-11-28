@@ -7,15 +7,15 @@
 %define use_static_rtaudio 0
 
 # Global variables for github repository
-%global commit0 a3bca69358ed844c3ef6831d6a39c1a4f3284ec9
-%global gittag0 2.0.4
+%global commit0 58a5059eb43415e244be3d419e7d0020ae799f04
+%global gittag0 2.1.0
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-RareBreeds_Orbits
-Version: 2.0.4
+Version: 2.1.0
 Release: 2%{?dist}
 Summary: RareBreeds_Orbits plugin for Rack
 License: GPL-2.0-or-later
@@ -154,5 +154,5 @@ cp -r RareBreeds_Orbits_plugin/dist/RareBreeds_Orbits/* %{buildroot}%{_libexecdi
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.0.4-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.1.0-1
 - initial specfile

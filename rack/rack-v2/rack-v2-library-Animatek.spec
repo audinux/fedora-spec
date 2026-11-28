@@ -7,15 +7,15 @@
 %define use_static_rtaudio 0
 
 # Global variables for github repository
-%global commit0 1aac3116e0186631e2646bee7f682e7d75bc5660
-%global gittag0 2.5.10
+%global commit0 1ed37253c5409e1668077b6a0e5c62472c3b661c
+%global gittag0 2.5.11
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-Animatek
-Version: 2.5.10
+Version: 2.5.11
 Release: 2%{?dist}
 Summary: Animatek plugin for Rack
 License: GPL-2.0-or-later
@@ -154,5 +154,5 @@ cp -r Animatek_plugin/dist/Animatek/* %{buildroot}%{_libexecdir}/Rack2/plugins/A
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.5.10-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.5.11-1
 - initial specfile
