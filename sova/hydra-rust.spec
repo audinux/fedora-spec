@@ -6,11 +6,11 @@
 
 %global debug_package %{nil}
 
-%global commit0 45b2017cf8dea37e56da68926089c97662626d81
+%global commit0 6eafe89219710bcbff425335e655397dc402f3be
 
 Name: hydra-rust
 Version: 0.0.1
-Release: 26%{?dist}
+Release: 27%{?dist}
 Summary: Prototype of hydra remade in Rust
 License: AGPL-3.0-or-later
 URL: https://github.com/sova-org/hydra-rust
@@ -148,6 +148,9 @@ cp -ra examples/* %{buildroot}/%{_datadir}/%{name}/examples/
 %{_libdir}/clap/*
 
 %changelog
+* Fri Nov 27 2026 Yann Collette <ycollette.nospam@free.fr> - 0.0.1-27
+- update to 0.0.1-27 - update to last master
+
 * Thu Nov 26 2026 Yann Collette <ycollette.nospam@free.fr> - 0.0.1-26
 - update to 0.0.1-26 - update to last master
 
