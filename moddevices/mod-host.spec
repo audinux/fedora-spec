@@ -26,6 +26,7 @@
 
 Name: mod-host
 Version: 0.10.6.%{shortcommit0}
+Epoch: 1
 Release: 14%{?dist}
 License: GPL-3.0-or-later
 Summary: LV2 host for Jack controllable via socket or command line
@@ -165,6 +166,9 @@ install -D -m 644 %{SOURCE3} %{buildroot}%{_sysusersdir}/%{name}.conf
 %{_datadir}/mod-host/
 
 %changelog
+* Sun Nov 29 2026 Yann Collette <ycollette.nospam@free.fr> - 1:0.10.6-3
+- update to 1:0.10.6-3 - force epoch
+
 * Sat Nov 14 2026 Pau Aliagas <linuxnow@gmail.com> - 0.10.6-14
 - the socket and feedback ports listen on 127.0.0.1 unless -b (--bind-address)
   or MOD_DEVICE_HOST_BIND_ADDRESS names another address; -b 0.0.0.0 is every
