@@ -526,6 +526,9 @@
 | beatcrafter                              | https://github.com/innermost47/beatcrafter                                                                                                                  |
 | textura                                  | https://github.com/leonardoMirabal/textura                                                                                                                  |
 | frodhes                                  | https://github.com/leonardoMirabal/frodhes                                                                                                                  |
+| grm-monolith                             | https://github.com/innermost47/grm-monolith                                                                                                                 |
+| grm-hand-pan                             | https://github.com/innermost47/grm-hand-pan                                                                                                                 |
+| torqwave                                 | https://github.com/BobClawblaw/torqwave                                                                                                                     |
 
 Check the following URL:
 - https://github.com/jmantra/LogicalArdour
