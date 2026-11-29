@@ -5,7 +5,7 @@
 # Screenshot: csoundqt.png
 
 Name: qutecsound
-Version: 7.4.7
+Version: 7.4.8
 Release: 3%{?dist}
 Summary: A csound file editor
 URL: https://github.com/CsoundQt/CsoundQt
@@ -16,7 +16,7 @@ Vendor:       Audinux
 Distribution: Audinux
 
 # Usage: ./csoundqt-source.sh <TAG>
-#        ./csoundqt-source.sh v7.4.7
+#        ./csoundqt-source.sh v7.4.8
 
 Source0: CsoundQt.tar.gz
 Source1: csoundqt-source.sh
@@ -27,6 +27,7 @@ BuildRequires: csound7-devel
 BuildRequires: qt6-qtbase-devel
 BuildRequires: qt6-linguist
 BuildRequires: qt6-qtdeclarative-devel
+BuildRequires: qt6-qtsvg-devel
 BuildRequires: alsa-lib-devel
 BuildRequires: libsndfile-devel
 BuildRequires: desktop-file-utils
@@ -85,6 +86,9 @@ desktop-file-install --vendor '' \
 %{_datadir}/icons/hicolor/scalable/apps/*
 
 %changelog
+* Sun Nov 29 2026 Yann Collette <ycollette.nospam@free.fr> - 7.4.8-3
+- update to 7.4.8-3
+
 * Mon Nov 16 2026 Yann Collette <ycollette.nospam@free.fr> - 7.4.7-3
 - update to 7.4.7-3
 
