@@ -6,7 +6,7 @@
 %global debug_package %{nil}
 
 Name: kabelsalat
-Version: 0.3.1
+Version: 0.4.0
 Release: 1%{?dist}
 Summary: Live audio/MIDI wiring, alive — an AUM-style plugin host for Linux with animated cables
 License: MIT
@@ -108,5 +108,8 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}.desktop
 %{_datadir}/%{name}/instruments/*
 
 %changelog
+* Sun Nov 29 2026 Yann Collette <ycollette.nospam@free.fr> - 0.4.0-1
+- update to 0.4.0-1
+
 * Mon Nov 23 2026 Yann Collette <ycollette.nospam@free.fr> - 0.3.1-1
 - Initial spec file
