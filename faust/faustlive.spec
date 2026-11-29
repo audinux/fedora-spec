@@ -4,7 +4,7 @@
 # Category: Tool
 
 Name: faustlive
-Version: 2.5.21
+Version: 2.5.22
 Release: 2%{?dist}
 Summary: The swiss knife for Faust development
 License: GPL-2.0-or-later
@@ -15,8 +15,7 @@ Vendor:       Audinux
 Distribution: Audinux
 
 # to get source:
-# ./faustlive-source.sh 2.5.21
-# ./faustlive-source.sh master
+# ./faustlive-source.sh 2.5.22
 
 Source0: faustlive.tar.gz
 Source1: faustlive-source.sh
@@ -111,6 +110,9 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/FaustLive.desktop
 %{_datadir}/pixmaps/Faustlive.xpm
 
 %changelog
+* Sun Nov 29 2026 Yann Collette <ycollette.nospam@free.fr> - 2.5.22-2
+- update to 2.5.22-2
+
 * Fri Nov 06 2026 Yann Collette <ycollette.nospam@free.fr> - 2.5.21-2
 - update to 2.5.21-2
 
