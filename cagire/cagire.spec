@@ -6,7 +6,7 @@
 %global debug_package %{nil}
 
 Name: cagire
-Version: 0.2.6
+Version: 0.2.7
 Release: 1%{?dist}
 Summary: Forth music sequencer for live coding
 License: GPL-3.0-or-later
@@ -17,15 +17,15 @@ Vendor:       Audinux
 Distribution: Audinux
 
 # To build the source archive:
-# $ wget https://git.raphaelforment.fr/BuboBubo/Cagire/archive/v0.2.6.tar.gz#/cagire-0.2.6.tar.gz
-# $ tar xvfz cagire-0.2.6.tar.gz
+# $ wget https://git.raphaelforment.fr/BuboBubo/Cagire/archive/v0.2.7.tar.gz#/cagire-0.2.7.tar.gz
+# $ tar xvfz cagire-0.2.7.tar.gz
 # $ cd cagire
 # $ ../vendor-cargo.sh
 # $ echo "" >> .cargo/config.toml
 # $ cargo vendor >> .cargo/config.toml
-# $ rm cagire/Cagire-vendor.tar.xz
 # $ cd ..
-# $ tar cvfz cagire-0.2.6.tar.gz cagire
+# $ rm cagire/Cagire-vendor.tar.xz
+# $ tar cvfz cagire-0.2.7.tar.gz cagire
 # $ rm -rf cagire
 
 Source0: cagire-%{version}.tar.gz
@@ -93,6 +93,9 @@ install -m 755 target/release/cagire %{buildroot}/%{_bindir}/
 %{_bindir}/*
 
 %changelog
+* Sun Nov 29 2026 Yann Collette <ycollette.nospam@free.fr> - 0.2.7-1
+- update to 0.2.7-1
+
 * Tue Nov 10 2026 Yann Collette <ycollette.nospam@free.fr> - 0.2.6-1
 - update to 0.2.6-1
 
