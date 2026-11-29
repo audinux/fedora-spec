@@ -7,15 +7,15 @@
 %define use_static_rtaudio 0
 
 # Global variables for github repository
-%global commit0 adfcb96c77caebf4da8d0ddf76caf738aa67e094
-%global gittag0 2.7.10
+%global commit0 3526e03a7921f64a1410187c90166fd46b30fa3a
+%global gittag0 2.7.12
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-Bidoo
-Version: 2.7.10
+Version: 2.7.12
 Release: 2%{?dist}
 Summary: Bidoo plugin for Rack
 License: GPL-2.0-or-later
@@ -158,5 +158,5 @@ cp -r Bidoo_plugin/dist/Bidoo/* %{buildroot}%{_libexecdir}/Rack2/plugins/Bidoo/
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.7.10-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.7.12-1
 - initial specfile
