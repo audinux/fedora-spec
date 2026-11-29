@@ -4,11 +4,11 @@
 # Category: Audio, DAW
 # Screenshot: lmms.png
 
-%global commit0 caab0531476a42ecec8878292e75d2ef4f681e2c
+%global commit0 7b03cfacfe460abe79f98e245892b3a813860178
 
 Name: lmms-mao-weekly
 Version: 1.2.99
-Release: 57%{?dist}
+Release: 58%{?dist}
 Summary: Linux MultiMedia Studio - Weekly version
 URL: https://lmms.io
 ExclusiveArch: x86_64 aarch64
@@ -181,6 +181,9 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/lmms.desktop
 %exclude %{_includedir}/lmms
 
 %changelog
+* Sat Nov 28 2026 Yann Collette <ycollette.nospam@free.fr> - 1.2.99-58
+- update to 7b03cfacfe460abe79f98e245892b3a813860178
+
 * Mon Nov 23 2026 Yann Collette <ycollette.nospam@free.fr> - 1.2.99-57
 - update to caab0531476a42ecec8878292e75d2ef4f681e2c
 
