@@ -7,7 +7,7 @@
 %global debug_package %{nil}
 
 Name: soundcraft
-Version: 0.20.1
+Version: 0.21.0
 Release: 1%{?dist}
 Summary: An open-source, clean-room reimplementation of Avid Pro Tools in pure Rust
 License: MIT
@@ -125,6 +125,9 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/ai.storyteller.soundc
 %{_datadir}/metainfo/*
 
 %changelog
+* Sun Nov 29 2026 Yann Collette <ycollette.nospam@free.fr> - 0.21.0-1
+- update to 0.21.0-1
+
 * Thu Nov 12 2026 Yann Collette <ycollette.nospam@free.fr> - 0.20.1-1
 - update to 0.20.1-1
 
