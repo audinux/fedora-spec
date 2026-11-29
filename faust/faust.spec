@@ -4,7 +4,7 @@
 # Category: Audio, Programming
 
 Name: faust
-Version: 2.88.0
+Version: 2.95.5
 Release: 39%{?dist}
 Summary: Compiled language for real-time audio signal processing
 # Examples are BSD
@@ -17,7 +17,7 @@ Vendor:       Audinux
 Distribution: Audinux
 
 # to get source: ./faust-source.sh <TAG>
-#                ./faust-source.sh 2.88.0
+#                ./faust-source.sh 2.95.5
 
 Source0: faust.tar.gz
 Source1: faust-backends.cmake
@@ -35,7 +35,7 @@ BuildRequires: texlive-collection-basic
 BuildRequires: texlive-collection-fontsrecommended
 BuildRequires: texlive-mdwtools
 BuildRequires: libmicrohttpd-devel
-BuildRequires: llvm18-devel
+BuildRequires: llvm20-devel
 BuildRequires: zlib-ng-compat-devel
 
 %description
@@ -135,7 +135,7 @@ cp %{SOURCE1} build
 
 %set_build_flags
 
-export PATH=/usr/lib64/llvm18/bin:$PATH
+export PATH=/usr/lib64/llvm20/bin:$PATH
 
 cd build
 %cmake -DINCLUDE_DYNAMIC=ON \
@@ -213,6 +213,9 @@ done
 %{_datadir}/faust/*.lib
 
 %changelog
+* Sun Nov 29 2026 Yann Collette <ycollette.nospam@free.fr> - 2.95.5-39
+- update to 2.95.5-39
+
 * Thu Sep 10 2026 Yann Collette <ycollette.nospam@free.fr> - 2.88.0-39
 - update to 2.88.0-39
 
