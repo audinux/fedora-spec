@@ -3,10 +3,8 @@
 # Type: Plugin, Standalone, VST3
 # Category: Effect
 
-%global commit0 d0004db50c37e76e50c06d25ce31f19ed63d3895
-
 Name: mango
-Version: 0.2.0
+Version: 0.2.1
 Release: 1%{?dist}
 Summary: Modular sound glitcher / mangler
 License: AGPL-3.0-or-later
@@ -16,7 +14,7 @@ ExclusiveArch: x86_64 aarch64
 Vendor:       Audinux
 Distribution: Audinux
 
-Source0: https://github.com/odoare/Mango/archive/%{commit0}.tar.gz#/%{name}-%{version}.tar.gz
+Source0: https://github.com/odoare/Mango/archive/refs/tags/v%{version}.tar.gz#/%{name}-%{version}.tar.gz
 
 BuildRequires: gcc gcc-c++
 BuildRequires: cmake
@@ -77,7 +75,7 @@ Requires: license-%{name}
 CLAP version of %{name}
 
 %prep
-%autosetup -n Mango-%{commit0}
+%autosetup -n Mango-%{version}
 
 %build
 
@@ -137,5 +135,8 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}.desktop
 %{_libdir}/clap/*
 
 %changelog
+* Sun Nov 29 2026 Yann Collette <ycollette.nospam@free.fr> - 0.2.1-1
+- update to 0.2.1-1
+
 * Tue Nov 10 2026 Yann Collette <ycollette.nospam@free.fr> - 0.2.0-1
 - Initial spec file
