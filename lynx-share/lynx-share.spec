@@ -5,9 +5,17 @@
 
 %define _lto_cflags %{nil}
 
+# This is a JUCE "unity build" style project: the final link combines
+# ~190 object files (one of them a single ~37000-line translation unit)
+# plus several static libs with full debug info into one executable.
+# The default BFD linker takes hours to complete this link and gets
+# killed by the Copr build timeout. mold is dramatically faster for
+# large, debug-info-heavy C++ binaries, so use it for this package.
+%global __global_ldflags %{__global_ldflags} -fuse-ld=mold
+
 Name: lynx-share
 Version: 0.1.32
-Release: 1%{?dist}
+Release: 2%{?dist}
 Summary: Lightweight open-source DAW with the FL Studio workflow: Channel Rack, Piano Roll, Playlist, Mixer and .flp import
 License: AGPL-3.0-or-later
 URL: https://github.com/Ka1-S/LYNX-SHARE
@@ -39,6 +47,7 @@ BuildRequires: pkgconfig(jack)
 BuildRequires: gtk3-devel
 BuildRequires: onnxruntime-devel
 BuildRequires: desktop-file-utils
+BuildRequires: mold
 
 Requires: open-sans-fonts
 Requires: onnxruntime
@@ -108,6 +117,10 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/lynx.desktop
 /%{_datadir}/%{name}/controllers/*
 
 %changelog
+* Mon Nov 30 2026 Yann Collette <ycollette.nospam@free.fr> - 0.1.32-2
+- Use the mold linker (-fuse-ld=mold) to fix multi-hour final link step
+  timing out on Copr during the final executable link
+
 * Sun Nov 29 2026 Yann Collette <ycollette.nospam@free.fr> - 0.1.32-1
 - update to 0.1.32-1
 
