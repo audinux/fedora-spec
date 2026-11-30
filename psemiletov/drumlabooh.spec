@@ -5,7 +5,7 @@
 # Screenshot: drumlabooh.png
 
 Name: drumlabooh
-Version: 14.1.0
+Version: 14.2.0
 Release: 2%{?dist}
 Summary: LV2/VSTi drum machine that can use Hydrogen, SFZ, and other drumkit formats
 License: GPL-3.0-only
@@ -86,6 +86,9 @@ cp %{__cmake_builddir}/drumlabooh_artefacts/Standalone/* %{buildroot}/%{_bindir}
 %{_libdir}/vst3/*
 
 %changelog
+* Mon Nov 30 2026 Yann Collette <ycollette.nospam@free.fr> - 14.2.0-2
+- update to 14.2.0-2
+
 * Mon Nov 23 2026 Yann Collette <ycollette.nospam@free.fr> - 14.1.0-2
 - update to 14.1.0-2
 
