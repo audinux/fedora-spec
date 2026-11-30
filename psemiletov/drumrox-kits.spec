@@ -4,7 +4,7 @@
 # Category: Synthesizer, Sequencer
 
 Name: drumrox-kits
-Version: 7.0.0
+Version: 7.0.1
 Release: 7%{?dist}
 Summary: A set of drumrox drum kits
 License: GPL-3.0-or-later
@@ -472,6 +472,9 @@ cp -ra RITM/* %{buildroot}/%{_datadir}/drumrox-kits/RITM/
 %{_datadir}/drumrox-kits/RITM/*
 
 %changelog
+* Mon Nov 30 2026 Yann Collette <ycollette.nospam@free.fr> - 7.0.1-7
+- update to 7.0.1-7
+
 * Sun Nov 15 2026 Yann Collette <ycollette.nospam@free.fr> - 7.0.0-7
 - update to 7.0.0-7
 
