@@ -7,15 +7,15 @@
 %define use_static_rtaudio 0
 
 # Global variables for github repository
-%global commit0 aba5789425b03b1ad7df3316e0bd1f6b1695fa95
-%global gittag0 2.1.0
+%global commit0 eb2217fa0ab32bb7118f126330fce154f66ba930
+%global gittag0 2.2.0
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-Sparrows
-Version: 2.1.0
+Version: 2.2.0
 Release: 2%{?dist}
 Summary: Sparrows plugin for Rack
 License: GPL-2.0-or-later
@@ -62,7 +62,7 @@ BuildRequires: jq
 
 %description
 Sparrows plugin for Rack.
-16 step sequencer shiftable step timing
+A 16-step clock source with shiftable step timing. It generates its own clock (adjustable Tempo) or can be driven by an external clock, and outputs a trigger for each of the 16 steps. Step count is also CV-controllable.
 
 %prep
 %setup -n Rack
@@ -154,5 +154,5 @@ cp -r Sparrows_plugin/dist/Sparrows/* %{buildroot}%{_libexecdir}/Rack2/plugins/S
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.1.0-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.2.0-1
 - initial specfile

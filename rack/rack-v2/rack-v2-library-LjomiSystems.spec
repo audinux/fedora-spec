@@ -7,15 +7,15 @@
 %define use_static_rtaudio 0
 
 # Global variables for github repository
-%global commit0 bfa1986729bce0d278fde060086eba43e8649a3b
-%global gittag0 2.0.0
+%global commit0 c91624ec15bb9cf55079ec9cb13d36b4366412e7
+%global gittag0 2.1.0
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-LjomiSystems
-Version: 2.0.0
+Version: 2.1.0
 Release: 2%{?dist}
 Summary: LjomiSystems plugin for Rack
 License: GPL-2.0-or-later
@@ -154,5 +154,5 @@ cp -r LjomiSystems_plugin/dist/LjomiSystems/* %{buildroot}%{_libexecdir}/Rack2/p
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.0.0-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.1.0-1
 - initial specfile
