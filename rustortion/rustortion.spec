@@ -7,7 +7,7 @@
 %global debug_package %{nil}
 
 Name: rustortion
-Version: 0.3.0
+Version: 0.3.1
 Release: 1%{?dist}
 Summary: A low latency guitar amp simulator
 License: MIT
@@ -160,5 +160,8 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}.desktop
 %{_libdir}/clap/*
 
 %changelog
+* Mon Nov 30 2026 Yann Collette <ycollette.nospam@free.fr> - 0.3.1-1
+- update to 0.3.1-1
+
 * Tue Sep 15 2026 Yann Collette <ycollette.nospam@free.fr> - 0.3.0-1
 - Initial spec file
