@@ -4,7 +4,7 @@
 # Category: Synthesizer
 
 Name: fsvr
-Version: 0.8.4
+Version: 0.8.5
 Release: 1%{?dist}
 Summary: Software reconstruction of the 1998 Yamaha FS1R synthesizer
 License: GPL-3.0-or-later
@@ -138,7 +138,7 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}.desktop
 %{_datadir}/icons/hicolor/scalable/apps/*
 
 %files -n license-%{name}
-%doc README.md NOTICE.md STATUS.md docs/*
+%doc README.md NOTICE.md docs/*
 %license LICENSE
 %{_datadir}/%{name}/presets/*
 
@@ -155,6 +155,9 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}.desktop
 %{_libdir}/clap/*
 
 %changelog
+* Tue Dec 01 2026 Yann Collette <ycollette.nospam@free.fr> - 0.8.5-1
+- update to 0.8.5-1
+
 * Tue Oct 27 2026 Yann Collette <ycollette.nospam@free.fr> - 0.8.4-1
 - update to 0.8.4-1
 
