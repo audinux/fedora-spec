@@ -11,11 +11,11 @@
 # The default BFD linker takes hours to complete this link and gets
 # killed by the Copr build timeout. mold is dramatically faster for
 # large, debug-info-heavy C++ binaries, so use it for this package.
-%global __global_ldflags %{__global_ldflags} -fuse-ld=mold
+%global build_ldflags %{build_ldflags} -fuse-ld=mold
 
 Name: lynx-share
 Version: 0.1.32
-Release: 2%{?dist}
+Release: 3%{?dist}
 Summary: Lightweight open-source DAW with the FL Studio workflow: Channel Rack, Piano Roll, Playlist, Mixer and .flp import
 License: AGPL-3.0-or-later
 URL: https://github.com/Ka1-S/LYNX-SHARE
@@ -117,6 +117,11 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/lynx.desktop
 /%{_datadir}/%{name}/controllers/*
 
 %changelog
+* Tue Dec 01 2026 Yann Collette <ycollette.nospam@free.fr> - 0.1.32-3
+- Fix the mold linker override: %%__global_ldflags is not actually used
+  to build %%build_ldflags on current Fedora, so the previous -fuse-ld=mold
+  was never applied to the link. Override %%build_ldflags directly instead.
+
 * Mon Nov 30 2026 Yann Collette <ycollette.nospam@free.fr> - 0.1.32-2
 - Use the mold linker (-fuse-ld=mold) to fix multi-hour final link step
   timing out on Copr during the final executable link
