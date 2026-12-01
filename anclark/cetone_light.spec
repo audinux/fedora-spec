@@ -4,7 +4,7 @@
 # Category: Audio, Synthesizer
 
 Name: cetone-synth-light
-Version: 1.1.0
+Version: 1.2.0
 Release: 1%{?dist}
 Summary: Re-implementation of CetoneSynthLight, a light-weight synthesizer by René Jeschke
 URL: https://github.com/AnClark/CetoneSynthLight
@@ -14,7 +14,7 @@ License: GPL-3.0-or-later
 Vendor:       Audinux
 Distribution: Audinux
 
-# ./cetone-source.sh CetoneSynthLight v1.1.0
+# ./cetone-source.sh CetoneSynthLight v1.2.0
 
 Source0: CetoneSynthLight.tar.gz
 Source1: cetone-source.sh
@@ -106,6 +106,9 @@ cp -ra %{__cmake_builddir}/bin/cetone_synth_light.vst3 %{buildroot}%{_libdir}/vs
 %{_libdir}/clap/*
 
 %changelog
+* Tue Dec 01 2026 Yann Collette <ycollette.nospam@free.fr> - 1.2.0-1
+- update to 1.2.0-1
+
 * Wed Nov 11 2026 Yann Collette <ycollette.nospam@free.fr> - 1.1.0-1
 - update to 1.1.0-1
 
