@@ -7,15 +7,15 @@
 %define use_static_rtaudio 0
 
 # Global variables for github repository
-%global commit0 a65ade2b48adc940845b13d4016bedce2a71fdf2
-%global gittag0 2.26.0
+%global commit0 6f95a72d2766059c95b37cef9a4134a90b7a3ce4
+%global gittag0 2.27.1
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-SignalFunctionSet
-Version: 2.26.0
+Version: 2.27.1
 Release: 2%{?dist}
 Summary: SignalFunctionSet plugin for Rack
 License: GPL-2.0-or-later
@@ -154,5 +154,5 @@ cp -r SignalFunctionSet_plugin/dist/SignalFunctionSet/* %{buildroot}%{_libexecdi
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.26.0-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.27.1-1
 - initial specfile

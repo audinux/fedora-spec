@@ -7,15 +7,15 @@
 %define use_static_rtaudio 0
 
 # Global variables for github repository
-%global commit0 3411e56ebe000cb328883617be3f506c9e088282
-%global gittag0 2.12.6
+%global commit0 d5421433484aa05c39a7a82c98d038bbe205f273
+%global gittag0 2.13.2
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-STJ
-Version: 2.12.6
+Version: 2.13.2
 Release: 2%{?dist}
 Summary: STJ plugin for Rack
 License: GPL-2.0-or-later
@@ -62,7 +62,7 @@ BuildRequires: jq
 
 %description
 STJ plugin for Rack.
-Physically-modeled percussion voice: MATERIAL sweeps from an ebony balafon / marimba bar (wood) to a closed-pipe PVC tube hit (odd harmonics 1:3:5...). Six-mode modal resonator bank, jet flanger, overdrive/crunch, full per-knob CV, and a stereo external-audio processing bus.
+Physically-modeled percussion voice: MATERIAL sweeps from a balafon bar (wood) to a closed-pipe PVC tube hit (odd harmonics 1:3:5...). Six-mode modal resonator bank, jet flanger, overdrive/crunch, full per-knob CV, and a stereo external-audio processing bus.
 
 %prep
 %setup -n Rack
@@ -154,5 +154,5 @@ cp -r STJ_plugin/dist/STJ/* %{buildroot}%{_libexecdir}/Rack2/plugins/STJ/
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.12.6-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.13.2-1
 - initial specfile
