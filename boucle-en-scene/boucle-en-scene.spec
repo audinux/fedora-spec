@@ -13,13 +13,13 @@
 
 Name: boucle-en-scene
 Version: 0.6
-Release: 3%{?dist}
+Release: 4%{?dist}
 Summary: A MIDI and audio loop launcher, for live performance or practice
 License: GPL-3.0-or-later
 URL: https://boucle-en-scene.fr
 ExclusiveArch: x86_64 aarch64
 
-Source0: https://boucle-en-scene.fr/telechargements/BoucleEnScene-%{version}.DEV-2026-11-19-source.tar.gz
+Source0: https://boucle-en-scene.fr/telechargements/BoucleEnScene-%{version}.DEV-2026-11-26-source.tar.gz
 Patch0: boucle-en-scene-0001-fix-path.patch
 
 BuildRequires: gcc-c++
@@ -42,7 +42,7 @@ keyboard-based recording, a note editor, and a built-in synthesizer.
 It can be controlled via mouse, MIDI controller, computer keyboard, or a mobile phone app.
 
 %prep
-%autosetup -p1 -n BoucleEnScene-%{version}.DEV-2026-11-19-source
+%autosetup -p1 -n BoucleEnScene-%{version}.DEV-2026-11-26-source
 
 %build
 
@@ -101,6 +101,9 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}.desktop
 %{_datadir}/pixmaps/boucle-en-scene.ico
 
 %changelog
+* Tue Dec 01 2026 Yann Collette <ycollette.nospam@free.fr> - 0.6-4
+- update to 0.6-4
+
 * Tue Nov 24 2026 Yann Collette <ycollette.nospam@free.fr> - 0.6-3
 - update to 0.6-3
 
