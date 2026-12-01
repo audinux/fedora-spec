@@ -5,7 +5,7 @@
 
 Name: fsvr
 Version: 0.8.5
-Release: 1%{?dist}
+Release: 2%{?dist}
 Summary: Software reconstruction of the 1998 Yamaha FS1R synthesizer
 License: GPL-3.0-or-later
 URL: https://github.com/musicastudio/FSVR/
@@ -15,6 +15,18 @@ Vendor:       Audinux
 Distribution: Audinux
 
 Source0: https://github.com/musicastudio/FSVR/archive/refs/tags/v%{version}.tar.gz#/%{name}-%{version}.tar.gz
+
+# FSVR bundles the clap-wrapper submodule to build its VST3 plugin. By
+# default clap-wrapper downloads the VST3 SDK itself at CMake-configure
+# time via CPM, which intermittently fails on Copr with network errors.
+# Vendor the exact VST3 SDK version clap-wrapper pins (cmake/external/base_sdks.cmake)
+# as separate sources instead, so %build never needs network access.
+%global vst3sdk_ver 3.8.0_build_66
+Source1: https://github.com/steinbergmedia/vst3sdk/archive/v%{vst3sdk_ver}/vst3sdk-%{vst3sdk_ver}.tar.gz
+Source2: https://github.com/steinbergmedia/vst3_base/archive/v%{vst3sdk_ver}/vst3_base-%{vst3sdk_ver}.tar.gz
+Source3: https://github.com/steinbergmedia/vst3_cmake/archive/v%{vst3sdk_ver}/vst3_cmake-%{vst3sdk_ver}.tar.gz
+Source4: https://github.com/steinbergmedia/vst3_pluginterfaces/archive/v%{vst3sdk_ver}/vst3_pluginterfaces-%{vst3sdk_ver}.tar.gz
+Source5: https://github.com/steinbergmedia/vst3_public_sdk/archive/v%{vst3sdk_ver}/vst3_public_sdk-%{vst3sdk_ver}.tar.gz
 
 BuildRequires: gcc-c++
 BuildRequires: cmake
@@ -80,6 +92,15 @@ CLAP version of %{name}
 %prep
 %autosetup -n FSVR-%{version}
 
+# Assemble the vendored VST3 SDK so clap-wrapper finds it locally instead
+# of downloading it (see Source1-5 comment above).
+mkdir -p vst3sdk/base vst3sdk/cmake vst3sdk/pluginterfaces vst3sdk/public.sdk
+tar -xf %{SOURCE1} --strip-components=1 -C vst3sdk
+tar -xf %{SOURCE2} --strip-components=1 -C vst3sdk/base
+tar -xf %{SOURCE3} --strip-components=1 -C vst3sdk/cmake
+tar -xf %{SOURCE4} --strip-components=1 -C vst3sdk/pluginterfaces
+tar -xf %{SOURCE5} --strip-components=1 -C vst3sdk/public.sdk
+
 %build
 
 %set_build_flags
@@ -87,7 +108,7 @@ export CXXFLAGS=`echo $CXXFLAGS | sed -e "s/-Werror=format-security//g"`
 export CFLAGS=`echo $CFLAGS | sed -e "s/-Werror=format-security//g"`
 export LDFLAGS="`pkg-config --libs-only-L jack` $LDFLAGS"
 
-%cmake -DFSVR_BUILD_PLUGIN=ON
+%cmake -DFSVR_BUILD_PLUGIN=ON -DCLAP_WRAPPER_DOWNLOAD_DEPENDENCIES=OFF -DVST3_SDK_ROOT="%{_builddir}/FSVR-%{version}/vst3sdk"
 %cmake_build
 
 %install
@@ -155,6 +176,12 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}.desktop
 %{_libdir}/clap/*
 
 %changelog
+* Tue Dec 01 2026 Yann Collette <ycollette.nospam@free.fr> - 0.8.5-2
+- Vendor the VST3 SDK (pinned to the version bundled clap-wrapper expects)
+  instead of letting clap-wrapper download it via CPM at configure time;
+  this was causing intermittent build failures on Copr (network errors
+  reaching github.com during CMake configure)
+
 * Tue Dec 01 2026 Yann Collette <ycollette.nospam@free.fr> - 0.8.5-1
 - update to 0.8.5-1
 
