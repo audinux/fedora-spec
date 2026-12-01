@@ -4,14 +4,14 @@
 # Category: Audio, Effect
 
 Name: stompbox
-Version: 0.2.2
+Version: 0.3.0
 Release: 1%{?dist}
 Summary: Guitar amplification and effects pedalboard simulation
 License: GPL-3.0-or-later
 URL: https://github.com/mikeoliphant/stompbox
 
 # Usage: ./mikeoliphant-source.sh <project> <tag>
-#        ./mikeoliphant-source.sh stompbox v0.2.2
+#        ./mikeoliphant-source.sh stompbox v0.3.0
 
 Source0: stompbox.tar.gz
 Source1: mikeoliphant-source.sh
@@ -73,6 +73,9 @@ cp %{__cmake_builddir}/stompbox-jack/stompbox-jack %{buildroot}/%{_bindir}/
 %{_libdir}/libstompbox-capi.so
 
 %changelog
+* Tue Dec 01 2026 Yann Collette <ycollette.nospam@free.fr> - 0.3.0-1
+- update to 0.3.0-1
+
 * Wed May 27 2026 Yann Collette <ycollette.nospam@free.fr> - 0.2.2-1
 - update to 0.2.2-1
 

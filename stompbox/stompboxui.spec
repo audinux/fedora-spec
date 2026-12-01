@@ -12,7 +12,7 @@
 %global dotnet_tfm     net%{dotnet_version}
 
 Name: stompboxui
-Version: 0.2.2
+Version: 0.3.0
 Release: 3%{?dist}
 Summary: Remote GUI and VST3 plugin for Stompbox guitar simulation
 License: GPL-3.0-or-later
@@ -20,7 +20,7 @@ URL: https://github.com/mikeoliphant/StompboxUI
 ExclusiveArch: x86_64
 
 # Usage: ./mikeoliphant-source.sh <project> <tag>
-#        ./mikeoliphant-source.sh StompboxUI v0.2.2
+#        ./mikeoliphant-source.sh StompboxUI v0.3.0
 
 Source0: StompboxUI.tar.gz
 Source1: mikeoliphant-source.sh
@@ -53,6 +53,7 @@ License and documentation for %{name}
 
 %prep
 %autosetup -n StompboxUI
+
 # Retarget all subprojects to the installed SDK's TFM
 find . -name "*.csproj" -exec sed -i \
     's|<TargetFramework>net8\.0</TargetFramework>|<TargetFramework>%{dotnet_tfm}</TargetFramework>|g' \
@@ -62,29 +63,31 @@ find . -name "*.csproj" -exec sed -i \
 
 # Build image processor
 
-cd StompboxUI/StompboxImageProcessor/
-dotnet build -c Release StompboxImageProcessor.csproj
-dotnet run -c Release StompboxImageProcessor.csproj
+cd StompboxUI/StompboxImages/
+dotnet build -c Release StompboxImages.csproj
 cd ..
 
 # Build remote GUI
-cd StompboxRemoteGL
+cd StompboxRemote
 # --runtime linux-x64 -p:PublishSingleFile=true --self-contained true
-dotnet build -c Release StompboxRemoteGL.csproj
+dotnet build -c Release StompboxRemote.csproj
 
 %install
 
 mkdir -p %{buildroot}/%{_bindir}/
-cp StompboxUI/StompboxRemoteGL/bin/Release/%{dotnet_tfm}/StompboxRemoteGL  %{buildroot}/%{_bindir}/
+cp StompboxUI/StompboxRemote/bin/Release/%{dotnet_tfm}/StompboxRemote %{buildroot}/%{_bindir}/
 
 %files
-%{_bindir}/StompboxRemoteGL
+%{_bindir}/StompboxRemote
 
 %files -n license-%{name}
 %doc README.md CREDITS.md
 %license LICENSE.md
 
 %changelog
+* Tue Dec 01 2026 Yann Collette <ycollette.nospam@free.fr> - 0.3.0-3
+- update to 0.3.0-3
+
 * Thu Nov 12 2026 Yann Collette <ycollette.nospam@free.fr> - 0.2.2-3
 - update to 0.2.2-3 - disable strip
 
