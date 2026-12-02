@@ -6,11 +6,11 @@
 
 %global debug_package %{nil}
 
-%global commit0 25a39b42e3d0acb175d74e8b4db4319951b5aee5
+%global commit0 0a2cd10269f3d7b19095e261588df0f41139ab61
 
 Name: hydra-rust
 Version: 0.0.1
-Release: 28%{?dist}
+Release: 29%{?dist}
 Summary: Prototype of hydra remade in Rust
 License: AGPL-3.0-or-later
 URL: https://github.com/sova-org/hydra-rust
@@ -37,6 +37,7 @@ BuildRequires: alsa-lib-devel
 BuildRequires: libv4l-devel
 BuildRequires: wayland-devel
 BuildRequires: python3
+BuildRequires: desktop-file-utils
 
 Requires: (ffmpeg or ffmpeg-free)
 Requires: license-%{name}
@@ -131,6 +132,34 @@ popd
 install -m 755 -d %{buildroot}/%{_datadir}/%{name}/examples/
 cp -ra examples/* %{buildroot}/%{_datadir}/%{name}/examples/
 
+# Install icon
+install -m 755 -d %{buildroot}/%{_datadir}/pixmaps/
+cp assets/hydra.png %{buildroot}/%{_datadir}/pixmaps/
+install -m 755 -d %{buildroot}/%{_datadir}/icons/hicolor/scalable/apps/
+cp assets/hydra.svg %{buildroot}/%{_datadir}/icons/hicolor/scalable/apps/
+
+# Write desktop files
+install -m 755 -d %{buildroot}/%{_datadir}/applications/
+
+cat > %{buildroot}%{_datadir}/applications/%{name}.desktop <<EOF
+[Desktop Entry]
+Name=%{name}
+Exec=hydra
+Icon=hydra
+Comment=Prototype of hydra remade in Rust
+Terminal=false
+Type=Application
+Categories=AudioVideo;Audio;Music;
+EOF
+
+desktop-file-install                         \
+  --delete-original                          \
+  --dir=%{buildroot}%{_datadir}/applications \
+  %{buildroot}/%{_datadir}/applications/%{name}.desktop
+
+%check
+desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}.desktop
+
 %files -n license-%{name}
 %doc README.md CHANGELOG.md SPEC.md DOCUMENTATION.md
 %license LICENSE
@@ -140,6 +169,9 @@ cp -ra examples/* %{buildroot}/%{_datadir}/%{name}/examples/
 %{_datadir}/%{name}/hydra-examples/*
 %{_datadir}/%{name}/hydra-sketches/*
 %{_datadir}/%{name}/examples/*
+%{_datadir}/icons/hicolor/scalable/apps/*
+%{_datadir}/pixmaps/*
+%{_datadir}/applications/*
 
 %files -n vst3-%{name}
 %{_libdir}/vst3/*
@@ -148,6 +180,9 @@ cp -ra examples/* %{buildroot}/%{_datadir}/%{name}/examples/
 %{_libdir}/clap/*
 
 %changelog
+* Tue Dec 01 2026 Yann Collette <ycollette.nospam@free.fr> - 0.0.1-29
+- update to 0.0.1-29 - update to last master
+
 * Mon Nov 30 2026 Yann Collette <ycollette.nospam@free.fr> - 0.0.1-28
 - update to 0.0.1-28 - update to last master
 
