@@ -8,14 +8,18 @@
 # This is a JUCE "unity build" style project: the final link combines
 # ~190 object files (one of them a single ~37000-line translation unit)
 # plus several static libs with full debug info into one executable.
-# The default BFD linker takes hours to complete this link and gets
-# killed by the Copr build timeout. mold is dramatically faster for
-# large, debug-info-heavy C++ binaries, so use it for this package.
-%global build_ldflags %{build_ldflags} -fuse-ld=mold
+# The default BFD linker is far too slow for this (multi-hour link,
+# killed by the Copr build timeout). mold was tried first but mold 3.0.0
+# (shipped in Fedora rawhide) hangs for hours on this exact link, while
+# mold 2.41.0 (Fedora 45) completes it fine - a known mold regression
+# with large/debug-heavy C++ binaries (see rui314/mold#1426, #1503).
+# lld is a more mature, stable choice for this workload and doesn't
+# show the same hang/regression, so use it instead.
+%global build_ldflags %{build_ldflags} -fuse-ld=lld
 
 Name: lynx-share
 Version: 0.1.32
-Release: 3%{?dist}
+Release: 4%{?dist}
 Summary: Lightweight open-source DAW with the FL Studio workflow: Channel Rack, Piano Roll, Playlist, Mixer and .flp import
 License: AGPL-3.0-or-later
 URL: https://github.com/Ka1-S/LYNX-SHARE
@@ -47,32 +51,63 @@ BuildRequires: pkgconfig(jack)
 BuildRequires: gtk3-devel
 BuildRequires: onnxruntime-devel
 BuildRequires: desktop-file-utils
-BuildRequires: mold
+BuildRequires: lld
 
 Requires: open-sans-fonts
 Requires: onnxruntime
+Requires: license-%{name}
 
 %description
 Lightweight open-source DAW with the FL Studio workflow: Channel Rack, Piano Roll, Playlist, Mixer and .flp import.
+
+%package -n license-%{name}
+Summary: License and documentation for %{name}
+License: AGPL-3.0-or-later
+
+%description -n license-%{name}
+License and documentation for %{name}
+
+%package -n vst3-%{name}
+Summary: VST3 version of %{name}
+License: AGPL-3.0-or-later
+Requires: license-%{name}
+
+%description -n vst3-%{name}
+VST3 version of %{name}
+
+%package -n clap-%{name}
+Summary: CLAP version of %{name}
+License: AGPL-3.0-or-later
+Requires: license-%{name}
+
+%description -n clap-%{name}
+CLAP version of %{name}
 
 %prep
 %autosetup -n LYNX-SHARE-%{version}-alpha
 
 # Remove the use of static libs
 sed -i -e "/-static-libgcc/d" CMakeLists.txt
+sed -i -e "s|-static-libstdc++ -static-libgcc||g" cmake/LynxPlugins.cmake
 
 # Use system ONNXRuntime
 sed -i -e "s|third_party/onnxruntime|/usr/include/onnxruntime|g" CMakeLists.txt
 
 %build
 
-%cmake
+%cmake -DLYNX_BUILD_PLUGINS=ON
 %cmake_build
 
 %install
 
 install -m 755 -d %{buildroot}%{_bindir}/
 cp -ra %{__cmake_builddir}/LYNX_artefacts/LYNX %{buildroot}/%{_bindir}/
+
+install -m 755 -d %{buildroot}/%{_libdir}/vst3/
+cp -ra %{__cmake_builddir}/LYNX_artefacts/VST3/* %{buildroot}/%{_libdir}/vst3/
+
+install -m 755 -d %{buildroot}/%{_libdir}/clap/
+cp -ra %{__cmake_builddir}/LYNX_artefacts/CLAP/* %{buildroot}/%{_libdir}/clap/
 
 # Install examples
 install -m 755 -d %{buildroot}/%{_datadir}/%{name}/demos/
@@ -106,8 +141,6 @@ desktop-file-install                         \
 desktop-file-validate %{buildroot}%{_datadir}/applications/lynx.desktop
 
 %files
-%doc README.md CONTRIBUTING.md PRIVACY.md SECURITY.md THIRD_PARTY.md CODE_OF_CONDUCT.md docs/*
-%license LICENSE
 %{_bindir}/*
 %{_datadir}/pixmaps/*
 %{_metainfodir}/*
@@ -116,7 +149,23 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/lynx.desktop
 /%{_datadir}/%{name}/demos/*
 /%{_datadir}/%{name}/controllers/*
 
+%files -n license-%{name}
+%doc README.md CONTRIBUTING.md PRIVACY.md SECURITY.md THIRD_PARTY.md CODE_OF_CONDUCT.md docs/*
+%license LICENSE
+
+%files -n vst3-%{name}
+%{_libdir}/vst3/*
+
+%files -n clap-%{name}
+%{_libdir}/clap/*
+
 %changelog
+* Wed Dec 02 2026 Yann Collette <ycollette.nospam@free.fr> - 0.1.32-4
+- Switch from mold to lld for the final link: mold 3.0.0 (Fedora
+  rawhide) hangs for hours on the final LYNX link while mold 2.41.0
+  (Fedora 45) completes it fine, a known mold regression with large
+  debug-info-heavy C++ binaries; lld doesn't show this issue
+
 * Tue Dec 01 2026 Yann Collette <ycollette.nospam@free.fr> - 0.1.32-3
 - Fix the mold linker override: %%__global_ldflags is not actually used
   to build %%build_ldflags on current Fedora, so the previous -fuse-ld=mold
