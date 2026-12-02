@@ -7,15 +7,15 @@
 %define use_static_rtaudio 0
 
 # Global variables for github repository
-%global commit0 6cb76281dce14a5a7e852c83f6f6cdf0ef99c852
-%global gittag0 2.0.0
+%global commit0 bba4a427235ef64372804364a5694fc7fe19c67d
+%global gittag0 2.1.0
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-AmetistaWaves
-Version: 2.0.0
+Version: 2.1.0
 Release: 2%{?dist}
 Summary: AmetistaWaves plugin for Rack
 License: GPL-2.0-or-later
@@ -62,7 +62,7 @@ BuildRequires: jq
 
 %description
 AmetistaWaves plugin for Rack.
-Orbital modulator: the 8-year dance of Venus and Earth as X/Y, nearness, meetings, evening star, retrograde, a sky melody and a stereo planetary drone
+Spatial chord oscillator: every voice is a mandala of circles turning on circles, drawn exactly as it sounds; chord, strum or arpeggio; three views with their own sound, voices orbiting around your head, binaural beat
 
 %prep
 %setup -n Rack
@@ -154,5 +154,5 @@ cp -r AmetistaWaves_plugin/dist/AmetistaWaves/* %{buildroot}%{_libexecdir}/Rack2
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.0.0-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.1.0-1
 - initial specfile
