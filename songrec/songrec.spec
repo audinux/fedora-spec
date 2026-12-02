@@ -6,7 +6,7 @@
 %global debug_package %{nil}
 
 Name: songrec
-Version: 0.8.3
+Version: 0.8.4
 Release: 2%{?dist}
 Summary: An open-source Shazam client for Linux.
 License: GPL-3.0-or-later
@@ -90,8 +90,12 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/*.desktop
 %{_datadir}/metainfo/*
 %{_datadir}/locale/*/LC_MESSAGES/songrec.mo
 %{_mandir}/man1/*
+%{_mandir}/*/man1/*
 
 %changelog
+* Wed Dec 02 2026 Yann Collette <ycollette.nospam@free.fr> - 0.8.4-1
+- update to 0.8.4-1
+
 * Fri Nov 27 2026 Yann Collette <ycollette.nospam@free.fr> - 0.8.3-2
 - fix the build for the 0.8.2+ repository restructure: upstream switched
   the build system from a plain 'cargo build' + packaging/rootfs/ copy to
