@@ -4,7 +4,7 @@
 # Category: Audio, Sequencer, DAW
 # Screenshot: rosegarden.png
 
-%global major 26.06
+%global major 26.12
 
 Name: rosegarden4
 Version: %{major}
@@ -98,6 +98,9 @@ desktop-file-install \
 %{_datadir}/metainfo/rosegarden.appdata.xml
 
 %changelog
+* Wed Dec 02 2026 Yann Collette <ycollette.nospam@free.fr> - 26.12-4
+- update to 26.12-4
+
 * Wed Jun 03 2026 Yann Collette <ycollette.nospam@free.fr> - 26.06-4
 - update to 26.06-4
 
