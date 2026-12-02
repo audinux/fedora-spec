@@ -7,7 +7,7 @@
 %global _cmake_shared_libs %{nil}
 
 Name: vimix
-Version: 0.9.3
+Version: 0.9.4
 Release: 1%{?dist}
 Summary: Live Video Mixer
 URL: https://github.com/brunoherbelin/vimix
@@ -18,7 +18,7 @@ Vendor:       Audinux
 Distribution: Audinux
 
 # to get the sources:
-# ./vimix-source.sh 0.9.3
+# ./vimix-source.sh 0.9.4
 
 Source0: vimix.tar.gz
 Source1: vimix-source.sh
@@ -96,6 +96,9 @@ appstream-util validate-relax --nonet %{buildroot}%{_datadir}/metainfo/*.metainf
 %{_datadir}/mime/packages/*
 
 %changelog
+* Tue Dec 01 2026 Yann Collette <ycollette.nospam@free.fr> - 0.9.4-1
+- update to 0.9.4-1
+
 * Sun Nov 01 2026 Yann Collette <ycollette.nospam@free.fr> - 0.9.3-1
 - update to 0.9.3-1
 
