@@ -4,7 +4,7 @@
 # Category: Synthesizer
 
 Name: tetraop
-Version: 1.0.3
+Version: 1.0.4
 Release: 1%{?dist}
 Summary: A 4OP FM Wavetable Synth
 License: GPL-3.0-or-later
@@ -15,7 +15,7 @@ Vendor:       Audinux
 Distribution: Audinux
 
 # Usage: ./ripplerx-source.sh <PROJECT> <TAG>
-#        ./ripplerx-source.sh tetraop v1.0.3
+#        ./ripplerx-source.sh tetraop v1.0.4
 
 Source0: tetraop.tar.gz
 Source1: ripplerx-source.sh
@@ -119,5 +119,8 @@ cp -ra %{__cmake_builddir}/TetraOP_artefacts/Standalone/* %{buildroot}/%{_bindir
 %{_libdir}/lv2/*
 
 %changelog
+* Tue Dec 01 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0.4-1
+- update to 1.0.4-1
+
 * Sat Jul 18 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0.3-1
 - Initial spec file
