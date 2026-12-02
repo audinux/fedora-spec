@@ -1,7 +1,7 @@
 # Status: active
-# Tag: Effect
-# Type: LV2
-# Category: Effect
+# Tag: Tool, Editor
+# Type: Standalone
+# Category: DAW
 
 Name: qjams
 Version: 1.0.2
