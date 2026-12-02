@@ -1229,7 +1229,9 @@ https://github.com/MrGilfy/leggio
 https://github.com/robw-nl/QJams
 https://github.com/atomikfactory/atomik-rack
 https://github.com/ssalentin/kabelsalat
-https://github.com/innermost47/grm-guitar-vst"
+https://github.com/innermost47/grm-guitar-vst
+https://github.com/jvitkauskas/m-flasher
+https://github.com/mod-audio/mod-gsynth-plugins"
 
 # Missing repositories:
 # https://github.com/smbolton/stretchplayer (source on ycollet)
