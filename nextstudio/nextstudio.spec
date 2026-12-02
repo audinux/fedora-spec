@@ -69,7 +69,7 @@ cp -ra App/resources/Themes %{buildroot}/%{_datadir}/%{name}/
 cp -ra App/resources/Samples %{buildroot}/%{_datadir}/%{name}/
 
 install -m 755 -d %{buildroot}/%{_datadir}/icons/hicolor/apps/256x256/
-install -m 644 resources/nextstudio.png %{buildroot}/%{_datadir}/icons/hicolor/apps/256x256/
+install -m 644 resources/nextstudio.png %{buildroot}/%{_datadir}/icons/hicolor/apps/256x256/com.nextstudio.NextStudio.png
 
 install -m 755 -d %{buildroot}%{_datadir}/icons/scalable/apps/
 install -m 644 resources/logo.svg %{buildroot}/%{_datadir}/icons/hicolor/apps/%{name}.svg

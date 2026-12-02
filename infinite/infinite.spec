@@ -127,7 +127,8 @@ install -m 644 %{SOURCE3} %{buildroot}/%{_datadir}/infinite/docs/
 
 # Install icon
 install -m 755 -d %{buildroot}/%{_datadir}/pixmaps/
-cp assets/Infinite.ico %{buildroot}/%{_datadir}/pixmaps/
+install -m 644 assets/Infinite.ico  %{buildroot}/%{_datadir}/pixmaps/
+install -m 644 assets/icon_1024.png %{buildroot}/%{_datadir}/pixmaps/Infinite.png
 
 # Write desktop files
 install -m 755 -d %{buildroot}/%{_datadir}/applications/
