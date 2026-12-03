@@ -529,6 +529,7 @@
 | grm-monolith                             | https://github.com/innermost47/grm-monolith                                                                                                                 |
 | grm-hand-pan                             | https://github.com/innermost47/grm-hand-pan                                                                                                                 |
 | torqwave                                 | https://github.com/BobClawblaw/torqwave                                                                                                                     |
+| synte                                    | https://codeberg.org/synte/synte                                                                                                                            |
 
 Check the following URL:
 - https://github.com/jmantra/LogicalArdour
