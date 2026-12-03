@@ -1231,7 +1231,8 @@ https://github.com/atomikfactory/atomik-rack
 https://github.com/ssalentin/kabelsalat
 https://github.com/innermost47/grm-guitar-vst
 https://github.com/jvitkauskas/m-flasher
-https://github.com/mod-audio/mod-gsynth-plugins"
+https://github.com/mod-audio/mod-gsynth-plugins
+https://codeberg.org/TristanCacqueray/pluguzu"
 
 # Missing repositories:
 # https://github.com/smbolton/stretchplayer (source on ycollet)

@@ -1,0 +1,123 @@
+# Status: active
+# Tag: Tool
+# Type: Plugin, Standalone, VST, VST3, CLAP
+# Category: Audio, Tool
+
+%global debug_package %{nil}
+
+%global commit0 a3bd1efe4a8eb030d6d0c3359c2fd24a59f87dcc
+
+Name: pluguzu
+Version: 0.0.1
+Release: 1%{?dist}
+Summary: A standalone live coding text editor
+License: GPL-3.0-or-later
+URL: https://codeberg.org/TristanCacqueray/pluguzu
+ExclusiveArch: x86_64 aarch64
+
+Vendor:       Audinux
+Distribution: Audinux
+
+Source0: https://codeberg.org/TristanCacqueray/pluguzu/archive/%{commit0}.tar.gz#/%{name}-%{version}.tar.gz
+
+BuildRequires: gcc gcc-c++
+BuildRequires: rustup
+BuildRequires: cmake
+BuildRequires: cabal-install
+BuildRequires: perl-interpreter
+BuildRequires: git
+BuildRequires: alsa-lib-devel
+BuildRequires: xcb-util-wm-devel
+BuildRequires: libXcursor-devel
+BuildRequires: mesa-libGL-devel
+BuildRequires: libsamplerate-devel
+BuildRequires: libX11-devel
+BuildRequires: openssl-devel
+BuildRequires: pkgconfig(jack)
+BuildRequires: alsa-lib-devel
+BuildRequires: libXext-devel
+BuildRequires: libXrandr-devel
+BuildRequires: libXfixes-devel
+BuildRequires: libxkbcommon-x11-devel
+BuildRequires: dbus-devel
+BuildRequires: libsndfile-devel
+BuildRequires: python3
+
+%description
+The goal of pluguzu is to provide an easy to use environment to perform live code.
+The project presently integrates the Tidal code interpreter, the Mondo evaluator,
+and the Dough synth so that it can be used out of the box without configuring
+external services.
+Pluguzu can be used as a regular text editor, connecting directly to the system's
+audio and MIDI ports, but it can also be loaded inside a Digital Audio Workstation
+(DAW) as a CLAP plugin (or VST3).
+
+%package -n vst3-%{name}
+Summary: VST3 version of %{name}
+License: GPL-3.0-or-later
+Requires: %{name}
+
+%description -n vst3-%{name}
+VST3 version of %{name}
+
+%package -n clap-%{name}
+Summary: CLAP version of %{name}
+License: GPL-3.0-or-later
+Requires: %{name}
+
+%description -n clap-%{name}
+CLAP version of %{name}
+
+%prep
+%autosetup -n pluguzu
+
+%build
+
+%set_build_flags
+
+export RUSTFLAGS="-g -O"
+
+export CWD=`pwd`
+export RUSTUP_HOME="$CWD/rustup"
+export CARGO_HOME="$CWD/cargo"
+# rustup-init -y --no-modify-path --default-toolchain=1.76.0-x86_64-unknown-linux-gnu
+# rustup-init -y --no-modify-path --default-toolchain=nightly-x86_64-unknown-linux-gnu
+# source cargo/env
+# rustup target list
+
+%ifarch x86_64
+rustup-init -y --no-modify-path --default-toolchain nightly-x86_64-unknown-linux-gnu
+%endif
+%ifarch aarch64
+rustup-init -y --no-modify-path --default-toolchain nightly-aarch64-unknown-linux-gnu
+%endif
+source cargo/env
+
+PWD=`pwd`
+export HOME=$PWD
+export XDG_DATA_HOME=$PWD/.local/share
+
+cabal update
+
+export LD_LIBRARY_PATH=$PWD/bin:$LD_LIBRARY_PATH
+
+%make_build -j1
+
+%install
+
+%make_install
+
+%files
+%doc README.md CHANGELOG.md pluguzu-presets.md
+%license LICENSE
+%{_bindir}/*
+
+%files -n vst3-%{name}
+%{_libdir}/vst3/*
+
+%files -n clap-%{name}
+%{_libdir}/clap/*
+
+%changelog
+* Thu Dec 03 2026 Yann Collette <ycollette.nospam@free.fr> - 0.0.1-1
+- Initial spec file
