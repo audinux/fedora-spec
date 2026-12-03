@@ -1,0 +1,26 @@
+diff --git a/bin/packages/build.sh b/bin/packages/build.sh
+index 45b4adf..6d924d9 100755
+--- a/bin/packages/build.sh
++++ b/bin/packages/build.sh
+@@ -794,14 +794,18 @@ if [[ "${BASH_SOURCE[0]}" == "$0" ]] ; then
+ 
+ 	if uname -s |grep Linux ; then
+ 		if ! arch |grep -e arm -e aarch64 ; then
+-		    build_libpds
++		    if ! is_0 $INCLUDE_PDDEV ; then
++		        build_libpds
++		    fi
+ 		fi
+ 		build_xcb
+ 		echo "Finished compiling libpds and xcb" # need this line to avoid script failing if all the lines above are commented out.
+ 	fi
+ 
+-	build_libpd
+-	build_pd_externals
++	if ! is_0 $INCLUDE_PDDEV || ! is_0 $INCLUDE_PD2DEV ; then
++		build_libpd
++		build_pd_externals
++	fi
+ 	echo "Finished building libpd and pd externals" # need this line to avoid script failing if the line above is commented out.
+ 	
+ 	if uname -s |grep Linux ; then
