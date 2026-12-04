@@ -529,6 +529,8 @@
 | grm-hand-pan                             | https://github.com/innermost47/grm-hand-pan                                                                                                                 |
 | torqwave                                 | https://github.com/BobClawblaw/torqwave                                                                                                                     |
 | synte                                    | https://codeberg.org/synte/synte                                                                                                                            |
+| PARA-POLY-800                            | https://github.com/mtzvfilm/PARA-POLY-800                                                                                                                   |
+| PRO8                                     | https://github.com/mtzvfilm/PRO8                                                                                                                            |
 
 Check the following URL:
 - https://github.com/jmantra/LogicalArdour
