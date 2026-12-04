@@ -95,7 +95,7 @@ BuildRequires: libxcb-devel
 BuildRequires: libxkbcommon-devel
 BuildRequires: libxkbcommon-x11-devel
 BuildRequires: binutils-devel
-BuildRequires: guile-devel
+BuildRequires: guile22-devel
 BuildRequires: boost-devel
 BuildRequires: llvm-devel
 BuildRequires: mesa-libGL-devel
@@ -131,10 +131,17 @@ export MOC=%{_qt6_bindir}/moc
 export UIC=%{_qt6_bindir}/uic
 export QSB=%{_qt6_bindir}/qsb
 
-make packages
-./build_linux.sh -j%{_smp_build_ncpus}
+mkdir -p bin-rpm
+cp /usr/bin/guile2.2 bin-rpm/guile
+export PATH=`pwd`/bin-rpm:$PATH
+export PATH=/usr/lib64/qt6/libexec/:$PATH
+export QT_HOST_LIBEXECS=/usr/lib64/qt6/libexec
+
+make packages UIC=/usr/lib64/qt6/libexec/uic MOC=/usr/lib64/qt6/libexec/moc
+./build_linux.sh -j%{_smp_build_ncpus} 
 
 %install
+
 # install.sh decides what to install by running "git ls-files" against a
 # git checkout; since we're building from a release tarball, give it a
 # throwaway git index to read instead of patching its file-selection logic.
