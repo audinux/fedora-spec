@@ -9,7 +9,7 @@
 
 Name: pluguzu
 Version: 0.0.1
-Release: 1%{?dist}
+Release: 2%{?dist}
 Summary: A standalone live coding text editor
 License: GPL-3.0-or-later
 URL: https://codeberg.org/TristanCacqueray/pluguzu
@@ -75,7 +75,13 @@ CLAP version of %{name}
 
 %set_build_flags
 
-export RUSTFLAGS="-g -O"
+# Do NOT export RUSTFLAGS here: cargo ignores the project's own
+# .cargo/config.toml rustflags (which adds "-L bin" and an $ORIGIN rpath,
+# both required to link against the GHC-built libpluguzu.so symlinked into
+# bin/) whenever the RUSTFLAGS environment variable is set, since env
+# RUSTFLAGS fully replaces config-file rustflags instead of merging with
+# them. Setting it here broke linking with "unable to find library
+# -lpluguzu".
 
 export CWD=`pwd`
 export RUSTUP_HOME="$CWD/rustup"
@@ -119,5 +125,12 @@ export LD_LIBRARY_PATH=$PWD/bin:$LD_LIBRARY_PATH
 %{_libdir}/clap/*
 
 %changelog
+* Fri Dec 04 2026 Yann Collette <ycollette.nospam@free.fr> - 0.0.1-2
+- Stop exporting RUSTFLAGS in %%build: it silently overrides (instead of
+  merging with) the project's own .cargo/config.toml rustflags, which
+  supplies "-L bin" and an $ORIGIN rpath needed to link against the
+  GHC-built libpluguzu.so. This caused the build to fail with
+  "rust-lld: error: unable to find library -lpluguzu".
+
 * Thu Dec 03 2026 Yann Collette <ycollette.nospam@free.fr> - 0.0.1-1
 - Initial spec file
