@@ -6,7 +6,7 @@
 
 Name: freej
 Version: 2.1.0
-Release: 1%{?dist}
+Release: 2%{?dist}
 Summary: Live Video Mixer
 URL: https://github.com/dyne/FreeJ
 ExclusiveArch: x86_64 aarch64
@@ -79,6 +79,21 @@ applications which will use libraries from freej.
 
 %cmake_install
 
+# FreeJ's default video output only uses SDL's legacy software window
+# surface (SDL_GetWindowSurface), which SDL3's native Wayland driver does
+# not reliably support yet (upstream SDL issues libsdl-org/SDL#15208,
+# #10155: "Window framebuffer support not available"). Running it through
+# XWayland instead works around this, so default SDL_VIDEODRIVER=x11
+# unless the user already set one. This is an SDL3/Wayland limitation, not
+# something fixable in this package's sources.
+mv %{buildroot}%{_bindir}/%{name} %{buildroot}%{_bindir}/%{name}.bin
+cat > %{buildroot}%{_bindir}/%{name} << 'EOF'
+#!/bin/sh
+export SDL_VIDEODRIVER="${SDL_VIDEODRIVER:-x11}"
+exec -a "%{name}" "%{_bindir}/%{name}.bin" "$@"
+EOF
+chmod 755 %{buildroot}%{_bindir}/%{name}
+
 # cleanup
 
 rm -f %{buildroot}/%{_datadir}/doc/%{name}/COPYING
@@ -104,6 +119,14 @@ rm -f %{buildroot}/%{_datadir}/doc/%{name}/INSTALL
 %{_libdir}/pkgconfig/freej.pc
 
 %changelog
+* Fri Dec 04 2026 Yann Collette <ycollette.nospam@free.fr> - 2.1.0-2
+- Work around an SDL3/Wayland limitation (SDL_GetWindowSurface fails with
+  "Window framebuffer support not available" on native Wayland, see
+  libsdl-org/SDL#15208 and #10155): wrap the freej binary so it defaults
+  SDL_VIDEODRIVER=x11 (runs through XWayland) unless already set by the
+  user. Not fixable in freej's own sources; this is purely an SDL3 video
+  driver limitation.
+
 * Fri Dec 04 2026 Yann Collette <ycollette.nospam@free.fr> - 2.1.0-1
 - update to 2.1.0-1
 
