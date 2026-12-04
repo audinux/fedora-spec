@@ -5,7 +5,7 @@
 # Screenshot: vimix.png
 
 Name: freej
-Version: 2.0.2
+Version: 2.1.0
 Release: 1%{?dist}
 Summary: Live Video Mixer
 URL: https://github.com/dyne/FreeJ
@@ -104,6 +104,9 @@ rm -f %{buildroot}/%{_datadir}/doc/%{name}/INSTALL
 %{_libdir}/pkgconfig/freej.pc
 
 %changelog
+* Fri Dec 04 2026 Yann Collette <ycollette.nospam@free.fr> - 2.1.0-1
+- update to 2.1.0-1
+
 * Thu Dec 03 2026 Yann Collette <ycollette.nospam@free.fr> - 2.0.2-1
 - update to 2.0.2-1
 
