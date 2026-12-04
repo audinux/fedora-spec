@@ -6,11 +6,11 @@
 
 %global debug_package %{nil}
 
-%global commit0 0a2cd10269f3d7b19095e261588df0f41139ab61
+%global commit0 178064b7807c3f78950cb3318764a5576fe3e6aa
 
 Name: hydra-rust
 Version: 0.0.1
-Release: 29%{?dist}
+Release: 30%{?dist}
 Summary: Prototype of hydra remade in Rust
 License: AGPL-3.0-or-later
 URL: https://github.com/sova-org/hydra-rust
@@ -47,17 +47,6 @@ A Rust port of Hydra — the live-codable video synthesizer created by Olivia Ja
 compiles them to GLSL shaders, and renders them via OpenGL. The core is a library with zero GUI
 dependencies, suitable for embedding. A standalone binary is included for testing and standalone use.
 Originally extracted from Sova, the polyglot live coding sequencer.
-Some shortcuts:
-- Ctrl/Cmd + Enter         Evaluate the current sketch
-- Ctrl/Cmd + S             Save the current sketch to a .hydra file
-- Ctrl/Cmd + O             Open a .hydra file
-- Ctrl/Cmd + Shift + H     Toggle editor visibility (hide the code overlay, keep the visuals running)
-- Tab                      Toggle the options sidebar — tempo/font/text-opacity, camera status, and the scene-bank grid (see below)
-- Alt + 0-9 / A-F          Recall slot 0-F (hex) in the active bank — loads and immediately evaluates its saved code
-- Alt + Shift + 0-9 / A-F  Save the editor's current code into that slot
-- Alt + -> / <-            Cycle to the previous/next scene bank
-- Alt + X                  Export the active bank (16 slots) as a .bhr file
-- Alt + I                  Import a .bhr file into the active bank, replacing its 16 slots
 
 %package -n license-%{name}
 Summary: License and documentation for %{name}
@@ -180,6 +169,9 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}.desktop
 %{_libdir}/clap/*
 
 %changelog
+* Fri Dec 04 2026 Yann Collette <ycollette.nospam@free.fr> - 0.0.1-30
+- update to 0.0.1-30 - update to last master
+
 * Tue Dec 01 2026 Yann Collette <ycollette.nospam@free.fr> - 0.0.1-29
 - update to 0.0.1-29 - update to last master
 
