@@ -5,7 +5,7 @@
 # Screenshot: vimix.png
 
 Name: freej
-Version: 2.1.0
+Version: 2.2.0
 Release: 2%{?dist}
 Summary: Live Video Mixer
 URL: https://github.com/dyne/FreeJ
@@ -40,6 +40,7 @@ BuildRequires: slang-devel
 BuildRequires: alsa-lib-devel
 BuildRequires: fontconfig-devel
 BuildRequires: freetype-devel
+BuildRequires: mozjs140-devel
 
 Requires: frei0r-plugins
 
@@ -119,6 +120,9 @@ rm -f %{buildroot}/%{_datadir}/doc/%{name}/INSTALL
 %{_libdir}/pkgconfig/freej.pc
 
 %changelog
+* Fri Dec 04 2026 Yann Collette <ycollette.nospam@free.fr> - 2.2.0-1
+- update to 2.2.0-1
+
 * Fri Dec 04 2026 Yann Collette <ycollette.nospam@free.fr> - 2.1.0-2
 - Work around an SDL3/Wayland limitation (SDL_GetWindowSurface fails with
   "Window framebuffer support not available" on native Wayland, see
