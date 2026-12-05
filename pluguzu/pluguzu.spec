@@ -9,7 +9,7 @@
 
 Name: pluguzu
 Version: 0.0.1
-Release: 2%{?dist}
+Release: 3%{?dist}
 Summary: A standalone live coding text editor
 License: GPL-3.0-or-later
 URL: https://codeberg.org/TristanCacqueray/pluguzu
@@ -42,6 +42,9 @@ BuildRequires: libxkbcommon-x11-devel
 BuildRequires: dbus-devel
 BuildRequires: libsndfile-devel
 BuildRequires: python3
+BuildRequires: chrpath
+
+Requires: license-%{name}
 
 %description
 The goal of pluguzu is to provide an easy to use environment to perform live code.
@@ -52,10 +55,24 @@ Pluguzu can be used as a regular text editor, connecting directly to the system'
 audio and MIDI ports, but it can also be loaded inside a Digital Audio Workstation
 (DAW) as a CLAP plugin (or VST3).
 
+%package -n license-%{name}
+Summary: License and documentation for %{name}
+License: GPL-3.0-or-later
+
+%description -n license-%{name}
+License and documentation for %{name}
+
+%package -n common-%{name}
+Summary: Common files for for %{name}
+License: GPL-3.0-or-later
+
+%description -n common-%{name}
+Common files for %{name}
+
 %package -n vst3-%{name}
 Summary: VST3 version of %{name}
 License: GPL-3.0-or-later
-Requires: %{name}
+Requires: license-%{name}
 
 %description -n vst3-%{name}
 VST3 version of %{name}
@@ -63,7 +80,7 @@ VST3 version of %{name}
 %package -n clap-%{name}
 Summary: CLAP version of %{name}
 License: GPL-3.0-or-later
-Requires: %{name}
+Requires: license-%{name}
 
 %description -n clap-%{name}
 CLAP version of %{name}
@@ -75,13 +92,12 @@ CLAP version of %{name}
 
 %set_build_flags
 
-# Do NOT export RUSTFLAGS here: cargo ignores the project's own
-# .cargo/config.toml rustflags (which adds "-L bin" and an $ORIGIN rpath,
-# both required to link against the GHC-built libpluguzu.so symlinked into
-# bin/) whenever the RUSTFLAGS environment variable is set, since env
-# RUSTFLAGS fully replaces config-file rustflags instead of merging with
-# them. Setting it here broke linking with "unable to find library
-# -lpluguzu".
+# Do NOT export RUSTFLAGS before this point: cargo ignores the project's
+# own .cargo/config.toml rustflags (which add "-L bin" and an $ORIGIN
+# rpath, both required to link against the GHC-built libpluguzu.so
+# symlinked into bin/) whenever the RUSTFLAGS environment variable is set,
+# since env RUSTFLAGS fully replaces config-file rustflags instead of
+# merging with them.
 
 export CWD=`pwd`
 export RUSTUP_HOME="$CWD/rustup"
@@ -107,16 +123,46 @@ cabal update
 
 export LD_LIBRARY_PATH=$PWD/bin:$LD_LIBRARY_PATH
 
+# Even without our own RUSTFLAGS export, the project's own
+# .cargo/config.toml target-specific rustflags (-L bin, the $ORIGIN rpath)
+# turned out not to be picked up in this build environment by the time
+# `cargo xtask bundle` reaches the final `cargo build` for the pluguzu
+# crate (its link command ends up with neither flag), so set them here
+# explicitly instead of relying on the config file. Use an absolute path
+# for -L so it doesn't depend on the xtask bundler's own working directory.
+export RUSTFLAGS="-C link-arg=-Wl,-rpath,\$ORIGIN -L $CWD/bin"
+
 %make_build -j1
 
 %install
 
 %make_install
 
+install -m 755 -d %{buildroot}/%{_libdir}/
+install -m 755 bin/libpluguzu.so %{buildroot}/%{_libdir}/
+chrpath --delete %{buildroot}/%{_libdir}/libpluguzu.so
+
+install -m 755 -d %{buildroot}/%{_bindir}/
+install -m 755 bin/pluguzu %{buildroot}/%{_bindir}/
+chrpath --delete %{buildroot}/%{_bindir}/pluguzu
+
+install -m 755 -d %{buildroot}/%{_libdir}/clap/
+install -m 755 bin/pluguzu.clap %{buildroot}/%{_libdir}/clap/
+chrpath --delete %{buildroot}/%{_libdir}/clap/pluguzu.clap
+
+install -m 755 -d %{buildroot}/%{_libdir}/vst3/
+cp -ra bin/pluguzu.vst3 %{buildroot}/%{_libdir}/vst3/
+chrpath --delete `find %{buildroot}/%{_libdir}/clap/ -name "*.so"`
+
 %files
+%{_bindir}/*
+
+%files -n common-%{name}
+%{_libdir}/*
+
+%files -n license-%{name}
 %doc README.md CHANGELOG.md pluguzu-presets.md
 %license LICENSE
-%{_bindir}/*
 
 %files -n vst3-%{name}
 %{_libdir}/vst3/*
@@ -125,6 +171,14 @@ export LD_LIBRARY_PATH=$PWD/bin:$LD_LIBRARY_PATH
 %{_libdir}/clap/*
 
 %changelog
+* Fri Dec 04 2026 Yann Collette <ycollette.nospam@free.fr> - 0.0.1-3
+- Dropping RUSTFLAGS (0.0.1-2) wasn't enough: the project's own
+  .cargo/config.toml target-specific rustflags ("-L bin" and the $ORIGIN
+  rpath) still don't end up on the final `cargo build` link command run
+  by `cargo xtask bundle` in this environment. Export RUSTFLAGS
+  explicitly instead, replicating what the config file asks for, using
+  an absolute path for -L so it's independent of the xtask bundler's cwd.
+
 * Fri Dec 04 2026 Yann Collette <ycollette.nospam@free.fr> - 0.0.1-2
 - Stop exporting RUSTFLAGS in %%build: it silently overrides (instead of
   merging with) the project's own .cargo/config.toml rustflags, which
