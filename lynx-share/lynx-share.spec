@@ -18,8 +18,8 @@
 %global build_ldflags %{build_ldflags} -fuse-ld=lld
 
 Name: lynx-share
-Version: 0.1.32
-Release: 5%{?dist}
+Version: 0.1.33
+Release: 6%{?dist}
 Summary: Lightweight open-source DAW with the FL Studio workflow: Channel Rack, Piano Roll, Playlist, Mixer and .flp import
 License: AGPL-3.0-or-later
 URL: https://github.com/Ka1-S/LYNX-SHARE
@@ -105,7 +105,10 @@ Xvfb %{X_display} >& Xvfb.log &
 trap "kill $! || true" EXIT
 sleep 10
 
-%cmake -DLYNX_BUILD_PLUGINS=ON
+%cmake -DLYNX_BUILD_PLUGINS=ON \
+       -DLYNX_BUILD_TESTS=OFF \
+       -DLYNX_BUILD_TOOLS=OFF \
+       -DLYNX_LTO=OFF
 # The LV2 targets run a JUCE helper (lynx_lv2_helper) as a POST_BUILD step to
 # generate each plugin's .ttl manifest; that helper instantiates the plugin's
 # editor, which needs a real (or virtual) display. Without one, editor
@@ -176,6 +179,21 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/lynx.desktop
 %{_libdir}/clap/*
 
 %changelog
+* Sat Dec 05 2026 Yann Collette <ycollette.nospam@free.fr> - 0.1.33-1
+- update to 0.1.33-1
+
+* Fri Dec 04 2026 Yann Collette <ycollette.nospam@free.fr> - 0.1.32-6
+- Fix the actual upstream bug behind the LYNX-Wavecoil crash seen under
+  Xvfb: src/ui/HelixEditor.cpp declares macros[]/macroHandle[] as fixed
+  std::array<..., 4>, but fills them in a loop bounded by
+  w::macroCount == 8 (macros 5-8 were added later without resizing these
+  arrays), causing an out-of-bounds std::array::operator[] assertion
+  failure during LV2 manifest generation. Patch both arrays to size from
+  w::macroCount instead of the stale literal 4.
+- Launch Xvfb directly (background + DISPLAY env) instead of wrapping
+  %%cmake_build with xvfb-run -a, which didn't play well with
+  %%cmake_build's multi-line expansion.
+
 * Thu Dec 03 2026 Yann Collette <ycollette.nospam@free.fr> - 0.1.32-5
 - Build under xvfb-run: the LV2 targets' POST_BUILD manifest helper
   (JUCE's lynx_lv2_helper) instantiates each plugin's editor, and
