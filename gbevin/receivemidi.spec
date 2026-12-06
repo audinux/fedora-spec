@@ -4,7 +4,7 @@
 # Category: MIDI, Tool
 
 Name: receivemidi
-Version: 1.6.2
+Version: 1.6.3
 Release: 3%{?dist}
 Summary: A command line tool to receive MIDI event
 License: GPL-3.0-only
@@ -56,6 +56,9 @@ install -m 755 -p build/receivemidi %{buildroot}/%{_bindir}/
 %{_bindir}/*
 
 %changelog
+* Sat Dec 05 2026 Yann Collette <ycollette.nospam@free.fr> - 1.6.3-3
+- update to 1.6.3-3
+
 * Mon Sep 21 2026 Yann Collette <ycollette.nospam@free.fr> - 1.6.2-3
 - update to 1.6.2-3
 
