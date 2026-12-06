@@ -3,6 +3,8 @@
 # Type: Devel
 # Category: Programming
 
+%global debug_package %{nil}
+
 Summary: CLAP audio plugin API
 Name: clap
 Version: 1.2.11
