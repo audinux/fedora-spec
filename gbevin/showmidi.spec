@@ -4,7 +4,7 @@
 # Category: MIDI, Tool
 
 Name: showmidi
-Version: 1.0.1
+Version: 1.0.4
 Release: 1%{?dist}
 Summary: Multi-platform GUI application to effortlessly visualize MIDI activity
 License: GPL-3.0-only
@@ -15,7 +15,7 @@ Vendor:       Audinux
 Distribution: Audinux
 
 # ./gbevin-source.sh <project> <tag>
-# ./gbevin-source.sh ShowMIDI 1.0.1
+# ./gbevin-source.sh ShowMIDI 1.0.4
 
 Source0: ShowMIDI.tar.gz
 # Source1: https://web.archive.org/web/20181016150224/https://download.steinberg.net/sdk_downloads/vstsdk3610_11_06_2018_build_37.zip
@@ -35,6 +35,7 @@ BuildRequires: xcb-util-devel
 BuildRequires: libXrandr-devel
 BuildRequires: libXinerama-devel
 BuildRequires: libXcursor-devel
+BuildRequires: libXi-devel
 BuildRequires: libcurl-devel
 BuildRequires: alsa-lib-devel
 BuildRequires: libatomic
@@ -50,14 +51,6 @@ Requires: %{name}
 
 %description -n vst3-%{name}
 VST3 version of %{name}
-
-%package -n vst-%{name}
-Summary: VST2 version of %{name}
-License: GPL-3.0-only
-Requires: %{name}
-
-%description -n vst-%{name}
-VST2 version of %{name}
 
 %package -n lv2-%{name}
 Summary: LV2 version of %{name}
@@ -77,7 +70,7 @@ unzip %{SOURCE1}
 export CWD=`pwd`
 
 cd Builds/LinuxMakefile
-%make_build STRIP=true CPPFLAGS="%{optflags} -I$CWD/VST_SDK/VST2_SDK"
+%make_build STRIP=true CPPFLAGS="%{optflags} -I$CWD/VST_SDK/VST2_SDK" Standalone VST3 LV2 LV2_MANIFEST_HELPER VST3_MANIFEST_HELPER
 
 %install
 
@@ -88,10 +81,8 @@ install -m 755 -p build/ShowMIDI %{buildroot}/%{_bindir}/
 
 install -m 755 -d %{buildroot}%{_libdir}/vst/
 install -m 755 -d %{buildroot}%{_libdir}/vst3/
-install -m 755 -d %{buildroot}%{_libdir}/lv2/
 
 cp -ra build/ShowMIDI.lv2 %{buildroot}%{_libdir}/lv2/
-install -m 755 -p build/ShowMIDI.so %{buildroot}%{_libdir}/vst/
 cp -ra build/ShowMIDI.vst3 %{buildroot}%{_libdir}/vst3/
 
 %files
@@ -102,13 +93,19 @@ cp -ra build/ShowMIDI.vst3 %{buildroot}%{_libdir}/vst3/
 %files -n vst3-%{name}
 %{_libdir}/vst3/*
 
-%files -n vst-%{name}
-%{_libdir}/vst/*
-
 %files -n lv2-%{name}
 %{_libdir}/lv2/*
 
 %changelog
+* Sun Dec 06 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0.4-3
+- update to 1.0.4-1
+
+* Sat Dec 05 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0.3-3
+- update to 1.0.3-1
+
+* Mon Nov 23 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0.2-3
+- update to 1.0.2-1
+
 * Thu Jul 11 2024 Yann Collette <ycollette.nospam@free.fr> - 1.0.1-3
 - update to 1.0.1-1
 
