@@ -5,7 +5,7 @@
 
 Summary: CLAP audio plugin API
 Name: clap
-Version: 1.2.10
+Version: 1.2.11
 Release: 1%{?dist}
 License: MIT
 URL: https://github.com/free-audio/clap
@@ -55,6 +55,9 @@ Header files for CLAP.
 %{_libdir}/pkgconfig/*
 
 %changelog
+* Sun Dec 06 2026 Yann Collette <ycollette dot nospam at free.fr> 1.2.11-1
+- update to 1.2.11-1
+
 * Mon Jul 13 2026 Yann Collette <ycollette dot nospam at free.fr> 1.2.10-1
 - update to 1.2.10-1
 
