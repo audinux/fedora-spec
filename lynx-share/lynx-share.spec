@@ -84,6 +84,14 @@ Requires: license-%{name}
 %description -n clap-%{name}
 CLAP version of %{name}
 
+%package -n lv2-%{name}
+Summary: LV2 version of %{name}
+License: AGPL-3.0-or-later
+Requires: license-%{name}
+
+%description -n lv2-%{name}
+LV2 version of %{name}
+
 %prep
 %autosetup -n LYNX-SHARE-%{version}-alpha
 
@@ -123,10 +131,39 @@ install -m 755 -d %{buildroot}%{_bindir}/
 cp -ra %{__cmake_builddir}/LYNX_artefacts/LYNX %{buildroot}/%{_bindir}/
 
 install -m 755 -d %{buildroot}/%{_libdir}/vst3/
-cp -ra %{__cmake_builddir}/LYNX_artefacts/VST3/* %{buildroot}/%{_libdir}/vst3/
+cp -ra %{__cmake_builddir}/plugins/*.vst3 %{buildroot}/%{_libdir}/vst3/
 
 install -m 755 -d %{buildroot}/%{_libdir}/clap/
-cp -ra %{__cmake_builddir}/LYNX_artefacts/CLAP/* %{buildroot}/%{_libdir}/clap/
+cp -ra %{__cmake_builddir}/plugins/*.clap %{buildroot}/%{_libdir}/clap/
+
+install -m 755 -d %{buildroot}/%{_libdir}/lv2/
+cp -ra %{__cmake_builddir}/plugins/*.lv2 %{buildroot}/%{_libdir}/lv2/
+
+# LYNX-Apex-Limiter.lv2
+# LYNX-Duoloom.lv2
+# LYNX-FM10.lv2
+# LYNX-Wavecoil.lv2
+# LYNX-Crest-Compressor.lv2
+# LYNX-Facet-EQ.lv2
+# LYNX-Model.lv2
+# LYNX-Tune.lv2
+# LYNX-Atrium.lv2
+# LYNX-Echoform.lv2
+# LYNX-Fourfold.lv2
+
+# 'LYNX Atrium.vst3'
+# 'LYNX Echoform.vst3'
+# 'LYNX Fourfold.vst3'
+# 'LYNX Apex Limiter.vst3'
+# 'LYNX Duoloom.vst3'
+# 'LYNX FM10.vst3'
+# 'LYNX Wavecoil.vst3'
+# 'LYNX Crest Compressor.vst3'
+# 'LYNX Facet EQ.vst3'
+# 'LYNX Model.vst3'
+# 'LYNX Tune.vst3'
+
+# 'LYNX Plugins.clap'
 
 # Install examples
 install -m 755 -d %{buildroot}/%{_datadir}/%{name}/demos/
@@ -134,6 +171,12 @@ install -m 644 resources/demos/* %{buildroot}/%{_datadir}/%{name}/demos/
 
 install -m 755 -d %{buildroot}/%{_datadir}/%{name}/controllers/
 install -m 644 resources/controllers/* %{buildroot}/%{_datadir}/%{name}/controllers/
+
+install -m 755 -d %{buildroot}/%{_datadir}/%{name}/physmod/
+install -m 644 resources/physmod/* %{buildroot}/%{_datadir}/%{name}/physmod/
+
+install -m 755 -d %{buildroot}/%{_datadir}/%{name}/jsfx/
+install -m 644 resources/jsfx/* %{buildroot}/%{_datadir}/%{name}/jsfx/
 
 # Install icon
 install -m 755 -d %{buildroot}/%{_datadir}/pixmaps/
@@ -177,6 +220,9 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/lynx.desktop
 
 %files -n clap-%{name}
 %{_libdir}/clap/*
+
+%files -n lv2-%{name}
+%{_libdir}/lv2/*
 
 %changelog
 * Sat Dec 05 2026 Yann Collette <ycollette.nospam@free.fr> - 0.1.33-1
