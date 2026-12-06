@@ -7,15 +7,15 @@
 %define use_static_rtaudio 0
 
 # Global variables for github repository
-%global commit0 df569ccb99c70fb1f261623cb7ef877d50b7fc4b
-%global gittag0 2.0.30
+%global commit0 fa04d8f421e6ee67f96d83d11f7591d22aca09cc
+%global gittag0 2.0.31
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-StochasticTelegraph
-Version: 2.0.30
+Version: 2.0.31
 Release: 2%{?dist}
 Summary: StochasticTelegraph plugin for Rack
 License: GPL-2.0-or-later
@@ -154,5 +154,5 @@ cp -r StochasticTelegraph_plugin/dist/StochasticTelegraph/* %{buildroot}%{_libex
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.0.30-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.0.31-1
 - initial specfile

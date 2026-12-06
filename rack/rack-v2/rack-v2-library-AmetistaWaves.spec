@@ -7,15 +7,15 @@
 %define use_static_rtaudio 0
 
 # Global variables for github repository
-%global commit0 bba4a427235ef64372804364a5694fc7fe19c67d
-%global gittag0 2.1.0
+%global commit0 cf22b3bbc072a0d532c3c6b0bf03a03eac2371f7
+%global gittag0 2.1.1
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-AmetistaWaves
-Version: 2.1.0
+Version: 2.1.1
 Release: 2%{?dist}
 Summary: AmetistaWaves plugin for Rack
 License: GPL-2.0-or-later
@@ -154,5 +154,5 @@ cp -r AmetistaWaves_plugin/dist/AmetistaWaves/* %{buildroot}%{_libexecdir}/Rack2
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.1.0-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.1.1-1
 - initial specfile
