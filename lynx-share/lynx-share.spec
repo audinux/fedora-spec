@@ -4,6 +4,7 @@
 # Category: DAW, MIDI
 
 %define _lto_cflags %{nil}
+%global debug_package %{nil}
 
 # This is a JUCE "unity build" style project: the final link combines
 # ~190 object files (one of them a single ~37000-line translation unit)
