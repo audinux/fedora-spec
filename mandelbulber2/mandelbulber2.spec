@@ -4,7 +4,7 @@
 # Category: Graphic, Tool
 
 Name: mandelbulber2
-Version: 2.34
+Version: 2.35
 Release: 1%{?dist}
 License: GPL-3.0-or-later
 Summary: 3D Mandelbrot renderer
@@ -88,6 +88,9 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}.desktop
 %{_datadir}/%{name}/toolbar/*
 
 %changelog
+* Sun Dec 06 2026 Yann Collette <ycollette.nospam@free.fr> - 2.35-1
+- update to 2.35-1
+
 * Sun Oct 05 2025 Yann Collette <ycollette.nospam@free.fr> - 2.34-1
 - update to 2.34-1
 
