@@ -531,6 +531,7 @@
 | synte                                    | https://codeberg.org/synte/synte                                                                                                                            |
 | PARA-POLY-800                            | https://github.com/mtzvfilm/PARA-POLY-800                                                                                                                   |
 | PRO8                                     | https://github.com/mtzvfilm/PRO8                                                                                                                            |
+| audiostrada                              | https://github.com/audiostrada/audiostrada                                                                                                                  |
 
 Check the following URL:
 - https://github.com/jmantra/LogicalArdour
