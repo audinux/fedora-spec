@@ -7,15 +7,15 @@
 %define use_static_rtaudio 0
 
 # Global variables for github repository
-%global commit0 e04dd795ea8d9f08e82a0ca1457fcb9ad59c00ed
-%global gittag0 2.0.1
+%global commit0 ea57c39231363d2fc204543e03953b6374671dcf
+%global gittag0 2.0.2
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-DrumKit
-Version: 2.0.1
+Version: 2.0.2
 Release: 2%{?dist}
 Summary: DrumKit plugin for Rack
 License: GPL-2.0-or-later
@@ -154,5 +154,5 @@ cp -r DrumKit_plugin/dist/DrumKit/* %{buildroot}%{_libexecdir}/Rack2/plugins/Dru
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.0.1-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.0.2-1
 - initial specfile
