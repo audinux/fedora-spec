@@ -1,1 +1,1 @@
-3cc00a32cb34b2876b1c12631bc5e3b2  StompboxUI.tar.gz
+ed7e8fc69995c3d860af75aed50c3a7d  StompboxUI.tar.gz

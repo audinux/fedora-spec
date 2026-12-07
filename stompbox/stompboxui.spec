@@ -12,7 +12,7 @@
 %global dotnet_tfm     net%{dotnet_version}
 
 Name: stompboxui
-Version: 0.3.0
+Version: 0.3.1
 Release: 3%{?dist}
 Summary: Remote GUI and VST3 plugin for Stompbox guitar simulation
 License: GPL-3.0-or-later
@@ -20,7 +20,7 @@ URL: https://github.com/mikeoliphant/StompboxUI
 ExclusiveArch: x86_64
 
 # Usage: ./mikeoliphant-source.sh <project> <tag>
-#        ./mikeoliphant-source.sh StompboxUI v0.3.0
+#        ./mikeoliphant-source.sh StompboxUI v0.3.1
 
 Source0: StompboxUI.tar.gz
 Source1: mikeoliphant-source.sh
@@ -85,6 +85,9 @@ cp StompboxUI/StompboxRemote/bin/Release/%{dotnet_tfm}/StompboxRemote %{buildroo
 %license LICENSE.md
 
 %changelog
+* Mon Dec 07 2026 Yann Collette <ycollette.nospam@free.fr> - 0.3.1-3
+- update to 0.3.1-3
+
 * Tue Dec 01 2026 Yann Collette <ycollette.nospam@free.fr> - 0.3.0-3
 - update to 0.3.0-3
 
