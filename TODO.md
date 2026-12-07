@@ -532,6 +532,7 @@
 | PARA-POLY-800                            | https://github.com/mtzvfilm/PARA-POLY-800                                                                                                                   |
 | PRO8                                     | https://github.com/mtzvfilm/PRO8                                                                                                                            |
 | audiostrada                              | https://github.com/audiostrada/audiostrada                                                                                                                  |
+| dubli                                    | https://github.com/Livvux/dubli                                                                                                                             |
 
 Check the following URL:
 - https://github.com/jmantra/LogicalArdour
@@ -548,6 +549,7 @@ Check the following URL:
 - https://github.com/CoconutAudio
 - https://github.com/FreeMixer
 - https://github.com/odoare
+- https://github.com/SpeakingColors
 
 Circuit simulator:
 - https://github.com/amirsafiallah/falstad-circuit-simulator
