@@ -533,6 +533,7 @@
 | PRO8                                     | https://github.com/mtzvfilm/PRO8                                                                                                                            |
 | audiostrada                              | https://github.com/audiostrada/audiostrada                                                                                                                  |
 | dubli                                    | https://github.com/Livvux/dubli                                                                                                                             |
+| audio2midi                               | https://github.com/awesomeAE/audio2midi                                                                                                                     |
 
 Check the following URL:
 - https://github.com/jmantra/LogicalArdour
