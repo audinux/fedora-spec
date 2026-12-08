@@ -6,11 +6,11 @@
 
 %global debug_package %{nil}
 
-%global commit0 178064b7807c3f78950cb3318764a5576fe3e6aa
+%global commit0 b981fcd5a577f5ad38d8facf19754594a383bd9d
 
 Name: hydra-rust
 Version: 0.0.1
-Release: 30%{?dist}
+Release: 31%{?dist}
 Summary: Prototype of hydra remade in Rust
 License: AGPL-3.0-or-later
 URL: https://github.com/sova-org/hydra-rust
@@ -21,7 +21,6 @@ Distribution: Audinux
 
 Source0: https://github.com/ycollet/hydra-rust/archive/%{commit0}.tar.gz#/hydra-rust.tar.gz
 Source1: hydra-examples.tar.gz
-Source2: http://ycollette.free.fr/Guitare/hydra-sketches.tar.gz
 
 BuildRequires: gcc gcc-c++
 BuildRequires: git
@@ -115,7 +114,6 @@ cp -ra target/bundled/Hydra.clap %{buildroot}/%{_libdir}/clap/
 install -m 755 -d %{buildroot}/%{_datadir}/%{name}/
 pushd %{buildroot}/%{_datadir}/%{name}/
 tar xvfz %{SOURCE1}
-tar xvfz %{SOURCE2}
 popd
 
 install -m 755 -d %{buildroot}/%{_datadir}/%{name}/examples/
@@ -156,7 +154,6 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}.desktop
 %files
 %{_bindir}/*
 %{_datadir}/%{name}/hydra-examples/*
-%{_datadir}/%{name}/hydra-sketches/*
 %{_datadir}/%{name}/examples/*
 %{_datadir}/icons/hicolor/scalable/apps/*
 %{_datadir}/pixmaps/*
@@ -169,6 +166,9 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}.desktop
 %{_libdir}/clap/*
 
 %changelog
+* Mon Dec 07 2026 Yann Collette <ycollette.nospam@free.fr> - 0.0.1-31
+- update to 0.0.1-31 - update to last master
+
 * Fri Dec 04 2026 Yann Collette <ycollette.nospam@free.fr> - 0.0.1-30
 - update to 0.0.1-30 - update to last master
 
