@@ -1,7 +1,7 @@
-From 0956b46e8dc9706c81b9126a0b42ddfd8962f343 Mon Sep 17 00:00:00 2001
+From 23bf799486b10631254c38828fc800bd27116817 Mon Sep 17 00:00:00 2001
 From: Yann Collette <yc@example.com>
-Date: Mon, 2 Nov 2026 21:31:50 +0100
-Subject: [PATCH] enable ladspa
+Date: Mon, 7 Dec 2026 20:19:17 +0100
+Subject: [PATCH] build allow
 
 ---
  extras/AudioPluginHost/CMakeLists.txt | 2 +-
@@ -21,5 +21,5 @@ index 8527963..37a5306 100644
      JUCE_PLUGINHOST_VST3=1
      JUCE_PLUGINHOST_VST=0
 -- 
-2.56.0
+2.56.1
 
