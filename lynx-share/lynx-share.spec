@@ -209,8 +209,10 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/lynx.desktop
 %{_metainfodir}/*
 %{_datadir}/mime/applications/*
 %{_datadir}/applications/*
-/%{_datadir}/%{name}/demos/*
-/%{_datadir}/%{name}/controllers/*
+%{_datadir}/%{name}/demos/*
+%{_datadir}/%{name}/controllers/*
+%{_datadir}/%{name}/jsfx/*
+%{_datadir}/%{name}/physmod/*
 
 %files -n license-%{name}
 %doc README.md CONTRIBUTING.md PRIVACY.md SECURITY.md THIRD_PARTY.md CODE_OF_CONDUCT.md docs/*
