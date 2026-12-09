@@ -4,7 +4,7 @@
 # Category: Effect
 
 Name: grm_guitar
-Version: 0.6.1
+Version: 0.7.0
 Release: 1%{?dist}
 Summary: A physically modelled acoustic guitar as a free VST3 / standalone plugin: every string, pick, palm, finger, body and room is a GRM network solved in C++, with a guitar roll that writes notes string by string
 License: AGPL-3.0-or-later
@@ -89,6 +89,9 @@ cp -ra %{__cmake_builddir}/GRMGuitar_artefacts/Release/VST3/* %{buildroot}/%{_li
 %{_libdir}/vst3/*
 
 %changelog
+* Wed Dec 09 2026 Yann Collette <ycollette.nospam@free.fr> - 0.7.0-1
+- update to 0.7.0-1
+
 * Fri Dec 04 2026 Yann Collette <ycollette.nospam@free.fr> - 0.6.1-1
 - update to 0.6.1-1
 
