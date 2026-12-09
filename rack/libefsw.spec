@@ -5,7 +5,7 @@
 
 Name: libefsw
 Summary: efsw is a C++ cross-platform file system watcher and notifier.
-Version: 1.7.4
+Version: 1.7.5
 Release: 1%{?dist}
 License: MIT
 URL: https://github.com/SpartanJ/efsw
@@ -68,6 +68,9 @@ The %{name}-static package contains static library for %{name}.
 %{_libdir}/*.a
 
 %changelog
+* Tue Dec 08 2026 Yann Collette <ycollette dot nospam at free.fr> 1.7.5-1
+- update to 1.7.5-1
+
 * Fri Dec 04 2026 Yann Collette <ycollette dot nospam at free.fr> 1.7.4-1
 - update to 1.7.4-1
 
