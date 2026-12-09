@@ -534,6 +534,12 @@
 | audiostrada                              | https://github.com/audiostrada/audiostrada                                                                                                                  |
 | dubli                                    | https://github.com/Livvux/dubli                                                                                                                             |
 | audio2midi                               | https://github.com/awesomeAE/audio2midi                                                                                                                     |
+| open-mastering-studio                    | https://github.com/aloomens/open-mastering-studio                                                                                                           |
+| clean-tone-studio                        | https://github.com/aloomens/clean-tone-studio                                                                                                               |
+| open-vocal-studio                        | https://github.com/aloomens/open-vocal-studio                                                                                                               |
+| open-drum-studio                         | https://github.com/aloomens/open-drum-studio                                                                                                                |
+| open-bass-studio                         | https://github.com/aloomens/open-bass-studio                                                                                                                |
+| Q-LiM                                    | https://github.com/GeorgeArtAcc/Q-LiM                                                                                                                       |
 
 Check the following URL:
 - https://github.com/jmantra/LogicalArdour
