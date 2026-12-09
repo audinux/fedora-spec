@@ -15,7 +15,7 @@ Vendor:       Audinux
 Distribution: Audinux
 
 # Usage: ./sg323-source.sh <TAG>
-#        ./sg323-source.sh 1.2.0
+#        ./sg323-source.sh 1.3.0
 
 Source0: SG-323.tar.gz
 Source1: sg323-source.sh
@@ -95,6 +95,9 @@ cp -ra %{__cmake_builddir}/SG323_artefacts/CLAP/* %{buildroot}/%{_libdir}/clap/
 %{_libdir}/clap/*
 
 %changelog
+* Tue Dec 08 2026 Yann Collette <ycollette.nospam@free.fr> - 1.3.0-2
+- update to 1.3.0-2
+
 * Tue Sep 01 2026 Yann Collette <ycollette.nospam@free.fr> - 1.2.0-2
 - update to 1.2.0-2
 
