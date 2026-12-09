@@ -4,11 +4,11 @@
 # Category: Audio, Synthesizer
 # Screenshot: bespokesynth.png
 
-%global commit0 8adb10cad39eecfd032d0244f6eabf472cc837b0
+%global commit0 b9bf1028d6d3ec6319ca6aa4fe39e4bccf00d27f
 
 Name: BespokeSynth-weekly
 Version: 1.3.10
-Release: 47%{?dist}
+Release: 48%{?dist}
 Summary: A software modular synth
 License: GPL-3.0-or-later
 URL: https://github.com/BespokeSynth/BespokeSynth
@@ -131,6 +131,9 @@ appstream-util validate-relax --nonet %{buildroot}%{_datadir}/metainfo/com.bespo
 %{_datadir}/metainfo/com.bespokesynth.BespokeSynth.metainfo.xml
 
 %changelog
+* Tue Dec 08 2026 Yann Collette <ycollette.nospam@free.fr> - 1.3.10-48
+- Update to 1.3.10-48 - b9bf1028d6d3ec6319ca6aa4fe39e4bccf00d27f
+
 * Wed Dec 02 2026 Yann Collette <ycollette.nospam@free.fr> - 1.3.10-47
 - Update to 1.3.10-47 - 8adb10cad39eecfd032d0244f6eabf472cc837b0
 
