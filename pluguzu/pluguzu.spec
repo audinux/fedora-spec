@@ -9,7 +9,7 @@
 
 Name: pluguzu
 Version: 0.0.1
-Release: 3%{?dist}
+Release: 4%{?dist}
 Summary: A standalone live coding text editor
 License: GPL-3.0-or-later
 URL: https://codeberg.org/TristanCacqueray/pluguzu
@@ -42,9 +42,11 @@ BuildRequires: libxkbcommon-x11-devel
 BuildRequires: dbus-devel
 BuildRequires: libsndfile-devel
 BuildRequires: python3
+BuildRequires: patchelf
 BuildRequires: chrpath
 
 Requires: license-%{name}
+Requires: common-%{name}
 
 %description
 The goal of pluguzu is to provide an easy to use environment to perform live code.
@@ -73,6 +75,7 @@ Common files for %{name}
 Summary: VST3 version of %{name}
 License: GPL-3.0-or-later
 Requires: license-%{name}
+Requires: common-%{name}
 
 %description -n vst3-%{name}
 VST3 version of %{name}
@@ -81,6 +84,7 @@ VST3 version of %{name}
 Summary: CLAP version of %{name}
 License: GPL-3.0-or-later
 Requires: license-%{name}
+Requires: common-%{name}
 
 %description -n clap-%{name}
 CLAP version of %{name}
@@ -138,21 +142,36 @@ export RUSTFLAGS="-C link-arg=-Wl,-rpath,\$ORIGIN -L $CWD/bin"
 
 %make_install
 
-install -m 755 -d %{buildroot}/%{_libdir}/
-install -m 755 bin/libpluguzu.so %{buildroot}/%{_libdir}/
-chrpath --delete %{buildroot}/%{_libdir}/libpluguzu.so
+# Use patchelf rather than chrpath: GHC bakes one rpath directory entry
+# per Haskell dependency (~50 for this project, one per cabal store
+# package), and chrpath is only able to overwrite an existing rpath
+# string in place -- it fails ("number of rpath exceeded 7" or similar)
+# once the original rpath is that large, and it cannot add one from
+# scratch either (e.g. after a "chrpath --delete"). patchelf has no such
+# limitation.
+install -m 755 -d %{buildroot}/%{_libdir}/pluguzu/
+install -m 755 bin/libpluguzu.so %{buildroot}/%{_libdir}/pluguzu/
+find "$PWD" -type f -name 'libHS*.so' -exec install -m 755 -t %{buildroot}/%{_libdir}/pluguzu/ {} +
+
+GHCLIBDIR=$(ghc --print-libdir)
+GHCBOOTDIR=$(find "$GHCLIBDIR" -maxdepth 1 -type d -name '*-inplace')
+chrpath --delete %{buildroot}/%{_libdir}/pluguzu/*.so
+patchelf --set-rpath "%{_libdir}/pluguzu:$GHCBOOTDIR" %{buildroot}/%{_libdir}/pluguzu/libpluguzu.so
 
 install -m 755 -d %{buildroot}/%{_bindir}/
 install -m 755 bin/pluguzu %{buildroot}/%{_bindir}/
 chrpath --delete %{buildroot}/%{_bindir}/pluguzu
+patchelf --set-rpath "%{_libdir}/pluguzu:$GHCBOOTDIR" %{buildroot}/%{_bindir}/pluguzu
 
 install -m 755 -d %{buildroot}/%{_libdir}/clap/
 install -m 755 bin/pluguzu.clap %{buildroot}/%{_libdir}/clap/
 chrpath --delete %{buildroot}/%{_libdir}/clap/pluguzu.clap
+patchelf --set-rpath "%{_libdir}/pluguzu:$GHCBOOTDIR" %{buildroot}/%{_libdir}/clap/pluguzu.clap
 
 install -m 755 -d %{buildroot}/%{_libdir}/vst3/
-cp -ra bin/pluguzu.vst3 %{buildroot}/%{_libdir}/vst3/
-chrpath --delete `find %{buildroot}/%{_libdir}/clap/ -name "*.so"`
+cp -raL bin/pluguzu.vst3 %{buildroot}/%{_libdir}/vst3/
+chrpath --delete `find %{buildroot}/%{_libdir}/vst3/ -name "*.so" ! -name "libpluguzu.so"`
+patchelf --set-rpath "%{_libdir}/pluguzu:$GHCBOOTDIR" `find %{buildroot}/%{_libdir}/vst3/ -name "*.so" ! -name "libpluguzu.so"`
 
 %files
 %{_bindir}/*
@@ -171,6 +190,14 @@ chrpath --delete `find %{buildroot}/%{_libdir}/clap/ -name "*.so"`
 %{_libdir}/clap/*
 
 %changelog
+* Wed Dec 09 2026 Yann Collette <ycollette.nospam@free.fr> - 0.0.1-4
+- chrpath -r (0.0.1-4) failed with a "number of rpath exceeded 7"-style
+  error: GHC bakes one rpath directory entry per Haskell dependency
+  (~50 for this project), and chrpath can only overwrite an existing
+  rpath string in place, not grow/rewrite one with that many entries,
+  nor add one from scratch after a delete. Switch to patchelf
+  --set-rpath, which has no such limitation.
+
 * Fri Dec 04 2026 Yann Collette <ycollette.nospam@free.fr> - 0.0.1-3
 - Dropping RUSTFLAGS (0.0.1-2) wasn't enough: the project's own
   .cargo/config.toml target-specific rustflags ("-L bin" and the $ORIGIN
