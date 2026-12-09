@@ -7,7 +7,7 @@
 %global debug_package %{nil}
 
 Name: bytebeat
-Version: 1.3.0
+Version: 1.3.1
 Release: 2%{?dist}
 Summary: Bytebeat player in Rust with a collection of many formulas from around the internet.
 License: MIT
@@ -110,6 +110,9 @@ desktop-file-validate %{buildroot}/%{_datadir}/applications/%{name}.desktop
 %{_datadir}/bytebeat/data/*
 
 %changelog
+* Tue Dec 08 2026 Yann Collette <ycollette.nospam@free.fr> - 1.3.1-2
+- update to 1.3.1-2
+
 * Tue Nov 24 2026 Yann Collette <ycollette.nospam@free.fr> - 1.3.0-2
 - update to 1.3.0-2
 
