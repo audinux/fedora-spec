@@ -7,7 +7,7 @@
 %global zig_version 0.14.0
 
 Name: floe
-Version: 2.0.8
+Version: 2.0.9
 Release: 2%{?dist}
 Summary: Sample library platform with a simple, powerful interface
 License: GPL-3.0-or-later
@@ -100,6 +100,9 @@ cp -vfr zig-out/.clap/* %{buildroot}/%{_libdir}/clap/
 %{_libdir}/clap/*
 
 %changelog
+* Tue Dec 08 2026 Yann Collette <ycollette.nospam@free.fr> - 2.0.9-2
+- update to 2.0.9-2
+
 * Sat Nov 28 2026 Yann Collette <ycollette.nospam@free.fr> - 2.0.8-2
 - update to 2.0.8-2
 
