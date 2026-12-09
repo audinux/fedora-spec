@@ -8,14 +8,14 @@
 
 # Global variables for github repository
 %global commit0 0381068925eda0319e4a0deab3f3879f2d577bfd
-%global gittag0 2.3.0
+%global gittag0 2.9.0
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-Xiehuo
-Version: 2.3.0
+Version: 2.9.0
 Release: 2%{?dist}
 Summary: Xiehuo plugin for Rack
 License: GPL-2.0-or-later
@@ -62,7 +62,7 @@ BuildRequires: jq
 
 %description
 Xiehuo plugin for Rack.
-High-fidelity 10-band spectral dissector (HPSS harmonic/noise/percussive separation).
+10-band spectral dissector: STFT + per-bin HPSS harmonic/noise/percussive separation, cepstral denoise gate, 8 harmonic bands + gated residual + percussive output, spectrum analyzer, 8 CV inputs. Aligned to M4L 26.11.08; VCV extensions: FFT-size switch, per-band gains, output trims.
 
 %prep
 %setup -n Rack
@@ -154,5 +154,5 @@ cp -r Xiehuo_plugin/dist/Xiehuo/* %{buildroot}%{_libexecdir}/Rack2/plugins/Xiehu
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.3.0-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.9.0-1
 - initial specfile

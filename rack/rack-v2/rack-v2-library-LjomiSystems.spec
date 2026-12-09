@@ -7,19 +7,19 @@
 %define use_static_rtaudio 0
 
 # Global variables for github repository
-%global commit0 c91624ec15bb9cf55079ec9cb13d36b4366412e7
-%global gittag0 2.1.0
+%global commit0 a8f687a22c680ef912396cbcb8598e34ccb45733
+%global gittag0 2.2.0
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-LjomiSystems
-Version: 2.1.0
+Version: 2.2.0
 Release: 2%{?dist}
 Summary: LjomiSystems plugin for Rack
 License: GPL-2.0-or-later
-URL: https://github.com/andyxr/ljomi_tracker
+URL: https://github.com/andyxr/ljomi-systems
 ExclusiveArch: x86_64 aarch64
 
 Vendor:       Audinux
@@ -29,7 +29,7 @@ Distribution: Audinux
 # ./rack-source.sh v2.1.3
 
 Source0: Rack.tar.gz
-Source1: https://github.com/andyxr/ljomi_tracker/archive/%{commit0}.tar.gz#/%{name}-%{shortcommit0}.tar.gz
+Source1: https://github.com/andyxr/ljomi-systems/archive/%{commit0}.tar.gz#/%{name}-%{shortcommit0}.tar.gz
 Source2: LjomiSystems_plugin.json
 Patch0: rack-v2-aarch64.patch
 
@@ -154,5 +154,5 @@ cp -r LjomiSystems_plugin/dist/LjomiSystems/* %{buildroot}%{_libexecdir}/Rack2/p
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.1.0-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.2.0-1
 - initial specfile
