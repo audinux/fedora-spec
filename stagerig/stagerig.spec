@@ -4,7 +4,7 @@
 # Category: Effect
 
 Name: stagerig
-Version: 0.1.150
+Version: 0.1.158
 Release: 1%{?dist}
 Summary: A live-performance plugin host for Linux
 License: GPL-2.0-or-later
@@ -15,7 +15,7 @@ Vendor:       Audinux
 Distribution: Audinux
 
 # Usage: ./stagerig-source.sh <TAG>
-#        ./stagerig-source.sh v0.1.150
+#        ./stagerig-source.sh v0.1.158
 
 Source0: stagerig.tar.gz
 Source1: stagerig-source.sh
@@ -112,6 +112,15 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/io.github.dguedry.Sta
 %{_mandir}/man1/*
 
 %changelog
+* Fri Dec 11 2026 Yann Collette <ycollette.nospam@free.fr> - 0.1.158-1
+- update to 0.1.158-1
+
+* Thu Dec 10 2026 Yann Collette <ycollette.nospam@free.fr> - 0.1.154-1
+- update to 0.1.154-1
+
+* Thu Dec 10 2026 Yann Collette <ycollette.nospam@free.fr> - 0.1.151-1
+- update to 0.1.151-1
+
 * Mon Dec 07 2026 Yann Collette <ycollette.nospam@free.fr> - 0.1.150-1
 - update to 0.1.150-1
 
