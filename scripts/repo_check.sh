@@ -1233,7 +1233,8 @@ https://github.com/innermost47/grm-guitar-vst
 https://github.com/jvitkauskas/m-flasher
 https://github.com/mod-audio/mod-gsynth-plugins
 https://codeberg.org/TristanCacqueray/pluguzu
-https://github.com/joakimeriksson/fm1-emu"
+https://github.com/joakimeriksson/fm1-emu
+https://github.com/GeorgeArtAcc/Q-LiM"
 
 # Missing repositories:
 # https://github.com/smbolton/stretchplayer (source on ycollet)
