@@ -7,15 +7,15 @@
 %define use_static_rtaudio 0
 
 # Global variables for github repository
-%global commit0 9a597a19ebf4dbc5b2418497470dbdc0c5a973e8
-%global gittag0 2.2.0
+%global commit0 ea7af65b9bd0f8a205f0c618a02b56d674db5e0f
+%global gittag0 2.3.2
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-SynTHBloK
-Version: 2.2.0
+Version: 2.3.2
 Release: 2%{?dist}
 Summary: SynTHBloK plugin for Rack
 License: GPL-2.0-or-later
@@ -154,5 +154,5 @@ cp -r SynTHBloK_plugin/dist/SynTHBloK/* %{buildroot}%{_libexecdir}/Rack2/plugins
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.2.0-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.3.2-1
 - initial specfile
