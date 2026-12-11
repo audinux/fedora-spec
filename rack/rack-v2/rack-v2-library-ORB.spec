@@ -8,14 +8,14 @@
 
 # Global variables for github repository
 %global commit0 6589f4e7bf2c1abcb7bee973df20695c80a7cd1c
-%global gittag0 2.6.0
+%global gittag0 2.9.0
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-ORB
-Version: 2.6.0
+Version: 2.9.0
 Release: 2%{?dist}
 Summary: ORB plugin for Rack
 License: GPL-2.0-or-later
@@ -154,5 +154,5 @@ cp -r ORB_plugin/dist/ORB/* %{buildroot}%{_libexecdir}/Rack2/plugins/ORB/
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.6.0-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.9.0-1
 - initial specfile
