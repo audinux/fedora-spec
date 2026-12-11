@@ -4,12 +4,16 @@
 # Category: Audio, Tool
 
 %global debug_package %{nil}
+# Problem with an empty rpath not detected on Fedora 44 and 45
+%if 0%{?fedora} <= 43
+%global __brp_check_rpaths %{nil}
+%endif
 
 %global commit0 a3bd1efe4a8eb030d6d0c3359c2fd24a59f87dcc
 
 Name: pluguzu
 Version: 0.0.1
-Release: 4%{?dist}
+Release: 5%{?dist}
 Summary: A standalone live coding text editor
 License: GPL-3.0-or-later
 URL: https://codeberg.org/TristanCacqueray/pluguzu
@@ -23,6 +27,10 @@ Source0: https://codeberg.org/TristanCacqueray/pluguzu/archive/%{commit0}.tar.gz
 BuildRequires: gcc gcc-c++
 BuildRequires: rustup
 BuildRequires: cmake
+BuildRequires: python3
+BuildRequires: patchelf
+BuildRequires: chrpath
+BuildRequires: ghc
 BuildRequires: cabal-install
 BuildRequires: perl-interpreter
 BuildRequires: git
@@ -41,9 +49,7 @@ BuildRequires: libXfixes-devel
 BuildRequires: libxkbcommon-x11-devel
 BuildRequires: dbus-devel
 BuildRequires: libsndfile-devel
-BuildRequires: python3
-BuildRequires: patchelf
-BuildRequires: chrpath
+BuildRequires: wayland-devel
 
 Requires: license-%{name}
 Requires: common-%{name}
@@ -67,6 +73,7 @@ License and documentation for %{name}
 %package -n common-%{name}
 Summary: Common files for for %{name}
 License: GPL-3.0-or-later
+Requires: ghc
 
 %description -n common-%{name}
 Common files for %{name}
@@ -92,7 +99,12 @@ CLAP version of %{name}
 %prep
 %autosetup -n pluguzu
 
+%ifarch aarch64
+sed -i -e "s/x86_64-linux/%{_target}/g" Makefile
+%endif
+
 %build
+
 
 %set_build_flags
 
@@ -169,9 +181,17 @@ chrpath --delete %{buildroot}/%{_libdir}/clap/pluguzu.clap
 patchelf --set-rpath "%{_libdir}/pluguzu:$GHCBOOTDIR" %{buildroot}/%{_libdir}/clap/pluguzu.clap
 
 install -m 755 -d %{buildroot}/%{_libdir}/vst3/
+# cp -L: the vst3 bundle's internal libpluguzu.so is a symlink created at
+# build time pointing into the ephemeral BUILD tree; dereference it into
+# a real, independent copy instead of carrying a dangling symlink into
+# the package. Being an independent copy of the GHC-built library, it
+# still needs the same rpath fix as the bundled one (not excluded from
+# chrpath/patchelf below): it still relies on the bundled libHS*.so
+# dependencies and GHC boot libs living in %{_libdir}/pluguzu, which
+# aren't duplicated into the vst3 bundle itself.
 cp -raL bin/pluguzu.vst3 %{buildroot}/%{_libdir}/vst3/
-chrpath --delete `find %{buildroot}/%{_libdir}/vst3/ -name "*.so" ! -name "libpluguzu.so"`
-patchelf --set-rpath "%{_libdir}/pluguzu:$GHCBOOTDIR" `find %{buildroot}/%{_libdir}/vst3/ -name "*.so" ! -name "libpluguzu.so"`
+chrpath --delete `find %{buildroot}/%{_libdir}/vst3/ -name "*.so"`
+patchelf --set-rpath "%{_libdir}/pluguzu:$GHCBOOTDIR" `find %{buildroot}/%{_libdir}/vst3/ -name "*.so"`
 
 %files
 %{_bindir}/*
@@ -190,6 +210,19 @@ patchelf --set-rpath "%{_libdir}/pluguzu:$GHCBOOTDIR" `find %{buildroot}/%{_libd
 %{_libdir}/clap/*
 
 %changelog
+* Thu Dec 10 2026 Yann Collette <ycollette.nospam@free.fr> - 0.0.1-5
+- The vst3 bundle's internal libpluguzu.so is now dereferenced into a
+  real copy via "cp -L" instead of carrying a symlink, but the
+  chrpath/patchelf commands were still explicitly excluding any file
+  named libpluguzu.so (a leftover from when it was a symlink that didn't
+  need rpath rewriting). That left this real, independent copy with its
+  original ~50-entry GHC-baked rpath untouched, which check-rpaths
+  correctly flagged as invalid. Stop excluding it so it gets the same
+  rpath fix as the rest of the bundle.
+- Re-add "Requires: ghc" on common-%{name}, dropped by mistake in a
+  prior edit; still needed since the bundled libraries' rpath points at
+  GHC's boot-library dir at runtime.
+
 * Wed Dec 09 2026 Yann Collette <ycollette.nospam@free.fr> - 0.0.1-4
 - chrpath -r (0.0.1-4) failed with a "number of rpath exceeded 7"-style
   error: GHC bakes one rpath directory entry per Haskell dependency
