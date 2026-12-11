@@ -5,7 +5,7 @@
 
 Name: spek
 Version: 0.8.5
-Release: 2%{?dist}
+Release: 3%{?dist}
 Summary: Acoustic spectrum analyser
 License: GPL-3.0-or-later
 URL: https://github.com/alexkay/spek
@@ -66,6 +66,9 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}.desktop
 %{_mandir}/man1/spek.1.gz
 
 %changelog
+* Thu Dec 10 2026 Yann Collette <ycollette.nospam@free.fr> - 0.8.5-3
+- update to 0.8.5-3 - rebuild
+
 * Sat Feb 01 2025 Yann Collette <ycollette.nospam@free.fr> - 0.8.5-2
 - update to 0.8.5-2 - try to fix ffmpeg dependency
 
