@@ -539,7 +539,8 @@
 | open-vocal-studio                        | https://github.com/aloomens/open-vocal-studio                                                                                                               |
 | open-drum-studio                         | https://github.com/aloomens/open-drum-studio                                                                                                                |
 | open-bass-studio                         | https://github.com/aloomens/open-bass-studio                                                                                                                |
-| Q-LiM                                    | https://github.com/GeorgeArtAcc/Q-LiM                                                                                                                       |
+| alias                                    | https://github.com/SpacekidLabs/alias                                                                                                                       |
+| fax                                      | https://github.com/SpacekidLabs/fax                                                                                                                         |
 
 Check the following URL:
 - https://github.com/jmantra/LogicalArdour
