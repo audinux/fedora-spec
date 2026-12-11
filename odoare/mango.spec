@@ -1,10 +1,10 @@
 # Status: active
-# Tag: Jack, Alsa, Distortion
-# Type: Plugin, Standalone, VST3
+# Tag: Distortion
+# Type: Plugin, Standalone, VST3, CLAP
 # Category: Effect
 
 Name: mango
-Version: 0.2.1
+Version: 0.2.2
 Release: 1%{?dist}
 Summary: Modular sound glitcher / mangler
 License: AGPL-3.0-or-later
@@ -135,6 +135,9 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}.desktop
 %{_libdir}/clap/*
 
 %changelog
+* Fri Dec 11 2026 Yann Collette <ycollette.nospam@free.fr> - 0.2.2-1
+- update to 0.2.2-1
+
 * Sun Nov 29 2026 Yann Collette <ycollette.nospam@free.fr> - 0.2.1-1
 - update to 0.2.1-1
 
