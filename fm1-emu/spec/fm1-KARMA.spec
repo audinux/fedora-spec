@@ -1,0 +1,37 @@
+# Status: active
+# Tag: Synthesizer, Firmware
+# Type: FM1
+# Category: Synthesizer
+
+Name: fm1-KARMA
+Version: 3.1.6
+Release: 1%{?dist}
+Summary: A four-track groovebox: an acid bass or a Juno-style poly, physical modelling, two dozen synthesis models and a drum synth. A 64-step sequencer with song mode, generators that write parts on one chord plan, pixel characters, and USB audio with six stems, MIDI out and DAW sync.
+License: GPL-3.0
+URL: https://github.com/eatyourgreensstudio-dotcom/karma-fm1
+ExclusiveArch: x86_64 aarch64
+
+Vendor:       Audinux
+Distribution: Audinux
+
+BuildArch: noarch
+
+Source0: https://thefirmwarehub.com/fw/karma-3.1.6.fwsc
+
+%description
+A four-track groovebox: an acid bass or a Juno-style poly, physical modelling, two dozen synthesis models and a drum synth. A 64-step sequencer with song mode, generators that write parts on one chord plan, pixel characters, and USB audio with six stems, MIDI out and DAW sync.
+
+%prep
+%setup -T -c -n fm1-%{name}
+
+%install
+
+install -m755 -d %{buildroot}/%{_datadir}/fm1-firmware/
+install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
+
+%files
+%{_datadir}/fm1-firmware/*
+
+%changelog
+* Mon Dec 14 2026 Yann Collette <ycollette.nospam@free.fr> - 3.1.6-1
+- update to Mon Dec 14 2026-1
