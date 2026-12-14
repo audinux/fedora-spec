@@ -7,7 +7,7 @@
 
 Name: fm1-emu
 Version: 0.6.0
-Release: 1%{?dist}
+Release: 2%{?dist}
 Summary: Emulator for the M-VAVE FM-1 pocket synth: runs its firmwares unchanged in the browser and natively
 License: MIT
 URL: https://github.com/joakimeriksson/fm1-emu
@@ -61,7 +61,7 @@ VST3 version of %{name}
 %package -n clap-%{name}
 Summary: CLAP version of %{name}
 License: MIT
-Requires: license%{name}
+Requires: license-%{name}
 
 %description -n clap-%{name}
 CLAP version of %{name}
@@ -122,6 +122,9 @@ install -m 755 crates/fm1-plugin/target/release/libfm1_plugin.so %{buildroot}%{_
 %{_libdir}/clap/*
 
 %changelog
+* Fri Dec 11 2026 Yann Collette <ycollette.nospam@free.fr> - 0.6.0-2
+- update to 0.6.0-2 - fix a typo
+
 * Thu Dec 10 2026 Yann Collette <ycollette.nospam@free.fr> - 0.6.0-1
 - update to 0.6.0-1
 
