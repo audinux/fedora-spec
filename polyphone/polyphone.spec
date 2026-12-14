@@ -4,7 +4,7 @@
 # Category: Audio, Tool
 
 Name: polyphone
-Version: 2.7.3
+Version: 2.7.4
 Release: 4%{?dist}
 Summary: Sound font editor
 URL: https://www.polyphone.io
@@ -105,6 +105,9 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/*.desktop
 %{_datadir}/metainfo/*
 
 %changelog
+* Mon Dec 14 2026 Yann Collette <ycollette.nospam@free.fr> - 2.7.4-4
+- update to 2.7.4-4
+
 * Mon Nov 23 2026 Yann Collette <ycollette.nospam@free.fr> - 2.7.3-4
 - update to 2.7.3-4
 
