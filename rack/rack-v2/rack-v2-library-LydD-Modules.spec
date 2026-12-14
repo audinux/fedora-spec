@@ -7,15 +7,15 @@
 %define use_static_rtaudio 0
 
 # Global variables for github repository
-%global commit0 35f23257da838949c4571c6df7cd700178427dac
-%global gittag0 2.0.32
+%global commit0 74b64556fcc0eeee680bc94e1f36914448325853
+%global gittag0 2.0.42
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-LydD-Modules
-Version: 2.0.32
+Version: 2.0.42
 Release: 2%{?dist}
 Summary: LydD-Modules plugin for Rack
 License: GPL-2.0-or-later
@@ -148,11 +148,11 @@ cd LydD-Modules_plugin
 %install
 
 mkdir -p %{buildroot}%{_libexecdir}/Rack2/plugins/LydD-Modules/
-cp -r LydD-Modules_plugin/dist/LydD-Modules/* %{buildroot}%{_libexecdir}/Rack2/plugins/LydD-Modules/
+cp -r LydD-Modules_plugin/dist/LydD-Modules_DEV/* %{buildroot}%{_libexecdir}/Rack2/plugins/LydD-Modules/
 
 %files
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.0.32-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.0.42-1
 - initial specfile

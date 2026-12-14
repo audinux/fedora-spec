@@ -8,14 +8,14 @@
 
 # Global variables for github repository
 %global commit0 2cb4e2d71d5ea1f3ed30a2d1bceb4b3975c3e6c7
-%global gittag0 2.5.3
+%global gittag0 2.6.0
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-AmbientModules
-Version: 2.5.3
+Version: 2.6.0
 Release: 2%{?dist}
 Summary: AmbientModules plugin for Rack
 License: GPL-2.0-or-later
@@ -62,7 +62,7 @@ BuildRequires: jq
 
 %description
 AmbientModules plugin for Rack.
-Blank module
+Resizable blank panel (3 to 32 HP)
 
 %prep
 %setup -n Rack
@@ -154,5 +154,5 @@ cp -r AmbientModules_plugin/dist/AmbientModules/* %{buildroot}%{_libexecdir}/Rac
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.5.3-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.6.0-1
 - initial specfile

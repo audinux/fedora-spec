@@ -8,14 +8,14 @@
 
 # Global variables for github repository
 %global commit0 b9d77ecc8f013958813fc22ff7eba9feb31cb69e
-%global gittag0 2.1.0
+%global gittag0 2.2.0
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-BerserkAudio
-Version: 2.1.0
+Version: 2.2.0
 Release: 2%{?dist}
 Summary: BerserkAudio plugin for Rack
 License: GPL-2.0-or-later
@@ -154,5 +154,5 @@ cp -r BerserkAudio_plugin/dist/BerserkAudio/* %{buildroot}%{_libexecdir}/Rack2/p
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.1.0-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.2.0-1
 - initial specfile
