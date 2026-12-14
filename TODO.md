@@ -541,6 +541,13 @@
 | open-bass-studio                         | https://github.com/aloomens/open-bass-studio                                                                                                                |
 | alias                                    | https://github.com/SpacekidLabs/alias                                                                                                                       |
 | fax                                      | https://github.com/SpacekidLabs/fax                                                                                                                         |
+| drumany                                  | https://github.com/Zebaztian2525/drumany                                                                                                                    |
+| BTONE                                    | https://github.com/btonedev-coder/BTONE                                                                                                                     |
+| frost-gp5                                | https://github.com/freelender/frost-gp5                                                                                                                     |
+| synkopa                                  | https://github.com/miskibin/synkopa                                                                                                                         |
+| audiostrada                              | https://github.com/audiostrada/audiostrada                                                                                                                  |
+| hypnomix                                 | https://github.com/drtranceypants/hypnomix                                                                                                                  |
+| SauceEQ                                  | https://github.com/OpenSauce/SauceEQ                                                                                                                        |
 
 Check the following URL:
 - https://github.com/jmantra/LogicalArdour
