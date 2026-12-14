@@ -4,7 +4,7 @@
 # Category: Effect 
 
 Name: fire
-Version: 2.1.0
+Version: 2.1.1
 Release: 2%{?dist}
 Summary: This is a distortion plugin developed by Wings
 License: GPL-2.0-or-later
@@ -23,7 +23,7 @@ Distribution: Audinux
 #  CMakeLists.txt:53 (include)
   
 # Usage: ./fire-source.sh <TAG>
-#        ./fire-source.sh v2.1.0
+#        ./fire-source.sh v2.1.1
 
 Source0: Fire.tar.gz
 Source1: fire-source.sh
@@ -79,9 +79,13 @@ CLAP version of %{name}
 %prep
 %autosetup -n Fire
 
+sed -i -e "/JuceCallbackSafety/d" CMakeLists.txt
+sed -i -e "/include(Tests)/d" CMakeLists.txt
+sed -i -e "/include(Benchmarks)/d" CMakeLists.txt
+
 %build
 
-%cmake
+%cmake -DFIRE_INSTALL_PLUGINS_DEFAULT=OFF
 %cmake_build
 
 %install
@@ -103,6 +107,9 @@ cp -ra %{__cmake_builddir}/Fire_artefacts/CLAP/* %{buildroot}/%{_libdir}/clap/
 %{_libdir}/clap/*
 
 %changelog
+* Sat Dec 12 2026 Yann Collette <ycollette.nospam@free.fr> - 2.1.1-2
+- update to 2.1.1-2
+
 * Sun Nov 15 2026 Yann Collette <ycollette.nospam@free.fr> - 2.1.0-2
 - update to 2.1.0-2
 
