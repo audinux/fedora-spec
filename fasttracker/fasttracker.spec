@@ -4,7 +4,7 @@
 # Category: Audio, Sequencer
 
 Name: fasttracker2
-Version: 2.30
+Version: 2.31
 Release: 3%{?dist}
 Summary: Module tracker software for creating music
 License: GPL-3.0-or-later
@@ -137,6 +137,9 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}-alsa.desktop
 %{_datadir}/applications/*
 
 %changelog
+* Sat Dec 12 2026 Yann Collette <ycollette.nospam@free.fr> - 2.31-3
+- update to 2.31-3
+
 * Mon Nov 30 2026 Yann Collette <ycollette.nospam@free.fr> - 2.30-3
 - update to 2.30-3
 
