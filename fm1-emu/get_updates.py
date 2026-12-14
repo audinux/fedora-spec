@@ -19,4 +19,6 @@ with open('updates_new.txt', 'w', encoding="utf-8") as f:
         if url and pkg:
             url = url.replace('/issues', '')
             download_url = 'https://thefirmwarehub.com/' + pkg + '\n'
+            if not pkg.startswith('fw'):
+                download_url = pkg + '\n'
             f.write(download_url)
