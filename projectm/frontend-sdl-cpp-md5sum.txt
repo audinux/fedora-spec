@@ -1,0 +1,1 @@
+50f3dad7f60c007052a7eb91cdf193b2  frontend-sdl-cpp.tar.gz

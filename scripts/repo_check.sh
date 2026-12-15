@@ -1092,7 +1092,8 @@ https://github.com/jvitkauskas/m-flasher
 https://github.com/mod-audio/mod-gsynth-plugins
 https://codeberg.org/TristanCacqueray/pluguzu
 https://github.com/joakimeriksson/fm1-emu
-https://github.com/GeorgeArtAcc/Q-LiM"
+https://github.com/GeorgeArtAcc/Q-LiM
+https://github.com/projectM-visualizer/frontend-sdl-cpp"
 
 # Missing repositories:
 # https://github.com/smbolton/stretchplayer (source on ycollet)
