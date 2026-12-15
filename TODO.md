@@ -548,6 +548,8 @@
 | audiostrada                              | https://github.com/audiostrada/audiostrada                                                                                                                  |
 | hypnomix                                 | https://github.com/drtranceypants/hypnomix                                                                                                                  |
 | SauceEQ                                  | https://github.com/OpenSauce/SauceEQ                                                                                                                        |
+| frontend-sdl-cpp                         | https://github.com/projectM-visualizer/frontend-sdl-cpp                                                                                                     |
+| knightcat                                | https://github.com/knightsnare/knightcat                                                                                                                    |
 
 Check the following URL:
 - https://github.com/jmantra/LogicalArdour
