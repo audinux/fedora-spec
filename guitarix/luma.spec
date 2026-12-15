@@ -5,7 +5,7 @@
 # Screenshot: luma.png
 
 Name: luma
-Version: 0.1.0
+Version: 0.2.0
 Release: 2%{?dist}
 Summary: A minimal LV2 host for Linux that runs LV2 plugins with X11 user interfaces using JACK for audio
 License: GPL-2.0-or-later
@@ -16,7 +16,7 @@ Vendor:       Audinux
 Distribution: Audinux
 
 # ./brummer10-source.sh <project> <tag>
-# ./brummer10-source.sh luma v0.1.0
+# ./brummer10-source.sh luma v0.2.0
 
 Source0: luma.tar.gz
 Source1: brummer10-source.sh
@@ -100,6 +100,9 @@ install -m 644 bin/Luma.clap %{buildroot}%{_libdir}/clap/
 %{_libdir}/clap/*
 
 %changelog
+* Mon Dec 14 2026 Yann Collette <ycollette.nospam@free.fr> - 0.2.0-2
+- update to 0.2.0-2
+
 * Tue Dec 08 2026 Yann Collette <ycollette.nospam@free.fr> - 0.1.0-2
 - update to 0.1.0-2
 
