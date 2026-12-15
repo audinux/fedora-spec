@@ -7,7 +7,7 @@
 %global _cmake_shared_libs %{nil}
 
 Name: tone3000
-Version: 0.0.12
+Version: 0.0.14
 Release: 1%{?dist}
 Summary: TONE3000 plugin
 License: MIT
@@ -18,7 +18,7 @@ Vendor:       Audinux
 Distribution: Audinux
 
 # Usage: ./tone3000-source.sh <TAG>
-#        ./tone3000-source.sh v0.0.12
+#        ./tone3000-source.sh v0.0.14
 
 Source0: tone3000-plugin.tar.gz
 Source1: tone3000-source.sh
@@ -84,7 +84,8 @@ CLAP version of %{name}
 
 %build
 
-# T3K_PUBLISHABLE_KEY=t3k_pub_Ej7NYu-huVjA5TwLPTb_7xTblnD4ghQG
+export T3K_PUBLISHABLE_KEY=t3k_pub_Ej7NYu-huVjA5TwLPTb_7xTblnD4ghQG
+
 %cmake -DCMAKE_POLICY_VERSION_MINIMUM=3.5
 %cmake_build
 
@@ -123,6 +124,9 @@ cp -ra resources/factory-presets/* %{buildroot}/%{_datadir}/%{name}/factory-pres
 %{_libdir}/lv2/*
 
 %changelog
+* Tue Dec 15 2026 Yann Collette <ycollette.nospam@free.fr> - 0.0.14-1
+- update to 0.0.14-1
+
 * Tue Oct 06 2026 Yann Collette <ycollette.nospam@free.fr> - 0.0.12-1
 - update to 0.0.12-1
 
