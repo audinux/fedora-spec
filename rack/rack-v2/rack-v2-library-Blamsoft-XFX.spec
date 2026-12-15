@@ -144,6 +144,8 @@ cp -n %{SOURCE2} Blamsoft-XFX_plugin/plugin.json || true
 sed -i '/^[[:space:]]*#else[[:space:]]*$/a\    #include <immintrin.h>' include/simd/common.hpp
 %endif
 
+sed -i -e "s|-include force_link_glibc_2.23.h||g" Blamsoft-XFX_plugin/Makefile
+
 %build
 
 cd Blamsoft-XFX_plugin
