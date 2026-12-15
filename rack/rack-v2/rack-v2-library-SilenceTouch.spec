@@ -8,14 +8,14 @@
 
 # Global variables for github repository
 %global commit0 0f7a4824e9e43a3ffc9f1e1aa9c5de1dad26ab7b
-%global gittag0 2.1.2
+%global gittag0 2.2.0
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-SilenceTouch
-Version: 2.1.2
+Version: 2.2.0
 Release: 2%{?dist}
 Summary: SilenceTouch plugin for Rack
 License: GPL-2.0-or-later
@@ -154,5 +154,5 @@ cp -r SilenceTouch_plugin/dist/SilenceTouch/* %{buildroot}%{_libexecdir}/Rack2/p
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.1.2-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.2.0-1
 - initial specfile

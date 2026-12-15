@@ -8,14 +8,14 @@
 
 # Global variables for github repository
 %global commit0 5414366f83aa464e4eea3bb5dcdb4e88b1a5c8a5
-%global gittag0 2.0.0
+%global gittag0 2.0.4
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-Blamsoft-XFX
-Version: 2.0.0
+Version: 2.0.4
 Release: 2%{?dist}
 Summary: Blamsoft-XFX plugin for Rack
 License: GPL-2.0-or-later
@@ -160,5 +160,5 @@ cp -r Blamsoft-XFX_plugin/dist/Blamsoft-XFX/* %{buildroot}%{_libexecdir}/Rack2/p
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.0.0-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.0.4-1
 - initial specfile

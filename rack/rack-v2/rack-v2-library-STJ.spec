@@ -7,15 +7,15 @@
 %define use_static_rtaudio 0
 
 # Global variables for github repository
-%global commit0 d5421433484aa05c39a7a82c98d038bbe205f273
-%global gittag0 2.13.2
+%global commit0 4dc224af0f59565d7f65ef2ed380bc3f4f83acf6
+%global gittag0 2.16.1
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-STJ
-Version: 2.13.2
+Version: 2.16.1
 Release: 2%{?dist}
 Summary: STJ plugin for Rack
 License: GPL-2.0-or-later
@@ -154,5 +154,5 @@ cp -r STJ_plugin/dist/STJ/* %{buildroot}%{_libexecdir}/Rack2/plugins/STJ/
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.13.2-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.16.1-1
 - initial specfile

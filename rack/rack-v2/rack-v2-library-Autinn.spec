@@ -8,14 +8,14 @@
 
 # Global variables for github repository
 %global commit0 abf9831c66d2b5b5a16538516c7eba09f6d4c8b3
-%global gittag0 2.6.40
+%global gittag0 2.6.41
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-Autinn
-Version: 2.6.40
+Version: 2.6.41
 Release: 2%{?dist}
 Summary: Autinn plugin for Rack
 License: GPL-2.0-or-later
@@ -154,5 +154,5 @@ cp -r Autinn_plugin/dist/Autinn/* %{buildroot}%{_libexecdir}/Rack2/plugins/Autin
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.6.40-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.6.41-1
 - initial specfile
