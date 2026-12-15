@@ -6,11 +6,11 @@
 
 %global debug_package %{nil}
 
-%global commit0 397f9cf72ab330a128b844f7ceabb44503709648
+%global commit0 4e898b0089a3a22b2a1d5c30d3914e8b883bbf31
 
 Name: hydra-rust
 Version: 0.0.1
-Release: 34%{?dist}
+Release: 36%{?dist}
 Summary: Prototype of hydra remade in Rust
 License: AGPL-3.0-or-later
 URL: https://github.com/sova-org/hydra-rust
@@ -25,6 +25,7 @@ Source1: hydra-examples.tar.gz
 BuildRequires: gcc gcc-c++
 BuildRequires: git
 BuildRequires: rustup
+BuildRequires: python3
 BuildRequires: clang-devel
 BuildRequires: xcb-util-wm-devel
 BuildRequires: libXcursor-devel
@@ -35,7 +36,7 @@ BuildRequires: pkgconfig(jack)
 BuildRequires: alsa-lib-devel
 BuildRequires: libv4l-devel
 BuildRequires: wayland-devel
-BuildRequires: python3
+BuildRequires: pipewire-devel
 BuildRequires: desktop-file-utils
 
 Requires: (ffmpeg or ffmpeg-free)
@@ -166,6 +167,12 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}.desktop
 %{_libdir}/clap/*
 
 %changelog
+* Tue Dec 15 2026 Yann Collette <ycollette.nospam@free.fr> - 0.0.1-36
+- update to 0.0.1-36 - update to last master
+
+* Mon Dec 14 2026 Yann Collette <ycollette.nospam@free.fr> - 0.0.1-35
+- update to 0.0.1-35 - update to last master
+
 * Mon Dec 14 2026 Yann Collette <ycollette.nospam@free.fr> - 0.0.1-34
 - update to 0.0.1-34 - update to last master
 
