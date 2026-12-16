@@ -4,8 +4,8 @@
 # Category: Synthesizer
 
 Name: fm1-Seamonster_Choir
-Version: 2.8.0-beta
-Release: 1%{?dist}
+Version: 2.8.0
+Release: 1.beta%{?dist}
 Summary: Play twenty sea monsters on a touch keyboard. Build a four-part choir, teach it a 32-step loop, or trade two calls and two replies. Dive an octave, add a cavern echo, or catch a two-second sound and play it backwards.
 License: MPL-2.0
 URL: https://github.com/cofab-apps/abyss-1
@@ -33,5 +33,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Mon Dec 14 2026 Yann Collette <ycollette.nospam@free.fr> - 2.8.0-beta-1
-- update to Mon Dec 14 2026-1
+* Wed Dec 16 2026 Yann Collette <ycollette.nospam@free.fr> - 2.8.0-1
+- update to Wed Dec 16 2026-1

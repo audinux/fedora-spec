@@ -4,8 +4,8 @@
 # Category: Synthesizer
 
 Name: fm1-Mini-Ju08
-Version: 08-1.00
-Release: 1%{?dist}
+Version: 08
+Release: 1.1.00%{?dist}
 Summary: A Jupiter-8 style synthesizer for the M-VAVE FM-1 (both hardware versions). Eight voices in two parts (Whole, Dual, Split or 2-Part), two VCOs per voice with sync and cross mod, HPF and 12/24 dB ladder VCF, two ADSRs, LFO, arpeggiator and polyphonic portamento, 64 patches. Chorus and 17 MFX types…
 License: GPL-3.0
 URL: https://github.com/eldontyrellcorp/Mini-Ju08
@@ -33,5 +33,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Mon Dec 14 2026 Yann Collette <ycollette.nospam@free.fr> - 08-1.00-1
-- update to Mon Dec 14 2026-1
+* Wed Dec 16 2026 Yann Collette <ycollette.nospam@free.fr> - 08-1
+- update to Wed Dec 16 2026-1

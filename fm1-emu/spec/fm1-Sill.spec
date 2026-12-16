@@ -4,8 +4,8 @@
 # Category: Synthesizer
 
 Name: fm1-Sill
-Version: 1.0.4-c5cfe9e
-Release: 1%{?dist}
+Version: 1.0.4
+Release: 1.c5cfe9e%{?dist}
 Summary: Generative 90s eurodance, pickled in 1995. Press PLAY and Sill writes a song and plays it: offbeat basses, piano and supersaw stabs, a chorus hook with a choir and a key change for the last chorus. Ten styles; steer it with four knobs, break it down, push the key up and play the hook yourself.
 License: GPL-3.0
 URL: https://github.com/delirioux/sill
@@ -33,5 +33,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Mon Dec 14 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0.4-c5cfe9e-1
-- update to Mon Dec 14 2026-1
+* Wed Dec 16 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0.4-1
+- update to Wed Dec 16 2026-1

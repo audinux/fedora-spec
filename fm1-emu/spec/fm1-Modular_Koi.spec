@@ -4,8 +4,8 @@
 # Category: Synthesizer
 
 Name: fm1-Modular_Koi
-Version: 0.1.3-beta
-Release: 1%{?dist}
+Version: 0.1.3
+Release: 1.beta%{?dist}
 Summary: Modular Koi turns the FM-1 into a steel tongue drum played with your thumbs, held like a handheld console. Every note falls like a drop into a pond where koi swim; rain answers your phrases and night falls. A tape recorder keeps your sketches. Calm, made by a composer.
 License: GPL-3.0
 URL: https://github.com/bunglesociety/modular-koi
@@ -33,5 +33,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Mon Dec 14 2026 Yann Collette <ycollette.nospam@free.fr> - 0.1.3-beta-1
-- update to Mon Dec 14 2026-1
+* Wed Dec 16 2026 Yann Collette <ycollette.nospam@free.fr> - 0.1.3-1
+- update to Wed Dec 16 2026-1

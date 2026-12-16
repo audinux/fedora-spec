@@ -4,7 +4,7 @@
 # Category: Synthesizer
 
 Name: fm1-Radio_To_Drone
-Version: 1.0.8
+Version: 1.0.9
 Release: 1%{?dist}
 Summary: Tune in to 489 live radio streams and listen to field recordings from around the world over Wi-Fi on the M-VAVE FM-1. Sample what you hear across three tracks, shape it with Clip, Grain, and Stretch, and build evolving soundscapes with Euclidean patterns, Orbit, and effects.
 License: MPL-2.0
@@ -16,7 +16,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/radiotodrone-1.0.8.fwsc
+Source0: https://thefirmwarehub.com/fw/radiotodrone-1.0.9.fwsc
 
 %description
 Tune in to 489 live radio streams and listen to field recordings from around the world over Wi-Fi on the M-VAVE FM-1. Sample what you hear across three tracks, shape it with Clip, Grain, and Stretch, and build evolving soundscapes with Euclidean patterns, Orbit, and effects.
@@ -33,5 +33,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Wed Dec 16 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0.8-1
+* Wed Dec 16 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0.9-1
 - update to Wed Dec 16 2026-1

@@ -4,8 +4,8 @@
 # Category: Synthesizer
 
 Name: fm1-TRIBE
-Version: 0.3-beta
-Release: 1%{?dist}
+Version: 0.3
+Release: 1.beta%{?dist}
 Summary: A ten-track groovebox where any engine plays on any track: kicks, 909 and 808 voices, the 303, sixteen clips a track, scatter effects and four master knobs you assign. Built on X0X.
 License: GPL-3.0
 URL: https://github.com/apiel/fm1-tribe
@@ -33,5 +33,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Mon Dec 14 2026 Yann Collette <ycollette.nospam@free.fr> - 0.3-beta-1
-- update to Mon Dec 14 2026-1
+* Wed Dec 16 2026 Yann Collette <ycollette.nospam@free.fr> - 0.3-1
+- update to Wed Dec 16 2026-1

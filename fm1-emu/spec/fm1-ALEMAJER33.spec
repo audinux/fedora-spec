@@ -4,9 +4,9 @@
 # Category: Synthesizer
 
 Name: fm1-ALEMAJER33
-Version: 0.6.2
+Version: 0.7.1
 Release: 1%{?dist}
-Summary: Explore six generative worlds, from spacious ambient to hypnotic beats. Shape bass, drums and pads, bend tape echoes and bring in synthesized water and wildlife. Portal moves between worlds while the tempo stays steady. Interface in Brazilian Portuguese.
+Summary: Ten worlds. One infinite journey. A generative psychedelic instrument exploring deep bass, hypnotic drums, ancestral rhythms, alien voices and organic soundscapes. MORPH 2.0 connects ten unique worlds. PORTAL creates continuous sonic journeys. Global BPM, MATA, MELTDOWN and live performance…
 License: GPL-3.0
 URL: https://github.com/alemajer/ALEMAJER33
 ExclusiveArch: x86_64 aarch64
@@ -16,10 +16,10 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/alemajer33-0.6.2.fwsc
+Source0: https://thefirmwarehub.com/fw/alemajer33-0.7.1.fwsc
 
 %description
-Explore six generative worlds, from spacious ambient to hypnotic beats. Shape bass, drums and pads, bend tape echoes and bring in synthesized water and wildlife. Portal moves between worlds while the tempo stays steady. Interface in Brazilian Portuguese.
+Ten worlds. One infinite journey. A generative psychedelic instrument exploring deep bass, hypnotic drums, ancestral rhythms, alien voices and organic soundscapes. MORPH 2.0 connects ten unique worlds. PORTAL creates continuous sonic journeys. Global BPM, MATA, MELTDOWN and live performance…
 
 %prep
 %setup -T -c -n fm1-%{name}
@@ -33,5 +33,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Wed Dec 16 2026 Yann Collette <ycollette.nospam@free.fr> - 0.6.2-1
+* Wed Dec 16 2026 Yann Collette <ycollette.nospam@free.fr> - 0.7.1-1
 - update to Wed Dec 16 2026-1

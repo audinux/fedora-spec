@@ -4,8 +4,8 @@
 # Category: Synthesizer
 
 Name: fm1-ANDROMEDA
-Version: 1.8.2-an3-r9
-Release: 1%{?dist}
+Version: 1.8.2
+Release: 1.an3.r9%{?dist}
 Summary: Ambient music that writes itself. Pick one of 13 moods and ALIGN builds a whole 4-track piece, always in key; AUTO keeps it growing from your own notes. A three-head SPACE TAPE echo with spring, SKY macros with ECLIPSE, and visions drawn live from the sound: cymatics, harmonograph, attractor, orrery
 License: GPL-3.0
 URL: https://github.com/drophlex/ANDROMEDAFM1
@@ -33,5 +33,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Mon Dec 14 2026 Yann Collette <ycollette.nospam@free.fr> - 1.8.2-an3-r9-1
-- update to Mon Dec 14 2026-1
+* Wed Dec 16 2026 Yann Collette <ycollette.nospam@free.fr> - 1.8.2-1
+- update to Wed Dec 16 2026-1

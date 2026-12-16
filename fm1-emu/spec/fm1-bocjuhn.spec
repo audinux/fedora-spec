@@ -4,8 +4,8 @@
 # Category: Synthesizer
 
 Name: fm1-bocjuhn
-Version: 1.0.0-rc10
-Release: 1%{?dist}
+Version: 1.0.0
+Release: 1.rc10%{?dist}
 Summary: A six-track instrument for sound exploration and live layering. Eight engines span FM, acid bass, textures and hybrid drums. Shape sounds with granular processing, filters and effects; record free loops, build sequences, add automatic accompaniment and morph between snapshots. Based on Tonitor.
 License: GPL-3.0
 URL: https://github.com/IanP06/bocjuhn
@@ -33,5 +33,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Mon Dec 14 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0.0-rc10-1
-- update to Mon Dec 14 2026-1
+* Wed Dec 16 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0.0-1
+- update to Wed Dec 16 2026-1

@@ -4,8 +4,8 @@
 # Category: Synthesizer
 
 Name: fm1-GuitChordi
-Version: 0.1.0-beta.1
-Release: 1%{?dist}
+Version: 0.1.0
+Release: 1.beta.1%{?dist}
 Summary: A chord and string instrument: 16 synthesized sounds, 50 chord styles, editable voicings, guitar tunings, and Freeplay, Strum and Arp modes with partial-chord pulses.
 License: GPL-3.0
 URL: https://github.com/stoogs/guitchordi
@@ -33,5 +33,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Mon Dec 14 2026 Yann Collette <ycollette.nospam@free.fr> - 0.1.0-beta.1-1
-- update to Mon Dec 14 2026-1
+* Wed Dec 16 2026 Yann Collette <ycollette.nospam@free.fr> - 0.1.0-1
+- update to Wed Dec 16 2026-1

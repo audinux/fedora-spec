@@ -4,8 +4,8 @@
 # Category: Synthesizer
 
 Name: fm1-Smileyface
-Version: 1.3.0-tutorialtime
-Release: 1%{?dist}
+Version: 1.3.0
+Release: 1.tutorialtime%{?dist}
 Summary: You're making acid, baby! Smash that LFO button until you hear something you like, and then twist those knobs! Now with 100% more FX! A truly trippy experience! Built on Chipbox.
 License: GPL-3.0
 URL: https://github.com/pbarilla/smileyface
@@ -33,5 +33,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Mon Dec 14 2026 Yann Collette <ycollette.nospam@free.fr> - 1.3.0-tutorialtime-1
-- update to Mon Dec 14 2026-1
+* Wed Dec 16 2026 Yann Collette <ycollette.nospam@free.fr> - 1.3.0-1
+- update to Wed Dec 16 2026-1

@@ -4,8 +4,8 @@
 # Category: Synthesizer
 
 Name: fm1-Drumlab
-Version: 1.0.0-graduationday
-Release: 1%{?dist}
+Version: 1.0.0
+Release: 1.graduationday%{?dist}
 Summary: Microtonic, for the FM-1! Roll the dice for a kit, build one from scratch, or bring in your Microtonic presets and patterns. Share kits and patterns as files, and send it all to your Teenage Engineering PO-32! Built on Chipbox!
 License: GPL-3.0
 URL: https://github.com/pbarilla/drumlab
@@ -33,5 +33,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Mon Dec 14 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0.0-graduationday-1
-- update to Mon Dec 14 2026-1
+* Wed Dec 16 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0.0-1
+- update to Wed Dec 16 2026-1

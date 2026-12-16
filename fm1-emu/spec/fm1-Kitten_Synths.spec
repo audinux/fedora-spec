@@ -4,8 +4,8 @@
 # Category: Synthesizer
 
 Name: fm1-Kitten_Synths
-Version: 2.8-kitten.15
-Release: 1%{?dist}
+Version: 2.8
+Release: 1.kitten.15%{?dist}
 Summary: A SLOOP 2.8 groovebox with six tracks playing at once: four synths and two drum kits. 64-step sequencer, song mode, punch-in FX and MIDI over USB and TRS. Records over USB as an 8-channel audio interface (the master plus each track separately), no drivers needed. Includes MUUG, a Minimoog-style…
 License: GPL-3.0
 URL: https://github.com/BlackKittenDevices/Kitten-Synths
@@ -33,5 +33,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Mon Dec 14 2026 Yann Collette <ycollette.nospam@free.fr> - 2.8-kitten.15-1
-- update to Mon Dec 14 2026-1
+* Wed Dec 16 2026 Yann Collette <ycollette.nospam@free.fr> - 2.8-1
+- update to Wed Dec 16 2026-1

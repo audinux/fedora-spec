@@ -4,8 +4,8 @@
 # Category: Synthesizer
 
 Name: fm1-PIGEON
-Version: 0.5.0-beta.1
-Release: 1%{?dist}
+Version: 0.5.0
+Release: 1.beta.1%{?dist}
 Summary: An old-school hip-hop and house sampler after the SP-404 and the PO-33: two song samples and a 16-pad kit, up to 32 chops a song, a 64-step sequencer, patterns and a song arrangement. Built on Felucca.
 License: GPL-3.0
 URL: https://github.com/TheShrimpBlimp/pigeon
@@ -33,5 +33,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Mon Dec 14 2026 Yann Collette <ycollette.nospam@free.fr> - 0.5.0-beta.1-1
-- update to Mon Dec 14 2026-1
+* Wed Dec 16 2026 Yann Collette <ycollette.nospam@free.fr> - 0.5.0-1
+- update to Wed Dec 16 2026-1

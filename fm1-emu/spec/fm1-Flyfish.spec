@@ -4,8 +4,8 @@
 # Category: Synthesizer
 
 Name: fm1-Flyfish
-Version: 1.1.1-fc4974e
-Release: 1%{?dist}
+Version: 1.1.1
+Release: 1.fc4974e%{?dist}
 Summary: One piece on the FM-1: Chopin's Etude in C major, Op. 10 No. 1, on a sampled Steinway D. Flyfish plays it and lets you shape it, practise it and move it.
 License: GPL-3.0
 URL: https://github.com/delirioux/flyfish
@@ -33,5 +33,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Mon Dec 14 2026 Yann Collette <ycollette.nospam@free.fr> - 1.1.1-fc4974e-1
-- update to Mon Dec 14 2026-1
+* Wed Dec 16 2026 Yann Collette <ycollette.nospam@free.fr> - 1.1.1-1
+- update to Wed Dec 16 2026-1

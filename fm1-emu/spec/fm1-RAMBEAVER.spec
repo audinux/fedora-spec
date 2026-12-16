@@ -4,8 +4,8 @@
 # Category: Synthesizer
 
 Name: fm1-RAMBEAVER
-Version: 745-hub
-Release: 1%{?dist}
+Version: 745
+Release: 1.hub%{?dist}
 Summary: A side-scrolling action game with synthesized music, sound effects and character voices. Defend the dam, ride through robot city, fly to the data center and stop Mother.
 License: GPL-3.0
 URL: https://github.com/adamcharleswilsonmusic-code/RAMBEAVER
@@ -33,5 +33,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Mon Dec 14 2026 Yann Collette <ycollette.nospam@free.fr> - 745-hub-1
-- update to Mon Dec 14 2026-1
+* Wed Dec 16 2026 Yann Collette <ycollette.nospam@free.fr> - 745-1
+- update to Wed Dec 16 2026-1

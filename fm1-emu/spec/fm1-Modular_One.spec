@@ -4,8 +4,8 @@
 # Category: Synthesizer
 
 Name: fm1-Modular_One
-Version: 0.5.9-beta
-Release: 1%{?dist}
+Version: 0.5.9
+Release: 1.beta%{?dist}
 Summary: Modular One turns the FM-1 into a small film-scoring instrument: the sounds of the Modular Town plugin, a Game Boy green screen with a town that lives by day and night, a tape recorder with a sketchbook that keeps what you play, and a MIDI player. Simple and musical, made by a composer.
 License: GPL-3.0
 URL: https://github.com/bunglesociety/modular-one
@@ -33,5 +33,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Wed Dec 16 2026 Yann Collette <ycollette.nospam@free.fr> - 0.5.9-beta-1
+* Wed Dec 16 2026 Yann Collette <ycollette.nospam@free.fr> - 0.5.9-1
 - update to Wed Dec 16 2026-1

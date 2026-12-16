@@ -4,8 +4,8 @@
 # Category: Synthesizer
 
 Name: fm1-L_RRY
-Version: 0.3.3-beta
-Release: 1%{?dist}
+Version: 0.3.3
+Release: 1.beta%{?dist}
 Summary: A stereo-field morphing synth. Five sources, two filters and two stereo dirt stages, each with its own pan, in 9 filter routings. True stereo chorus, delay and reverb keep every sound where it sits. A morph glides between two versions of every patch. 12-slot mod matrix. Best with headphones.
 License: GPL-3.0
 URL: https://github.com/oscillr/LRRY
@@ -33,5 +33,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Mon Dec 14 2026 Yann Collette <ycollette.nospam@free.fr> - 0.3.3-beta-1
-- update to Mon Dec 14 2026-1
+* Wed Dec 16 2026 Yann Collette <ycollette.nospam@free.fr> - 0.3.3-1
+- update to Wed Dec 16 2026-1

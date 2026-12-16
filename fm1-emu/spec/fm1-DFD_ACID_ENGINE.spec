@@ -4,8 +4,8 @@
 # Category: Synthesizer
 
 Name: fm1-DFD_ACID_ENGINE
-Version: 1.8.2-da2-r14
-Release: 1%{?dist}
+Version: 1.8.2
+Release: 1.da2.r14%{?dist}
 Summary: Acid and dirty electro on the FM-1, now with drums. One squelching voice plays epic 16-step riffs from the web generator over HOUSE, TECHNO, BREAKS, ELECTRO or RAVE beats (ARP). 16 styles, 19 sounds, GENERATE, MUTATE, DNA LOCK and a DIRTY page with filth, pump and zap. Turn CUT and RES: it screams.
 License: GPL-3.0
 URL: https://github.com/drophlex/DFD-ACID-ENGINE
@@ -33,5 +33,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Mon Dec 14 2026 Yann Collette <ycollette.nospam@free.fr> - 1.8.2-da2-r14-1
-- update to Mon Dec 14 2026-1
+* Wed Dec 16 2026 Yann Collette <ycollette.nospam@free.fr> - 1.8.2-1
+- update to Wed Dec 16 2026-1

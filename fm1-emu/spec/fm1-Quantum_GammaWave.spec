@@ -4,7 +4,7 @@
 # Category: Synthesizer
 
 Name: fm1-Quantum_GammaWave
-Version: 3.4.39
+Version: 3.4.44
 Release: 1%{?dist}
 Summary: A six-track groovebox for the M-VAVE FM-1: nine engines and 273 sounds (analog, six-operator FM, wavetable, digital drums), a 64-step sequencer with probability and ratchets, song mode, scales and chords, a mod matrix and three FX buses, plus a browser emulator and a web editor.
 License: GPL-3.0
@@ -16,7 +16,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/quantumgammawave-3.4.39.fwsc
+Source0: https://thefirmwarehub.com/fw/quantumgammawave-3.4.44.fwsc
 
 %description
 A six-track groovebox for the M-VAVE FM-1: nine engines and 273 sounds (analog, six-operator FM, wavetable, digital drums), a 64-step sequencer with probability and ratchets, song mode, scales and chords, a mod matrix and three FX buses, plus a browser emulator and a web editor.
@@ -33,5 +33,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Wed Dec 16 2026 Yann Collette <ycollette.nospam@free.fr> - 3.4.39-1
+* Wed Dec 16 2026 Yann Collette <ycollette.nospam@free.fr> - 3.4.44-1
 - update to Wed Dec 16 2026-1

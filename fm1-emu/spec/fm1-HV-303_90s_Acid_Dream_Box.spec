@@ -4,8 +4,8 @@
 # Category: Synthesizer
 
 Name: fm1-HV-303_90s_Acid_Dream_Box
-Version: 2.2.14-3030
-Release: 1%{?dist}
+Version: 2.2.14
+Release: 1.3030%{?dist}
 Summary: HV-303 90s Acid Dream Box: TB-303-style acid synth for the M-VAVE FM-1. ORIGINAL and DEVILFISH models, ACID GEN with EVOLVE, GHOST generative pad, 303 delay and reverb, 10-band 303 EQ, LIVE and RADIO with a robot DJ, calmer pads, house song structure, and Hanz Volt's own 808 and 909 drum recordings.
 License: GPL-3.0
 URL: https://github.com/HanzVolt/HV-303
@@ -33,5 +33,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Mon Dec 14 2026 Yann Collette <ycollette.nospam@free.fr> - 2.2.14-3030-1
-- update to Mon Dec 14 2026-1
+* Wed Dec 16 2026 Yann Collette <ycollette.nospam@free.fr> - 2.2.14-1
+- update to Wed Dec 16 2026-1

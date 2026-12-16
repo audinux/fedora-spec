@@ -4,8 +4,8 @@
 # Category: Synthesizer
 
 Name: fm1-QC-33
-Version: 1-v0.1.5
-Release: 1%{?dist}
+Version: 1
+Release: 1.v0.1.5%{?dist}
 Summary: An eight-track groovebox with chord sequencing, synth engines, drum kits, and a live sampler. Assign a sound, sample range, and effects to a step, queue patterns from the track grid, and arrange them into songs.
 License: MPL-2.0
 URL: https://github.com/quadracollision/qc33
@@ -33,5 +33,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Mon Dec 14 2026 Yann Collette <ycollette.nospam@free.fr> - 1-v0.1.5-1
-- update to Mon Dec 14 2026-1
+* Wed Dec 16 2026 Yann Collette <ycollette.nospam@free.fr> - 1-1
+- update to Wed Dec 16 2026-1

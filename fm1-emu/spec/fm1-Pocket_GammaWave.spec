@@ -4,8 +4,8 @@
 # Category: Synthesizer
 
 Name: fm1-Pocket_GammaWave
-Version: 1.2.1-GW
-Release: 1%{?dist}
+Version: 1.2.1
+Release: 1.GW%{?dist}
 Summary: The companion to the GammaWave desktop synth: four industrial distortions, vowel and scream filters, an FFT spectrogram, a four-track tape deck screen and a song generator with 49 genres, trap and drill too.
 License: GPL-3.0
 URL: https://github.com/fvalente/GammaWave-FM1
@@ -33,5 +33,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Mon Dec 14 2026 Yann Collette <ycollette.nospam@free.fr> - 1.2.1-GW-1
-- update to Mon Dec 14 2026-1
+* Wed Dec 16 2026 Yann Collette <ycollette.nospam@free.fr> - 1.2.1-1
+- update to Wed Dec 16 2026-1

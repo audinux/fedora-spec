@@ -4,8 +4,8 @@
 # Category: Synthesizer
 
 Name: fm1-Rhythmer
-Version: 0.1.1-beta3
-Release: 1%{?dist}
+Version: 0.1.1
+Release: 1.beta3%{?dist}
 Summary: A hands-on groovebox firmware for the FM-1. Shape sounds, build patterns, and find your own groove. Up to six assignable tracks, sound design, sequencing and performance. Free and open source, built on JIANT and reworked by Jazzy Rhythmer.
 License: GPL-3.0
 URL: https://github.com/JazzyRhythmer/Rhythmer
@@ -33,5 +33,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Mon Dec 14 2026 Yann Collette <ycollette.nospam@free.fr> - 0.1.1-beta3-1
-- update to Mon Dec 14 2026-1
+* Wed Dec 16 2026 Yann Collette <ycollette.nospam@free.fr> - 0.1.1-1
+- update to Wed Dec 16 2026-1

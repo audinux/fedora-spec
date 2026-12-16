@@ -4,8 +4,8 @@
 # Category: Synthesizer
 
 Name: fm1-Desert_Island
-Version: 1.0-beta2
-Release: 1%{?dist}
+Version: 1.0
+Release: 1.beta2%{?dist}
 Summary: A pocket songwriting instrument for the FM-1: chords on the 11 top-row keys, a lead that follows them on the lower keys, 11 saved songs. 48 sounds, from sampled Mellotron tapes to tonewheel organs, CZ-style phase-distortion synths and analog pads, with chorus, tremolo, delay and reverb.
 License: GPL-3.0
 URL: https://github.com/kgillis1992/desert-island
@@ -33,5 +33,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Mon Dec 14 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0-beta2-1
-- update to Mon Dec 14 2026-1
+* Wed Dec 16 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0-1
+- update to Wed Dec 16 2026-1

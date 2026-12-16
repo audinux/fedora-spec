@@ -4,8 +4,8 @@
 # Category: Synthesizer
 
 Name: fm1-Chipbox
-Version: 1.7.0-signatureshowcase
-Release: 1%{?dist}
+Version: 1.7.0
+Release: 1.signatureshowcase%{?dist}
 Summary: A ultra-refined Chiptune music editor, featuring over 35 classic chips such as NES, Gameboy, heck even the Sunsoft 5B! Pages with their own meter, tempo and glide, so waltzes and 7/8 grooves are easy. Gimmick fans rejoice!
 License: GPL-3.0
 URL: https://github.com/pbarilla/chipbox
@@ -33,5 +33,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Mon Dec 14 2026 Yann Collette <ycollette.nospam@free.fr> - 1.7.0-signatureshowcase-1
-- update to Mon Dec 14 2026-1
+* Wed Dec 16 2026 Yann Collette <ycollette.nospam@free.fr> - 1.7.0-1
+- update to Wed Dec 16 2026-1
