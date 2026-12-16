@@ -6,6 +6,7 @@ import shutil
 import argparse
 import locale
 import json
+import re
 import sys
 
 # <NAME>
@@ -15,15 +16,39 @@ import sys
 # <FIRMWARE>
 # <DESCRIPTION>
 
+def normalize_rpm_version(version):
+    match = re.match(r'^(\d+(?:\.\d+)*)(?:-(.*))?$', version)
+
+    if not match:
+        print(f"Error: Invalid version: {version}")
+        return None, None
+    
+    base_version = match.group(1)
+    suffix = match.group(2)
+
+    if suffix:
+        release = "1." + re.sub(r'[^a-zA-Z0-9._+]', '.', suffix)
+    else:
+        release = "1"
+
+    return base_version, release
+
+
 # Check if the spec exists and is set for this version
-def check_version(name, version):
+def check_version(name, version, release):
     filename = 'spec/fm1-' + NAME + '.spec'
+    version_check = False
+    release_check = False
     if os.path.isfile(filename):
         with open('spec/fm1-' + NAME + '.spec', 'r') as fin:
             lines = fin.readlines()
             for line in lines:
                 line = line.replace('\n', '')
                 if line == f"Version: {version}":
+                    version_check = True
+                if line == f"Release: {release}%{{?dist}}":
+                    release_check = True
+                if release_check and version_check:
                     return True
     return False
 
@@ -64,7 +89,12 @@ if __name__ == "__main__":
         if not LICENSE or not VERSION or not DESCRIPTION:
             print(f"Warning: LICENSE or VERSION or DESCRIPTION null for {NAME}")
             continue
-            
+
+        VERSION, RELEASE = normalize_rpm_version(VERSION)
+        if not VERSION:
+            print(f"Warning: problem with version {VERSION} for {NAME}")
+            continue
+        
         print(f"Processing {NAME} ...")
 
         NAME = NAME.replace('/', '_')
@@ -88,6 +118,7 @@ if __name__ == "__main__":
             line = line.replace('<URL>', URL)
             line = line.replace('<FIRMWARE>', FIRMWARE)
             line = line.replace('<DESCRIPTION>', DESCRIPTION)
+            line = line.replace('<RELEASE>', RELEASE)
             line = line.replace('\n', '')
             spec.append(line)
 
@@ -96,7 +127,7 @@ if __name__ == "__main__":
             print(f"Error: {NAME} is not ascii. Skipping.")
             continue
 
-        if check_version(NAME, VERSION):
+        if check_version(NAME, VERSION, RELEASE):
             print(f"Warning: spec {NAME} is already at {VERSION}")
         else:
             with open(filename, 'w') as fout:

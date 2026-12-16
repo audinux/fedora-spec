@@ -5,7 +5,7 @@
 
 Name: fm1-<NAME>
 Version: <VERSION>
-Release: 1%{?dist}
+Release: <RELEASE>%{?dist}
 Summary: <DESCRIPTION>
 License: <LICENSE>
 URL: <URL>
