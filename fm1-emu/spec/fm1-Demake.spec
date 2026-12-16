@@ -4,7 +4,7 @@
 # Category: Synthesizer
 
 Name: fm1-Demake
-Version: 0.4.25
+Version: 1.0.0
 Release: 1%{?dist}
 Summary: An ambient lofi machine on 64 of its author's own pedal recordings: three synths, each with a piano roll, eight patterns, its own reverb, delay or tape echo and motion; huge shared reverbs, colour and old media over the whole mix; a chord machine and an arpeggiator, sixteen scenes, a song mode.
 License: GPL-3.0
@@ -16,7 +16,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/demake-0.4.25.fwsc
+Source0: https://thefirmwarehub.com/fw/demake-1.0.0.fwsc
 
 %description
 An ambient lofi machine on 64 of its author's own pedal recordings: three synths, each with a piano roll, eight patterns, its own reverb, delay or tape echo and motion; huge shared reverbs, colour and old media over the whole mix; a chord machine and an arpeggiator, sixteen scenes, a song mode.
@@ -33,5 +33,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Mon Dec 14 2026 Yann Collette <ycollette.nospam@free.fr> - 0.4.25-1
-- update to Mon Dec 14 2026-1
+* Wed Dec 16 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0.0-1
+- update to Wed Dec 16 2026-1

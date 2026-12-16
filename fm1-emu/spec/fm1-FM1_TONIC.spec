@@ -4,7 +4,7 @@
 # Category: Synthesizer
 
 Name: fm1-FM1_TONIC
-Version: 1.9.12
+Version: 1.9.13
 Release: 1%{?dist}
 Summary: A Microtonic-style drum machine for the FM-1, nothing sampled: eight tracks with their own sound engine, step sequencer with p-locks and chance, patterns, song mode, reverb, delay, sidechain, MIDI and CC. Try it in your browser first.
 License: GPL-3.0
@@ -16,7 +16,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/fm1tonic-1.9.12.fwsc
+Source0: https://thefirmwarehub.com/fw/fm1tonic-1.9.13.fwsc
 
 %description
 A Microtonic-style drum machine for the FM-1, nothing sampled: eight tracks with their own sound engine, step sequencer with p-locks and chance, patterns, song mode, reverb, delay, sidechain, MIDI and CC. Try it in your browser first.
@@ -33,5 +33,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Mon Dec 14 2026 Yann Collette <ycollette.nospam@free.fr> - 1.9.12-1
-- update to Mon Dec 14 2026-1
+* Wed Dec 16 2026 Yann Collette <ycollette.nospam@free.fr> - 1.9.13-1
+- update to Wed Dec 16 2026-1

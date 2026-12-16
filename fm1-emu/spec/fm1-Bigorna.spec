@@ -4,7 +4,7 @@
 # Category: Synthesizer
 
 Name: fm1-Bigorna
-Version: 2026.12.03
+Version: 2026.12.15
 Release: 1%{?dist}
 Summary: Rhythmic noise, power noise, industrial and IDM after the Elektron Digitone II: six tracks, four machines (4-OP, DRUM, WAVY, HIVE), parameter locks on a 16-step sequencer, a looper, send effects and USB audio.
 License: GPL-3.0
@@ -33,5 +33,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Mon Dec 14 2026 Yann Collette <ycollette.nospam@free.fr> - 2026.12.03-1
-- update to Mon Dec 14 2026-1
+* Wed Dec 16 2026 Yann Collette <ycollette.nospam@free.fr> - 2026.12.15-1
+- update to Wed Dec 16 2026-1

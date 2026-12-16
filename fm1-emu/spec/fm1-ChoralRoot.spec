@@ -4,7 +4,7 @@
 # Category: Synthesizer
 
 Name: fm1-ChoralRoot
-Version: 0.46
+Version: 0.47
 Release: 1%{?dist}
 Summary: A Telepathic Orchid-style chord instrument: one hand plays roots, the other shapes chords; voicings, performance modes, bass and a looper.
 License: GPL-3.0
@@ -16,7 +16,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/choralroot-0.46.fwsc
+Source0: https://thefirmwarehub.com/fw/choralroot-0.47.fwsc
 
 %description
 A Telepathic Orchid-style chord instrument: one hand plays roots, the other shapes chords; voicings, performance modes, bass and a looper.
@@ -33,5 +33,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Mon Dec 14 2026 Yann Collette <ycollette.nospam@free.fr> - 0.46-1
-- update to Mon Dec 14 2026-1
+* Wed Dec 16 2026 Yann Collette <ycollette.nospam@free.fr> - 0.47-1
+- update to Wed Dec 16 2026-1

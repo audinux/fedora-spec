@@ -4,7 +4,7 @@
 # Category: Synthesizer
 
 Name: fm1-BODHI_FM-1
-Version: 0.4.1
+Version: 0.5
 Release: 1%{?dist}
 Summary: A chanting monk over a drone of monks and a monastery's ritual percussion (nga drum, silnyen cymbals, drilbu bell): MonkSynth's formant singer with scale lock (ragas, Japanese and pentatonic scales), pressure opening the vowel and a starfield that follows the sound.
 License: GPL-3.0
@@ -16,7 +16,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/bodhifm1-0.4.1.fwsc
+Source0: https://thefirmwarehub.com/fw/bodhifm1-0.5.fwsc
 
 %description
 A chanting monk over a drone of monks and a monastery's ritual percussion (nga drum, silnyen cymbals, drilbu bell): MonkSynth's formant singer with scale lock (ragas, Japanese and pentatonic scales), pressure opening the vowel and a starfield that follows the sound.
@@ -33,5 +33,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Mon Dec 14 2026 Yann Collette <ycollette.nospam@free.fr> - 0.4.1-1
-- update to Mon Dec 14 2026-1
+* Wed Dec 16 2026 Yann Collette <ycollette.nospam@free.fr> - 0.5-1
+- update to Wed Dec 16 2026-1
