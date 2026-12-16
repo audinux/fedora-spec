@@ -13,7 +13,7 @@
 # add https://github.com/ossia/score-user-library
 
 Name: ossia-score
-Version: 3.9.0
+Version: 3.9.1
 Release: 4%{?dist}
 Summary: ossia score is a sequencer for audio-visual artists, designed to create interactive shows
 URL: https://github.com/OSSIA/score
@@ -109,26 +109,12 @@ export CXXFLAGS=`echo $CXXFLAGS | sed -e "s|-Wp,-D_GLIBCXX_ASSERTIONS||g"`
 
 %install
 
-%cmake_install
-
-# Cleanup
-rm -rf %{buildroot}/usr/lib/*.a
-rm -rf %{buildroot}/usr/lib/cmake/
-rm -rf %{buildroot}/%{_libdir}/*.a
-rm -rf %{buildroot}/%{_libdir}/cmake/mimalloc-2.0/
-rm -rf %{buildroot}/%{_libdir}/mimalloc-2.0/
-rm -rf %{buildroot}/%{_includedir}/
-rm -rf %{buildroot}/%{_datadir}/
-
-rm -rf %{buildroot}/%{_libdir}/cmake/kfr/
-rm -rf %{buildroot}/%{_libdir}/cmake/libcoap/
-
-rm -f %{buildroot}/%{_bindir}/h5cc
-rm -f %{buildroot}/usr/lib/libhdf5.settings
-rm -f %{buildroot}/usr/lib/pkgconfig/hdf5.pc
-
-rm -rf %{buildroot}/usr/etc/
-rm -f %{buildroot}/%{_bindir}/linuxcheck
+install -m 755 -d %{buildroot}/%{_bindir}/
+install -m 755 %{__cmake_builddir}/ossia-score %{buildroot}/%{_bindir}/
+install -m 755 %{__cmake_builddir}/ossia-score-clappuppet %{buildroot}/%{_bindir}/
+install -m 755 %{__cmake_builddir}/ossia-score-lv2puppet %{buildroot}/%{_bindir}/
+install -m 755 %{__cmake_builddir}/ossia-score-vstpuppet %{buildroot}/%{_bindir}/
+install -m 755 %{__cmake_builddir}/ossia-score-vst3puppet %{buildroot}/%{_bindir}/
 
 # Install examples
 install -m 755 -d %{buildroot}/%{_datadir}/ossia/examples/
@@ -143,6 +129,9 @@ cp -r score-examples-%{commit0_example}/* %{buildroot}/%{_datadir}/ossia/example
 %{_datadir}/ossia/examples/*
 
 %changelog
+* Mon Dec 14 2026 Yann Collette <ycollette.nospam@free.fr> - 3.9.1-4
+- update to version 3.9.1-4
+
 * Fri Oct 16 2026 Yann Collette <ycollette.nospam@free.fr> - 3.9.0-4
 - update to version 3.9.0-4 - try to remove native flag
 
