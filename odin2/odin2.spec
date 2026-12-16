@@ -4,7 +4,7 @@
 # Category: Audio, Synthesizer
 
 Name: odin2
-Version: 2.4.1
+Version: 2.4.2
 Release: 5%{?dist}
 Summary: A VST3 Synthesizer
 License: GPL-3.0-or-later
@@ -15,7 +15,7 @@ Vendor:       Audinux
 Distribution: Audinux
 
 # Usage: ./odin-sources.sh <TAG>
-#        ./odin-sources.sh v2.4.1
+#        ./odin-sources.sh v2.4.2
 
 Source0: odin2.tar.gz
 Source1: odin-sources.sh
@@ -41,13 +41,22 @@ BuildRequires: mesa-libGL-devel
 BuildRequires: libXcursor-devel
 BuildRequires: desktop-file-utils
 
+Requires: license-%{name}
+
 %description
 Odin 2 Synthesizer Plugin
+
+%package -n license-%{name}
+Summary: License and documentation for %{name}
+License: GPL-2.0-or-later
+
+%description -n license-%{name}
+License and documentation for %{name}
 
 %package -n vst3-%{name}
 Summary: VST3 version of %{name}
 License: GPL-2.0-or-later
-Requires: %{name}
+Requires: license-%{name}
 
 %description -n vst3-%{name}
 VST3 version of %{name}
@@ -55,7 +64,7 @@ VST3 version of %{name}
 %package -n clap-%{name}
 Summary: CLAP version of %{name}
 License: GPL-2.0-or-later
-Requires: %{name}
+Requires: license-%{name}
 
 %description -n clap-%{name}
 CLAP version of %{name}
@@ -63,7 +72,7 @@ CLAP version of %{name}
 %package -n lv2-%{name}
 Summary: LV2 version of %{name}
 License: GPL-2.0-or-later
-Requires: %{name}
+Requires: license-%{name}
 
 %description -n lv2-%{name}
 LV2 version of %{name}
@@ -117,10 +126,12 @@ desktop-file-install                         \
 desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}.desktop
 
 %files
-%doc README.md change_log.md
-%license LICENSE
 %{_bindir}/*
 %{_datadir}/*
+
+%files -n license-%{name}
+%doc README.md change_log.md
+%license LICENSE
 
 %files -n vst3-%{name}
 %{_libdir}/vst3/*
@@ -132,6 +143,9 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}.desktop
 %{_libdir}/clap/*
 
 %changelog
+* Wed Dec 16 2026 Yann Collette <ycollette.nospam@free.fr> - 2.4.2-5
+- update to 2.4.2-5
+
 * Fri May 30 2025 Yann Collette <ycollette.nospam@free.fr> - 2.4.1-5
 - update to 2.4.1-5
 
