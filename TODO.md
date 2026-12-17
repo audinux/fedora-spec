@@ -999,14 +999,14 @@ Delay, Overdrive, Cabinet, Equalizer, Convolution, Octaver
 MIDI, Tablature, Phaser, Tape, Tracker, Reverb, Presets
 Sfz, Sf2, Sf3, Monitoring, Video, Organ, PM, Sequencer
 Keyboard, Library, OSC, Mixer, Modular, Rack, Sampler, Session
-Synthesizer, Loop, Tool, Devel, Controller, AI, Equalizer
-Modulation, Player, Pitch, Arpeggiator, Mixer, Vocoder
+Synthesizer, Loop, Tool, Devel, Controller, AI, Equalizer, Firmware
+Modulation, Player, Pitch, Arpeggiator, Mixer, Vocoder, Groove, Other
 ```
 
 ### Type:
 
 ```
-Devel, IDE, Language, DSSI, LV2, LADSPA, VAMP, Standalone, VST, VST3, CLAP, YSFX, GSTREAMER, MODGUI, Presets, Rack, Driver, Nyquist
+Devel, IDE, Language, DSSI, LV2, LADSPA, VAMP, Standalone, VST, VST3, CLAP, YSFX, GSTREAMER, MODGUI, Presets, Rack, Driver, Nyquist, FM1
 ```
 
 ### Category:
