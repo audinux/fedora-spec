@@ -1,5 +1,5 @@
 # Status: active
-# Tag: Synthesizer, Firmware
+# Tag: Firmware, Groove, Devel
 # Type: FM1
 # Category: Synthesizer
 

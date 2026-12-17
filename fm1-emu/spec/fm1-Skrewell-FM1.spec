@@ -1,5 +1,5 @@
 # Status: active
-# Tag: Synthesizer, Firmware
+# Tag: Firmware, Groove
 # Type: FM1
 # Category: Synthesizer
 # fm1-Skrewell-FM1.webp

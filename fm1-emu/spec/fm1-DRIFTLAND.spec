@@ -1,5 +1,5 @@
 # Status: active
-# Tag: Synthesizer, Firmware
+# Tag: Firmware, Chords
 # Type: FM1
 # Category: Synthesizer
 # fm1-DRIFTLAND.webp

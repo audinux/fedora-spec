@@ -1,5 +1,5 @@
 # Status: active
-# Tag: Synthesizer, Firmware
+# Tag: Firmware, Tracker
 # Type: FM1
 # Category: Synthesizer
 # fm1-XMOD.webp

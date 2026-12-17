@@ -1,5 +1,5 @@
 # Status: active
-# Tag: Synthesizer, Firmware
+# Tag: Firmware, Synthesizer
 # Type: FM1
 # Category: Synthesizer
 # fm1-FINGERPAINT.webp

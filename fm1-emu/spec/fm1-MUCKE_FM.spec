@@ -1,5 +1,5 @@
 # Status: active
-# Tag: Synthesizer, Firmware
+# Tag: Firmware, Groove
 # Type: FM1
 # Category: Synthesizer
 # fm1-MUCKE_FM.webp

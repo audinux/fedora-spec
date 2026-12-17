@@ -1,5 +1,5 @@
 # Status: active
-# Tag: Synthesizer, Firmware
+# Tag: Firmware, Synthesizer
 # Type: FM1
 # Category: Synthesizer
 # fm1-JP-8_10_3_FP.webp

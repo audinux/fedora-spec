@@ -1,5 +1,5 @@
 # Status: active
-# Tag: Synthesizer, Firmware
+# Tag: Firmware, Other
 # Type: FM1
 # Category: Synthesizer
 # fm1-ZENITH-1.webp

@@ -1,5 +1,5 @@
 # Status: active
-# Tag: Synthesizer, Firmware
+# Tag: Firmware, Groove
 # Type: FM1
 # Category: Synthesizer
 # fm1-SwitchBlade_2.0.webp

@@ -1,5 +1,5 @@
 # Status: active
-# Tag: Synthesizer, Firmware
+# Tag: Firmware, Synthesizer
 # Type: FM1
 # Category: Synthesizer
 # fm1-ObsSynth_FM-1.webp

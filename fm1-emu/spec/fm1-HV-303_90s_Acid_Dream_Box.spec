@@ -1,5 +1,5 @@
 # Status: active
-# Tag: Synthesizer, Firmware
+# Tag: Firmware, Synthesizer
 # Type: FM1
 # Category: Synthesizer
 # fm1-HV-303_90s_Acid_Dream_Box.png
