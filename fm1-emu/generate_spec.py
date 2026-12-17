@@ -19,6 +19,16 @@ from unidecode import unidecode
 # <FIRMWARE>
 # <DESCRIPTION>
 
+Category = {
+    "chords": "Chords",
+    "dev": "Devel",
+    "drums": "Drum",
+    "groove": "Groove",
+    "other": "Other",
+    "synth": "Synthesizer",
+    "tracker": "Tracker",
+}
+
 def download_file(url, filename):
     response = requests.get(url)
 
@@ -90,6 +100,11 @@ if __name__ == "__main__":
         VERSION = item['version']
         DESCRIPTION = item['what']
         CARD = item['card']
+        if isinstance(item['kind'], list):
+            CATEGORY = [Category[elem] for elem in item['kind']]
+            CATEGORY = ', '.join(CATEGORY)
+        else:
+            CATEGORY = Category[item['kind']]
         IMAGE = None
         if 'fmhub' in item and item['fmhub']:
             if 'data' in item['fmhub'] and item['fmhub']['data']:
@@ -143,6 +158,7 @@ if __name__ == "__main__":
             line = line.replace('<FIRMWARE>', FIRMWARE)
             line = line.replace('<DESCRIPTION>', DESCRIPTION)
             line = line.replace('<RELEASE>', RELEASE)
+            line = line.replace('<CATEGORY>', CATEGORY)
             line = line.replace('\n', '')
             if IMAGE and CARD:
                 line = line.replace('<IMAGE>', FILENAME)
