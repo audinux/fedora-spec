@@ -1,6 +1,5 @@
 #!/usr/bin/python3
 
-from datetime import datetime
 import os
 import shutil
 import argparse
@@ -9,6 +8,9 @@ import json
 import re
 import requests
 import sys
+
+from datetime import datetime
+from unidecode import unidecode
 
 # <NAME>
 # <VERSION>
@@ -113,9 +115,8 @@ if __name__ == "__main__":
             continue
 
         print(f"Processing {NAME} ...")
-        print(f"- {CARD}")
-        print(f"- {IMAGE}")
 
+        NAME = unidecode(NAME)
         NAME = NAME.replace('/', '_')
         NAME = NAME.replace(' ', '_')
         NAME = NAME.replace('!', '_')
@@ -124,7 +125,7 @@ if __name__ == "__main__":
         NAME = NAME.replace('*', '_')
         NAME = NAME.replace('^', '_')
         NAME = NAME.replace('\'', '_')
-
+        
         if IMAGE and CARD:
             EXT = CARD.split('/')[-1].split('.')[-1]
             FILENAME = 'fm1-' + NAME + '.' + EXT

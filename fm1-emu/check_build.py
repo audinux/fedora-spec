@@ -7,7 +7,7 @@ path = "spec"
 dir_list = os.listdir(path)
 
 for filename in dir_list:
-    with open(os.path.join(path, filename), 'r') as fin:
+    with open(os.path.join(path, filename), 'r', encoding='utf-8', errors='replace') as fin:
         lines = fin.readlines()
         for line in lines:
             if line.startswith('Name:'):
