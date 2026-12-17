@@ -2,6 +2,7 @@
 # Tag: Synthesizer, Firmware
 # Type: FM1
 # Category: Synthesizer
+# fm1-DRIFT_STATE.webp
 
 Name: fm1-DRIFT_STATE
 Version: 1.0.0
@@ -33,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Wed Dec 16 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0.0-1
-- update to Wed Dec 16 2026-1
+* Thu Dec 17 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0.0-1.rc50
+- update to Thu Dec 17 2026-1

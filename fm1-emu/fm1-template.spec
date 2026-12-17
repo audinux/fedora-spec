@@ -2,6 +2,7 @@
 # Tag: Synthesizer, Firmware
 # Type: FM1
 # Category: Synthesizer
+# <IMAGE>
 
 Name: fm1-<NAME>
 Version: <VERSION>
@@ -33,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* <DATE> Yann Collette <ycollette.nospam@free.fr> - <VERSION>-1
+* <DATE> Yann Collette <ycollette.nospam@free.fr> - <VERSION>-<RELEASE>
 - update to <DATE>-1

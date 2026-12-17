@@ -7,6 +7,7 @@ import argparse
 import locale
 import json
 import re
+import requests
 import sys
 
 # <NAME>
@@ -16,13 +17,22 @@ import sys
 # <FIRMWARE>
 # <DESCRIPTION>
 
+def download_file(url, filename):
+    response = requests.get(url)
+
+    if response.status_code == 200:
+        with open(filename, 'wb') as file:
+            file.write(response.content)
+    else:
+        print(f'Failed to download file: {filename}')
+
 def normalize_rpm_version(version):
     match = re.match(r'^(\d+(?:\.\d+)*)(?:-(.*))?$', version)
 
     if not match:
         print(f"Error: Invalid version: {version}")
         return None, None
-    
+
     base_version = match.group(1)
     suffix = match.group(2)
 
@@ -67,16 +77,23 @@ if __name__ == "__main__":
 
     for item in catalog['firmwares']:
         NAME = item['name']
-        
+
         if args.name and not args.name == NAME:
             print(f"Warning: {NAME} skipped")
             continue
-        
+
         URL = item['talk']
         PKG = item['pkg']
         LICENSE = item['lic']
         VERSION = item['version']
         DESCRIPTION = item['what']
+        CARD = item['card']
+        IMAGE = None
+        if 'fmhub' in item and item['fmhub']:
+            if 'data' in item['fmhub'] and item['fmhub']['data']:
+                if 'image' in item['fmhub']['data'] and item['fmhub']['data']['image']:
+                    IMAGE = item['fmhub']['data']['image']
+
         if URL and PKG:
             URL = URL.replace('/issues', '')
             FIRMWARE = 'https://thefirmwarehub.com/' + PKG
@@ -94,8 +111,10 @@ if __name__ == "__main__":
         if not VERSION:
             print(f"Warning: problem with version {VERSION} for {NAME}")
             continue
-        
+
         print(f"Processing {NAME} ...")
+        print(f"- {CARD}")
+        print(f"- {IMAGE}")
 
         NAME = NAME.replace('/', '_')
         NAME = NAME.replace(' ', '_')
@@ -105,6 +124,10 @@ if __name__ == "__main__":
         NAME = NAME.replace('*', '_')
         NAME = NAME.replace('^', '_')
         NAME = NAME.replace('\'', '_')
+
+        if IMAGE and CARD:
+            EXT = CARD.split('/')[-1].split('.')[-1]
+            FILENAME = 'fm1-' + NAME + '.' + EXT
 
         with open('fm1-template.spec', 'r') as fin:
             template = fin.readlines()
@@ -120,6 +143,11 @@ if __name__ == "__main__":
             line = line.replace('<DESCRIPTION>', DESCRIPTION)
             line = line.replace('<RELEASE>', RELEASE)
             line = line.replace('\n', '')
+            if IMAGE and CARD:
+                line = line.replace('<IMAGE>', FILENAME)
+            if '<IMAGE>' in line:
+                continue
+
             spec.append(line)
 
         filename = 'spec/fm1-' + NAME + '.spec'
@@ -127,12 +155,16 @@ if __name__ == "__main__":
             print(f"Error: {NAME} is not ascii. Skipping.")
             continue
 
-        if check_version(NAME, VERSION, RELEASE):
+        if check_version(NAME, VERSION, RELEASE) and False:
             print(f"Warning: spec {NAME} is already at {VERSION}")
         else:
             with open(filename, 'w') as fout:
                 fout.write('\n'.join(spec))
             home = os.getenv("HOME")
             shutil.copy(filename, os.path.join(home, "rpmbuild", "SPECS"))
-            
+
+        if IMAGE and CARD:
+            FILENAME = 'spec/' + FILENAME
+            download_file('https://thefirmwarehub.com/' + CARD, FILENAME)
+
     sys.exit(0)

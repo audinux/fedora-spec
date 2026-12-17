@@ -2,11 +2,12 @@
 # Tag: Synthesizer, Firmware
 # Type: FM1
 # Category: Synthesizer
+# fm1-FMM-O___.webp
 
 Name: fm1-FMM-O___
 Version: 0.1.8
 Release: 1%{?dist}
-Summary: Drone/doom instrument for the FM-1: a sustained chord stack on the left keys and a sustaining solo on the right, sampled attacks, real cabinet IRs, and generative drift that evolves held chords for minutes.
+Summary: An always-on drone instrument for the FM-1 in the doom-metal tradition: a chord stack that sustains until you change it, a separate sustaining solo, real recorded attacks, measured cabinet impulses, and slow generative drift so a held chord never sits still.
 License: MPL-2.0
 URL: https://github.com/Tower0fSilence/FMM-O-
 ExclusiveArch: x86_64 aarch64
@@ -19,7 +20,7 @@ BuildArch: noarch
 Source0: https://thefirmwarehub.com/fw/fmmo-0.1.8.fwsc
 
 %description
-Drone/doom instrument for the FM-1: a sustained chord stack on the left keys and a sustaining solo on the right, sampled attacks, real cabinet IRs, and generative drift that evolves held chords for minutes.
+An always-on drone instrument for the FM-1 in the doom-metal tradition: a chord stack that sustains until you change it, a separate sustaining solo, real recorded attacks, measured cabinet impulses, and slow generative drift so a held chord never sits still.
 
 %prep
 %setup -T -c -n fm1-%{name}
@@ -33,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Mon Dec 14 2026 Yann Collette <ycollette.nospam@free.fr> - 0.1.8-1
-- update to Mon Dec 14 2026-1
+* Thu Dec 17 2026 Yann Collette <ycollette.nospam@free.fr> - 0.1.8-1
+- update to Thu Dec 17 2026-1

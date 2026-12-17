@@ -2,11 +2,12 @@
 # Tag: Synthesizer, Firmware
 # Type: FM1
 # Category: Synthesizer
+# fm1-VCS-FM1.webp
 
 Name: fm1-VCS-FM1
 Version: 1.4.0
 Release: 1%{?dist}
-Summary: VCS3-inspired synthesizer firmware for the M-VAVE FM-1 featuring a modulation matrix and virtual joystick control. Compatible with both Puya and UC25HQ80 flash chips.
+Summary: [LIMITED 2-WEEK RELEASE - UNTIL DEC 31, 2026] VCS3-inspired synthesizer firmware for the M-WAVE FM-1 featuring a modulation matrix and virtual joystick control. Compatible with both Puya and UC25HQ80 flash chips.
 License: MIT
 URL: https://github.com/DanielB2810/VCS-FM1
 ExclusiveArch: x86_64 aarch64
@@ -19,7 +20,7 @@ BuildArch: noarch
 Source0: https://thefirmwarehub.com/fw/vcsfm1-1.4.0.fwsc
 
 %description
-VCS3-inspired synthesizer firmware for the M-VAVE FM-1 featuring a modulation matrix and virtual joystick control. Compatible with both Puya and UC25HQ80 flash chips.
+[LIMITED 2-WEEK RELEASE - UNTIL DEC 31, 2026] VCS3-inspired synthesizer firmware for the M-WAVE FM-1 featuring a modulation matrix and virtual joystick control. Compatible with both Puya and UC25HQ80 flash chips.
 
 %prep
 %setup -T -c -n fm1-%{name}
@@ -33,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Wed Dec 16 2026 Yann Collette <ycollette.nospam@free.fr> - 1.4.0-1
-- update to Wed Dec 16 2026-1
+* Thu Dec 17 2026 Yann Collette <ycollette.nospam@free.fr> - 1.4.0-1
+- update to Thu Dec 17 2026-1

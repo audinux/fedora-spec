@@ -33,5 +33,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Wed Dec 16 2026 Yann Collette <ycollette.nospam@free.fr> - 0.5.0-1
-- update to Wed Dec 16 2026-1
+* Thu Dec 17 2026 Yann Collette <ycollette.nospam@free.fr> - 0.5.0-1.beta.1
+- update to Thu Dec 17 2026-1

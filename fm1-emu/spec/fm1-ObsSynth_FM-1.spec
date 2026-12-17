@@ -2,6 +2,7 @@
 # Tag: Synthesizer, Firmware
 # Type: FM1
 # Category: Synthesizer
+# fm1-ObsSynth_FM-1.webp
 
 Name: fm1-ObsSynth_FM-1
 Version: 0.2.0
@@ -33,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Mon Dec 14 2026 Yann Collette <ycollette.nospam@free.fr> - 0.2.0-1
-- update to Mon Dec 14 2026-1
+* Thu Dec 17 2026 Yann Collette <ycollette.nospam@free.fr> - 0.2.0-1
+- update to Thu Dec 17 2026-1

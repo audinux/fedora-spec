@@ -2,6 +2,7 @@
 # Tag: Synthesizer, Firmware
 # Type: FM1
 # Category: Synthesizer
+# fm1-FractalScope.webp
 
 Name: fm1-FractalScope
 Version: 3.1
@@ -33,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Mon Dec 14 2026 Yann Collette <ycollette.nospam@free.fr> - 3.1-1
-- update to Mon Dec 14 2026-1
+* Thu Dec 17 2026 Yann Collette <ycollette.nospam@free.fr> - 3.1-1
+- update to Thu Dec 17 2026-1

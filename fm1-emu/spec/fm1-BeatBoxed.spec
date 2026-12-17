@@ -2,13 +2,14 @@
 # Tag: Synthesizer, Firmware
 # Type: FM1
 # Category: Synthesizer
+# fm1-BeatBoxed.webp
 
 Name: fm1-BeatBoxed
 Version: 2.1
 Release: 1%{?dist}
 Summary: A rhythm game: notes fall onto a drawn FM-1 in your browser, and you play them on its keys and knobs. 18 full-band tracks, classics remade as dubstep, trap, synthwave and more. Miss a run and the band thins out. This firmware makes the FM-1 the game's controller.
 License: GPL-3.0
-URL: https://github.com/MadMooneyham/BeatBoxed
+URL: https://github.com/MadMooneyham/BeatBoxed/discussions
 ExclusiveArch: x86_64 aarch64
 
 Vendor:       Audinux
@@ -33,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Mon Dec 14 2026 Yann Collette <ycollette.nospam@free.fr> - 2.1-1
-- update to Mon Dec 14 2026-1
+* Thu Dec 17 2026 Yann Collette <ycollette.nospam@free.fr> - 2.1-1
+- update to Thu Dec 17 2026-1
