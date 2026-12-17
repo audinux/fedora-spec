@@ -610,6 +610,11 @@ export LDFLAGS="`pkg-config --libs-only-L jack` $LDFLAGS"
 Add Xenomai real time kernel:
 https://doc.fedora-fr.org/wiki/Mise_en_%C5%93uvre_de_Xenomai_pour_cr%C3%A9er_un_noyau_Temps_R%C3%A9el_dur
 
+To list all the spec file by order of addition in the repository:
+```
+$ git log --diff-filter=A --name-only --format= --reverse | awk '!seen[$0]++' | grep "\.spec"
+```
+
 ## Generate plugin tables
 
 # Generate both formats in current directory
