@@ -7,15 +7,15 @@
 %define use_static_rtaudio 0
 
 # Global variables for github repository
-%global commit0 40e5e7c7e84bbe8a10678bab0ceed02126b2ad86
-%global gittag0 2.1.88
+%global commit0 fd5fb650b73d00be5c084f53dda51d23a4afc049
+%global gittag0 2.1.92
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-slimtome
-Version: 2.1.88
+Version: 2.1.92
 Release: 2%{?dist}
 Summary: slimtome plugin for Rack
 License: GPL-2.0-or-later
@@ -27,6 +27,8 @@ Distribution: Audinux
 
 # ./rack-source.sh <tag>
 # ./rack-source.sh v2.1.3
+
+## WARNING: NO CODE ON THE REPOSITORY
 
 Source0: Rack.tar.gz
 Source1: https://github.com/slimtome-svg/efm-rack/archive/%{commit0}.tar.gz#/%{name}-%{shortcommit0}.tar.gz
@@ -62,7 +64,7 @@ BuildRequires: jq
 
 %description
 slimtome plugin for Rack.
-Choose from 100 M-VAVE FM-1 engines, play two together via MIDI or CV, and crossfade between them or route each to its own stereo effects.
+Play two of 151 M-VAVE FM-1 community engines side by side via MIDI or CV. Pair a bass synth with drums or layer a piano over a pad. Record and loop knob movements, crossfade between engines, and send each to its own stereo effects.
 
 %prep
 %setup -n Rack
@@ -154,5 +156,5 @@ cp -r slimtome_plugin/dist/slimtome/* %{buildroot}%{_libexecdir}/Rack2/plugins/s
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.1.88-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.1.92-1
 - initial specfile

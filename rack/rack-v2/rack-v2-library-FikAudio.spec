@@ -8,14 +8,14 @@
 
 # Global variables for github repository
 %global commit0 62b98a6c2b8e01b71bacbb564306d814ebd4b507
-%global gittag0 2.1.0
+%global gittag0 2.1.1
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-FikAudio
-Version: 2.1.0
+Version: 2.1.1
 Release: 2%{?dist}
 Summary: FikAudio plugin for Rack
 License: GPL-2.0-or-later
@@ -154,5 +154,5 @@ cp -r FikAudio_plugin/dist/FikAudio/* %{buildroot}%{_libexecdir}/Rack2/plugins/F
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.1.0-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.1.1-1
 - initial specfile

@@ -8,14 +8,14 @@
 
 # Global variables for github repository
 %global commit0 ffb5f353ef450c1634b329dd05f114695de515e6
-%global gittag0 2.0.3
+%global gittag0 2.0.5
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-SFSSuper
-Version: 2.0.3
+Version: 2.0.5
 Release: 2%{?dist}
 Summary: SFSSuper plugin for Rack
 License: GPL-2.0-or-later
@@ -154,5 +154,5 @@ cp -r SFSSuper_plugin/dist/SFSSuper/* %{buildroot}%{_libexecdir}/Rack2/plugins/S
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.0.3-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.0.5-1
 - initial specfile
