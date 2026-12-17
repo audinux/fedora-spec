@@ -4,7 +4,7 @@
 # Category: Audio, Sequencer
 
 Name: fasttracker2
-Version: 2.31
+Version: 2.32
 Release: 3%{?dist}
 Summary: Module tracker software for creating music
 License: GPL-3.0-or-later
@@ -75,7 +75,7 @@ cp src/gfxdata/icon/ft2-clone.ico %{buildroot}/%{_datadir}/pixmaps/
 # Write desktop files
 install -m 755 -d %{buildroot}/%{_datadir}/applications/
 
-cat > %{buildroot}%{_datadir}/applications/%{name}-jack.desktop <<EOF
+cat > %{buildroot}/%{_datadir}/applications/%{name}-jack.desktop <<EOF
 [Desktop Entry]
 Name=%{name}-jack
 Exec=%{name}-jack
@@ -86,7 +86,7 @@ Type=Application
 Categories=AudioVideo;Audio;Music;
 EOF
 
-cat > %{buildroot}%{_datadir}/applications/%{name}-alsa.desktop <<EOF
+cat > %{buildroot}/%{_datadir}/applications/%{name}-alsa.desktop <<EOF
 [Desktop Entry]
 Name=%{name}-alsa
 Exec=%{name}-alsa
@@ -97,7 +97,7 @@ Type=Application
 Categories=AudioVideo;Audio;Music;
 EOF
 
-cat > %{buildroot}%{_datadir}/applications/%{name}-pulse.desktop <<EOF
+cat > %{buildroot}/%{_datadir}/applications/%{name}-pulse.desktop <<EOF
 [Desktop Entry]
 Name=%{name}-pulse
 Exec=%{name}-pulse
@@ -110,24 +110,24 @@ EOF
 
 desktop-file-install                         \
   --delete-original                          \
-  --dir=%{buildroot}%{_datadir}/applications \
+  --dir=%{buildroot}/%{_datadir}/applications \
   %{buildroot}/%{_datadir}/applications/%{name}-jack.desktop
 
 desktop-file-install                         \
   --delete-original                          \
-  --dir=%{buildroot}%{_datadir}/applications \
+  --dir=%{buildroot}/%{_datadir}/applications \
   %{buildroot}/%{_datadir}/applications/%{name}-pulse.desktop
 
 desktop-file-install                         \
   --delete-original                          \
-  --dir=%{buildroot}%{_datadir}/applications \
+  --dir=%{buildroot}/%{_datadir}/applications \
   %{buildroot}/%{_datadir}/applications/%{name}-alsa.desktop
 
 %check
 
-desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}-jack.desktop
-desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}-pulse.desktop
-desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}-alsa.desktop
+desktop-file-validate %{buildroot}/%{_datadir}/applications/%{name}-jack.desktop
+desktop-file-validate %{buildroot}/%{_datadir}/applications/%{name}-pulse.desktop
+desktop-file-validate %{buildroot}/%{_datadir}/applications/%{name}-alsa.desktop
 
 %files
 %doc README.md
@@ -137,6 +137,9 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}-alsa.desktop
 %{_datadir}/applications/*
 
 %changelog
+* Thu Dec 17 2026 Yann Collette <ycollette.nospam@free.fr> - 2.32-3
+- update to 2.32-3
+
 * Sat Dec 12 2026 Yann Collette <ycollette.nospam@free.fr> - 2.31-3
 - update to 2.31-3
 
