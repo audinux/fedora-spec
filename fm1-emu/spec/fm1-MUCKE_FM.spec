@@ -5,7 +5,7 @@
 # fm1-MUCKE_FM.webp
 
 Name: fm1-MUCKE_FM
-Version: 0.6.2
+Version: 0.7.0
 Release: 1%{?dist}
 Summary: Five classics rebuilt, nothing sampled: basses after the Moog Taurus and Minimoog, percussion after the DFAM, Plaits drums, a 70s string machine. Press Play: eight demo songs, one click each. Our own installer adds the instruments and songs, the Companion records and masters, Claude plays it by MCP.
 License: MPL-2.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/muckefm-0.6.2.fwsc
+Source0: https://thefirmwarehub.com/fw/muckefm-0.7.0.fwsc
 
 %description
 Five classics rebuilt, nothing sampled: basses after the Moog Taurus and Minimoog, percussion after the DFAM, Plaits drums, a 70s string machine. Press Play: eight demo songs, one click each. Our own installer adds the instruments and songs, the Companion records and masters, Claude plays it by MCP.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Fri Dec 18 2026 Yann Collette <ycollette.nospam@free.fr> - 0.6.2-1
+* Fri Dec 18 2026 Yann Collette <ycollette.nospam@free.fr> - 0.7.0-1
 - update to Fri Dec 18 2026-1

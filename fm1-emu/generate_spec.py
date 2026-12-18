@@ -89,9 +89,9 @@ if __name__ == "__main__":
 
     for item in catalog['firmwares']:
         NAME = item['name']
-
-        if args.name and not args.name == NAME:
-            print(f"Warning: {NAME} skipped")
+        ID = item['id']
+        if args.name and not args.name == ID:
+            #print(f"Warning: {NAME} skipped")
             continue
 
         URL = item['talk']

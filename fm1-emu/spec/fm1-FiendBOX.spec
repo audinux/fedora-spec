@@ -5,7 +5,7 @@
 # fm1-FiendBOX.webp
 
 Name: fm1-FiendBOX
-Version: 0.9
+Version: 1.0
 Release: 1%{?dist}
 Summary: Demon synth firmware for the M-VAVE FM-1: JRPG dungeon scenes, animated familiars, coven & SCRYING crystal orb visualizers, bytebeat/floatbeat synthesis, DRUM-X 8-voice synthesized drums, hall reverb, tape/crush, and hurdy-gurdy.
 License: GPL-3.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/fiendbox-0.9.fwsc
+Source0: https://thefirmwarehub.com/fw/fiendbox-1.0.fwsc
 
 %description
 Demon synth firmware for the M-VAVE FM-1: JRPG dungeon scenes, animated familiars, coven & SCRYING crystal orb visualizers, bytebeat/floatbeat synthesis, DRUM-X 8-voice synthesized drums, hall reverb, tape/crush, and hurdy-gurdy.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Thu Dec 17 2026 Yann Collette <ycollette.nospam@free.fr> - 0.9-1
-- update to Thu Dec 17 2026-1
+* Fri Dec 18 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0-1
+- update to Fri Dec 18 2026-1
