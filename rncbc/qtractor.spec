@@ -6,14 +6,14 @@
 
 Summary: Audio/MIDI multi-track sequencer
 Name: qtractor-mao
-Version: 1.7.0
+Version: 1.7.1
 Release: 2%{?dist}
 License: GPL-2.0-or-later
 URL: https://qtractor.org/
 ExclusiveArch: x86_64 aarch64
 
 # Usage: ./qtractor-source.sh <tag>
-#        ./qtractor-source.sh v1.7.0
+#        ./qtractor-source.sh v1.7.1
 
 Source0: qtractor.tar.gz
 Source1: qtractor-source.sh
@@ -98,6 +98,9 @@ desktop-file-validate %{buildroot}/%{_datadir}/applications/org.rncbc.qtractor.d
 %{_datadir}/qtractor/palette/*
 
 %changelog
+* Fri Dec 18 2026 Yann Collette <ycollette.nospam@free.fr> - 1.7.1-2
+- update to 1.7.1-2
+
 * Fri Nov 13 2026 Yann Collette <ycollette.nospam@free.fr> - 1.7.0-2
 - update to 1.7.0-2
 
