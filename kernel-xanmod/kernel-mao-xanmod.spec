@@ -5,13 +5,13 @@
 # Kernel major version
 %global kmaj  7
 # Kernel minor version
-%global kmin  2
+%global kmin  3
 # Kernel patch version
-%global kpat  8
+%global kpat  9
 # Xan version
 %global kxan  1
 # package version
-%global krel  18
+%global krel  19
 
 %global kver  %{kmaj}.%{kmin}.%{kpat}
 %global fcver %{dist}.%{_arch}
@@ -28,7 +28,13 @@ Vendor:       Audinux
 Distribution: Audinux
 
 Source0: https://gitlab.com/xanmod/linux/-/archive/%{kver}-xanmod1/linux-%{kver}-xanmod1.tar.gz
-Source1: kernel-xanmod-config-%{kmaj}.%{kmin}
+# Per-arch base .config, both pulled from Fedora's own kernel dist-git
+# default configs (not from a personal /boot config: using the same file
+# for both arches broke the aarch64 build, since it carried x86_64-only
+# options). "make olddefconfig" below reconciles whichever base is
+# fetched against this kernel's actual Kconfig options.
+Source1: https://src.fedoraproject.org/rpms/kernel/raw/f44/f/kernel-x86_64-fedora.config
+Source2: https://src.fedoraproject.org/rpms/kernel/raw/f44/f/kernel-aarch64-fedora.config
 
 %if 0%{?fedora} > 40 && 0%{?fedora} < 45
 # openssl-devel-engine existed only in OpenSSL 3.x (Fedora 41-44)
@@ -108,7 +114,12 @@ against the %{version} kernel package.
 %prep
 %autosetup -p1 -n linux-%{kver}-xanmod%{kxan}
 
+%ifarch x86_64
 cp %{SOURCE1} .config
+%endif
+%ifarch aarch64
+cp %{SOURCE2} .config
+%endif
 echo "" > localversion
 echo "" > localversion-rt
 echo "" > localversion-xanmod
@@ -212,6 +223,20 @@ fi
 /usr/src/kernels/%{kver}-xan%{kxan}.%{krel}%{fcver}
 
 %changelog
+* Fri Dec 18 2026 Yann Collette <ycollette.nospam@free.fr> - 7.3.9-xan1-19
+- update to 7.3.9-xan1-19
+
+* Fri Dec 18 2026 Yann Collette <ycollette.nospam@free.fr> - 7.2.8-xan1-19
+- Use a separate per-arch base .config: the previous single config file
+  (copied from /boot on a real Fedora 44 x86_64 install) was also being
+  used, unmodified, as the aarch64 base .config, which broke the
+  aarch64 build (wrong-arch options). Fetch Fedora's own per-arch
+  default configs (kernel-x86_64-fedora.config, kernel-aarch64-fedora.config,
+  from Fedora's kernel dist-git, f44 branch) as Source1/Source2 URLs
+  instead of a locally committed file, and pick the right one per
+  %%{_arch} in %%prep; "make olddefconfig" still reconciles it against
+  this kernel's actual Kconfig options, same as it already did before.
+
 * Sat Oct 03 2026 Yann Collette <ycollette.nospam@free.fr> - 7.2.8-xan1-18
 - update to 7.2.8-xan1-18
 
