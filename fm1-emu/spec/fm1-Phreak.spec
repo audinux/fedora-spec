@@ -1,0 +1,38 @@
+# Status: active
+# Tag: Firmware, Synthesizer
+# Type: FM1
+# Category: Synthesizer
+# fm1-Phreak.webp
+
+Name: fm1-Phreak
+Version: 0.9.210
+Release: 1%{?dist}
+Summary: Dub techno and drum machine firmware: stabs, chord and metal voices, an eight-lane drum rack with its own machines and step locks, a chord generator, dub delay and three LFOs. Based on Felucca.
+License: GPL-3.0
+URL: https://github.com/Phreak-o-Mat/Phreak
+ExclusiveArch: x86_64 aarch64
+
+Vendor:       Audinux
+Distribution: Audinux
+
+BuildArch: noarch
+
+Source0: https://thefirmwarehub.com/fw/phreak-0.9.210.fwsc
+
+%description
+Dub techno and drum machine firmware: stabs, chord and metal voices, an eight-lane drum rack with its own machines and step locks, a chord generator, dub delay and three LFOs. Based on Felucca.
+
+%prep
+%setup -T -c -n fm1-%{name}
+
+%install
+
+install -m755 -d %{buildroot}/%{_datadir}/fm1-firmware/
+install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
+
+%files
+%{_datadir}/fm1-firmware/*
+
+%changelog
+* Fri Dec 18 2026 Yann Collette <ycollette.nospam@free.fr> - 0.9.210-1
+- update to Fri Dec 18 2026-1
