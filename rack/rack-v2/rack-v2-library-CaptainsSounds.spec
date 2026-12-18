@@ -8,14 +8,14 @@
 
 # Global variables for github repository
 %global commit0 0819db1d550a653ee627105613201c9d10866a19
-%global gittag0 2.0.0
+%global gittag0 2.1.0
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-CaptainsSounds
-Version: 2.0.0
+Version: 2.1.0
 Release: 2%{?dist}
 Summary: CaptainsSounds plugin for Rack
 License: GPL-2.0-or-later
@@ -135,6 +135,8 @@ sed -i -e "s/dep\/lib\/librtaudio.a/dep\/%{_lib}\/librtaudio.a -lpulse-simple -l
 sed -i -e "/-rpath/d" Makefile
 sed -i -e "/-rpath/d" plugin.mk
 
+touch libRack.so
+
 mkdir CaptainsSounds_plugin
 tar xvfz %{SOURCE1} --directory=CaptainsSounds_plugin --strip-components=1
 
@@ -154,5 +156,5 @@ cp -r CaptainsSounds_plugin/dist/CaptainsSounds/* %{buildroot}%{_libexecdir}/Rac
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.0.0-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.1.0-1
 - initial specfile

@@ -8,14 +8,14 @@
 
 # Global variables for github repository
 %global commit0 f07db8d1caac93674563c9ae2ccff1921b305011
-%global gittag0 2.6.0
+%global gittag0 2.7.0
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-RobotBoy
-Version: 2.6.0
+Version: 2.7.0
 Release: 2%{?dist}
 Summary: RobotBoy plugin for Rack
 License: GPL-2.0-or-later
@@ -154,5 +154,5 @@ cp -r RobotBoy_plugin/dist/RobotBoy/* %{buildroot}%{_libexecdir}/Rack2/plugins/R
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.6.0-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.7.0-1
 - initial specfile

@@ -8,14 +8,14 @@
 
 # Global variables for github repository
 %global commit0 0e9d13e962e296a88a868059877a2592f618ae40
-%global gittag0 2.0.10
+%global gittag0 2.0.11
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-Atomic
-Version: 2.0.10
+Version: 2.0.11
 Release: 2%{?dist}
 Summary: Atomic plugin for Rack
 License: GPL-2.0-or-later
@@ -154,5 +154,5 @@ cp -r Atomic_plugin/dist/Atomic/* %{buildroot}%{_libexecdir}/Rack2/plugins/Atomi
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.0.10-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.0.11-1
 - initial specfile
