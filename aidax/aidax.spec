@@ -4,7 +4,7 @@
 # Category: Audio, Effect
 
 Name: aida-x
-Version: 1.1.0
+Version: 1.1.1
 Release: 1%{?dist}
 Summary: An Amp Model Player leveraging AI
 License: GPL-2.0-or-later
@@ -15,7 +15,7 @@ Vendor:       Audinux
 Distribution: Audinux
 
 # To get aidax source code:
-# $ ./aidax-source.sh 1.1.0
+# $ ./aidax-source.sh 1.1.1
 
 Source0: AIDA-X.tar.gz
 
@@ -40,10 +40,17 @@ any combination of amp, cab, dist, drive, fuzz, boost and eq.
 
 You can find some settings here: https://tonehunt.org
 
+%package -n license-%{name}
+Summary: License and documentation for %{name}
+License: GPL-2.0-or-later
+
+%description -n license-%{name}
+License and documentation for %{name}
+
 %package -n vst3-%{name}
 Summary: VST3 version of %{name}
 License: GPL-2.0-or-later
-Requires: %{name}%{?_isa} = %{version}-%{release}
+Requires: license-%{name}
 
 %description -n vst3-%{name}
 VST3 version of %{name}
@@ -51,7 +58,7 @@ VST3 version of %{name}
 %package -n vst-%{name}
 Summary: VST2 version of %{name}
 License: GPL-2.0-or-later
-Requires: %{name}%{?_isa} = %{version}-%{release}
+Requires: license-%{name}
 
 %description -n vst-%{name}
 VST2 version of %{name}
@@ -59,7 +66,7 @@ VST2 version of %{name}
 %package -n lv2-%{name}
 Summary: LV2 version of %{name}
 License: GPL-2.0-or-later
-Requires: %{name}%{?_isa} = %{version}-%{release}
+Requires: license-%{name}
 
 %description -n lv2-%{name}
 LV2 version of %{name}
@@ -67,7 +74,7 @@ LV2 version of %{name}
 %package -n clap-%{name}
 Summary: CLAP version of %{name}
 License: GPL-2.0-or-later
-Requires: %{name}%{?_isa} = %{version}-%{release}
+Requires: license-%{name}
 
 %description -n clap-%{name}
 CLAP version of %{name}
@@ -95,9 +102,11 @@ cp -ra %{__cmake_builddir}/bin/AIDA-X-vst2.so %{buildroot}%{_libdir}/vst/
 cp -ra %{__cmake_builddir}/bin/AIDA-X.vst3 %{buildroot}%{_libdir}/vst3/
 
 %files
+%{_bindir}/*
+
+%files -n license-%{name}
 %doc README.md
 %license LICENSE
-%{_bindir}/*
 
 %files -n lv2-%{name}
 %{_libdir}/lv2/*
@@ -112,6 +121,9 @@ cp -ra %{__cmake_builddir}/bin/AIDA-X.vst3 %{buildroot}%{_libdir}/vst3/
 %{_libdir}/clap/*
 
 %changelog
+* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 1.1.1-1
+- update to 1.1.1-1
+
 * Thu Feb 01 2024 Yann Collette <ycollette.nospam@free.fr> - 1.1.0-1
 - update to 1.1.0-1
 
