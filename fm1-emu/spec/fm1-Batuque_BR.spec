@@ -5,7 +5,7 @@
 # fm1-Batuque_BR.webp
 
 Name: fm1-Batuque_BR
-Version: 0.1
+Version: 0.2
 Release: 1%{?dist}
 Summary: Brazilian rhythms for the FM-1: baião, xote, arrasta-pé, xaxado, coco, maracatu, frevo, piseiro and funk, each with intro, A and B variations, fill and ending. Play accordion or fife solos on the keys over the groove, or play the percussion itself. Every sound is synthesized.
 License: GPL-3.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/batuquebr-0.1.fwsc
+Source0: https://thefirmwarehub.com/fw/batuquebr-0.2.fwsc
 
 %description
 Brazilian rhythms for the FM-1: baião, xote, arrasta-pé, xaxado, coco, maracatu, frevo, piseiro and funk, each with intro, A and B variations, fill and ending. Play accordion or fife solos on the keys over the groove, or play the percussion itself. Every sound is synthesized.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Fri Dec 18 2026 Yann Collette <ycollette.nospam@free.fr> - 0.1-1
-- update to Fri Dec 18 2026-1
+* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 0.2-1
+- update to Sat Dec 19 2026-1

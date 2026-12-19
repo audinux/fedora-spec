@@ -5,7 +5,7 @@
 # fm1-AISLING.webp
 
 Name: fm1-AISLING
-Version: 1.9.1
+Version: 1.10
 Release: 1%{?dist}
 Summary: Irish ambient music that plays itself for ever: harps, flute and drone. Eight pieces to steer, or play along. New in 1.9.1: a wind chime, with a sound pack of eight pieces built on it. And SESH: several FM-1s play together as a pub session band, one leading, the others following as fiddle…
 License: GPL-3.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/aisling-1.9.1.fwsc
+Source0: https://thefirmwarehub.com/fw/aisling-1.10.fwsc
 
 %description
 Irish ambient music that plays itself for ever: harps, flute and drone. Eight pieces to steer, or play along. New in 1.9.1: a wind chime, with a sound pack of eight pieces built on it. And SESH: several FM-1s play together as a pub session band, one leading, the others following as fiddle…
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Thu Dec 17 2026 Yann Collette <ycollette.nospam@free.fr> - 1.9.1-1
-- update to Thu Dec 17 2026-1
+* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 1.10-1
+- update to Sat Dec 19 2026-1

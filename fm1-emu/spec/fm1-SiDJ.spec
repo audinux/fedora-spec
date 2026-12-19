@@ -5,9 +5,9 @@
 # fm1-SiDJ.webp
 
 Name: fm1-SiDJ
-Version: 1.5.1
+Version: 1.6.1
 Release: 1%{?dist}
-Summary: Plays C64 SID music from HVSC on an emulated 6581 or 8580 and lets you remix every voice live: transpose, mute, solo, swap waveforms, bend envelopes and filter, add LFOs, ride the tempo. Out of the jack, as USB audio or over ASID to a real SID. MIDI clock from the tune, or the tune synced to yours.
+Summary: Plays C64 SID music from HVSC on an emulated 6581 or 8580 and remixes every voice live: transpose, mute, solo, swap waveforms, bend envelopes and filter, add LFOs, ride the tempo. Out of the jack, as USB audio, to a Bluetooth speaker or over ASID to a real SID. Sends or follows MIDI clock.
 License: GPL-3.0
 URL: https://github.com/thomasj/fm1-sidj
 ExclusiveArch: x86_64 aarch64
@@ -17,10 +17,10 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/sidj-1.5.1.fwsc
+Source0: https://thefirmwarehub.com/fw/sidj-1.6.1.fwsc
 
 %description
-Plays C64 SID music from HVSC on an emulated 6581 or 8580 and lets you remix every voice live: transpose, mute, solo, swap waveforms, bend envelopes and filter, add LFOs, ride the tempo. Out of the jack, as USB audio or over ASID to a real SID. MIDI clock from the tune, or the tune synced to yours.
+Plays C64 SID music from HVSC on an emulated 6581 or 8580 and remixes every voice live: transpose, mute, solo, swap waveforms, bend envelopes and filter, add LFOs, ride the tempo. Out of the jack, as USB audio, to a Bluetooth speaker or over ASID to a real SID. Sends or follows MIDI clock.
 
 %prep
 %setup -T -c -n fm1-%{name}
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Thu Dec 17 2026 Yann Collette <ycollette.nospam@free.fr> - 1.5.1-1
-- update to Thu Dec 17 2026-1
+* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 1.6.1-1
+- update to Sat Dec 19 2026-1

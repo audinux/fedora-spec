@@ -5,9 +5,9 @@
 # fm1-Bass_Something_2.webp
 
 Name: fm1-Bass_Something_2
-Version: 0.9.5
+Version: 0.9.6
 Release: 1%{?dist}
-Summary: A Bass Station II style mono synth with arp and sequencer, plus a Drumtraks-inspired drum machine, an RMI Electra-piano style electric piano, a Hammond B-3 style tonewheel organ with its Leslie, and an RE-201 style tape echo and spring reverb. Motion recorder, 128 patches and SysEx dumps.
+Summary: Five instruments modelled on classic gear: a Bass Station II style synth with arp and sequencer, Drumtraks-style drums (99 patterns, 99 songs), an RMI Electra-piano, a B-3 organ with Leslie, and an RE-201 echo, mixed on an Acoustic 850 style desk. Motion recording, RND Synth companion.
 License: MPL-2.0
 URL: https://github.com/imijes/bass-something-2
 ExclusiveArch: x86_64 aarch64
@@ -17,10 +17,10 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/basssomething2-0.9.5.fwsc
+Source0: https://thefirmwarehub.com/fw/basssomething2-0.9.6.fwsc
 
 %description
-A Bass Station II style mono synth with arp and sequencer, plus a Drumtraks-inspired drum machine, an RMI Electra-piano style electric piano, a Hammond B-3 style tonewheel organ with its Leslie, and an RE-201 style tape echo and spring reverb. Motion recorder, 128 patches and SysEx dumps.
+Five instruments modelled on classic gear: a Bass Station II style synth with arp and sequencer, Drumtraks-style drums (99 patterns, 99 songs), an RMI Electra-piano, a B-3 organ with Leslie, and an RE-201 echo, mixed on an Acoustic 850 style desk. Motion recording, RND Synth companion.
 
 %prep
 %setup -T -c -n fm1-%{name}
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Thu Dec 17 2026 Yann Collette <ycollette.nospam@free.fr> - 0.9.5-1
-- update to Thu Dec 17 2026-1
+* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 0.9.6-1
+- update to Sat Dec 19 2026-1

@@ -5,9 +5,9 @@
 # fm1-MDMA.webp
 
 Name: fm1-MDMA
-Version: 0.5.7
+Version: 0.8.5
 Release: 1%{?dist}
-Summary: Independent performance firmware for the M-VAVE FM-1.
+Summary: Performance firmware for the M-VAVE FM-1
 License: GPL-3.0
 URL: https://github.com/mdmarinato/MDMA/discussions
 ExclusiveArch: x86_64 aarch64
@@ -17,10 +17,10 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/mdma-0.5.7.fwsc
+Source0: https://thefirmwarehub.com/fw/mdma-0.8.5.fwsc
 
 %description
-Independent performance firmware for the M-VAVE FM-1.
+Performance firmware for the M-VAVE FM-1
 
 %prep
 %setup -T -c -n fm1-%{name}
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Thu Dec 17 2026 Yann Collette <ycollette.nospam@free.fr> - 0.5.7-1
-- update to Thu Dec 17 2026-1
+* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 0.8.5-1
+- update to Sat Dec 19 2026-1

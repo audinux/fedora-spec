@@ -4,7 +4,7 @@
 # Category: Synthesizer
 
 Name: fm1-Loom_FM-1
-Version: 0.1.0
+Version: 1.8.9.1
 Release: 1%{?dist}
 Summary: Four synth and sampler tracks and a drum track on 14 engines, among them wavetable, 6-op FM, tape scrub, granular and a slicer; a 64-step sequencer, a chord progression generator, macros and sidechain ducking.
 License: GPL-3.0
@@ -16,7 +16,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/loomfm1-0.1.0.fwsc
+Source0: https://thefirmwarehub.com/fw/loomfm1-1.8.9.1.fwsc
 
 %description
 Four synth and sampler tracks and a drum track on 14 engines, among them wavetable, 6-op FM, tape scrub, granular and a slicer; a 64-step sequencer, a chord progression generator, macros and sidechain ducking.
@@ -33,5 +33,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Thu Dec 17 2026 Yann Collette <ycollette.nospam@free.fr> - 0.1.0-1
-- update to Thu Dec 17 2026-1
+* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 1.8.9.1-1
+- update to Sat Dec 19 2026-1
