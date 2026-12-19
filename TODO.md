@@ -551,7 +551,6 @@
 | frontend-sdl-cpp                         | https://github.com/projectM-visualizer/frontend-sdl-cpp                                                                                                     |
 | knightcat                                | https://github.com/knightsnare/knightcat                                                                                                                    |
 | sysex-controls                           | https://codeberg.org/soyer/sysex-controls                                                                                                                   |
-| aamp                                     | https://github.com/mburetorp/aamp                                                                                                                           |
 | loomtrak                                 | https://github.com/franticnick/loomtrak                                                                                                                     |
 
 Check the following URL:

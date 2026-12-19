@@ -1093,7 +1093,10 @@ https://github.com/mod-audio/mod-gsynth-plugins
 https://codeberg.org/TristanCacqueray/pluguzu
 https://github.com/joakimeriksson/fm1-emu
 https://github.com/GeorgeArtAcc/Q-LiM
-https://github.com/projectM-visualizer/frontend-sdl-cpp"
+https://github.com/projectM-visualizer/frontend-sdl-cpp
+https://github.com/mburetorp/aamp
+https://github.com/ycollet/ribber
+https://github.com/mackie1985/SKUNK"
 
 # Missing repositories:
 # https://github.com/smbolton/stretchplayer (source on ycollet)
