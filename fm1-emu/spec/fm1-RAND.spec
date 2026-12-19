@@ -5,7 +5,7 @@
 # fm1-RAND.webp
 
 Name: fm1-RAND
-Version: 1.2.0
+Version: 1.3.0
 Release: 1%{?dist}
 Summary: A raw percussion synth after the EDGE and DFAM: a Moog-style ladder filter, two VCOs with FM and sync, eight steps with a pitch and a velocity knob each, a clock that speeds up until the rhythm becomes a tone, and a patchbay on the keys with delay, reverb and crush.
 License: MPL-2.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/rand-1.2.0.fwsc
+Source0: https://thefirmwarehub.com/fw/rand-1.3.0.fwsc
 
 %description
 A raw percussion synth after the EDGE and DFAM: a Moog-style ladder filter, two VCOs with FM and sync, eight steps with a pitch and a velocity knob each, a clock that speeds up until the rhythm becomes a tone, and a patchbay on the keys with delay, reverb and crush.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Thu Dec 17 2026 Yann Collette <ycollette.nospam@free.fr> - 1.2.0-1
-- update to Thu Dec 17 2026-1
+* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 1.3.0-1
+- update to Sat Dec 19 2026-1

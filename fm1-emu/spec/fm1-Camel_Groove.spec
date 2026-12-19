@@ -7,7 +7,7 @@
 Name: fm1-Camel_Groove
 Version: 0.2.61
 Release: 1.beta%{?dist}
-Summary: Techno meets rebetiko: five-part FM-1 groovebox (808, 303 acid, bass, VA/FM/plucked strings, SYNTH 3) generating TECHNO and techno-rebetiko tracks — zeibekiko 9/8 in Hijaz, synthesized bouzouki/baglamas/tzouras/guitar with kompania, 16 performance FX, 16 song-following one-shots, browser emulator.
+Summary: Techno meets rebetiko: five-part FM-1 groovebox (808, 303 acid, bass, VA/FM/plucked strings, SYNTH 3) generating TECHNO, techno-rebetiko and BREAKBEAT tracks — zeibekiko 9/8 in Hijaz, synthesized bouzouki/baglamas/tzouras/guitar with kompania, 16 performance FX, 16 song-following one-shots…
 License: GPL-3.0
 URL: https://github.com/JiannisCamel/camel-groove
 ExclusiveArch: x86_64 aarch64
@@ -20,7 +20,7 @@ BuildArch: noarch
 Source0: https://thefirmwarehub.com/fw/camelgroove-0.2.61-beta.fwsc
 
 %description
-Techno meets rebetiko: five-part FM-1 groovebox (808, 303 acid, bass, VA/FM/plucked strings, SYNTH 3) generating TECHNO and techno-rebetiko tracks — zeibekiko 9/8 in Hijaz, synthesized bouzouki/baglamas/tzouras/guitar with kompania, 16 performance FX, 16 song-following one-shots, browser emulator.
+Techno meets rebetiko: five-part FM-1 groovebox (808, 303 acid, bass, VA/FM/plucked strings, SYNTH 3) generating TECHNO, techno-rebetiko and BREAKBEAT tracks — zeibekiko 9/8 in Hijaz, synthesized bouzouki/baglamas/tzouras/guitar with kompania, 16 performance FX, 16 song-following one-shots…
 
 %prep
 %setup -T -c -n fm1-%{name}
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Fri Dec 18 2026 Yann Collette <ycollette.nospam@free.fr> - 0.2.61-1.beta
-- update to Fri Dec 18 2026-1
+* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 0.2.61-1.beta
+- update to Sat Dec 19 2026-1

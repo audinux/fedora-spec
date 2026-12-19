@@ -5,7 +5,7 @@
 # fm1-OG_Synth.webp
 
 Name: fm1-OG_Synth
-Version: 3.1.1
+Version: 3.2.0
 Release: 1%{?dist}
 Summary: A synth firmware for sound design: 20 engines (FM, VA, wavetable, vector, phase distortion, physical modelling, formant, sampler, drums), 30 effects, 4 tracks at once, arpeggiator, sequencer and MIDI learn. Installs and updates from the browser.
 License: MPL-2.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://github.com/mikejohnsonbeats/OG-Synth-source/releases/download/v3.1.1/ogs-3.1.1.fwsc
+Source0: https://github.com/mikejohnsonbeats/OG-Synth-source/releases/download/v3.2.0/ogs-3.2.0.fwsc
 
 %description
 A synth firmware for sound design: 20 engines (FM, VA, wavetable, vector, phase distortion, physical modelling, formant, sampler, drums), 30 effects, 4 tracks at once, arpeggiator, sequencer and MIDI learn. Installs and updates from the browser.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Thu Dec 17 2026 Yann Collette <ycollette.nospam@free.fr> - 3.1.1-1
-- update to Thu Dec 17 2026-1
+* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 3.2.0-1
+- update to Sat Dec 19 2026-1

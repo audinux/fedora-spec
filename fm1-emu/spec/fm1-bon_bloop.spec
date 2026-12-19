@@ -5,7 +5,7 @@
 # fm1-bon_bloop.webp
 
 Name: fm1-bon_bloop
-Version: 1.0.1
+Version: 1.0.2
 Release: 1%{?dist}
 Summary: A groovebox firmware built on SLOOP: three synth tracks and drums, a step sequencer and song mode. Hold ENV for a synth mode with three wavetable oscillators. Parallel FX, an EQ and a soft clipper on every track, the scale lit on the keys, and notes that end where you let go.
 License: GPL-3.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/bonbloop-1.0.1.fwsc
+Source0: https://thefirmwarehub.com/fw/bonbloop-1.0.2.fwsc
 
 %description
 A groovebox firmware built on SLOOP: three synth tracks and drums, a step sequencer and song mode. Hold ENV for a synth mode with three wavetable oscillators. Parallel FX, an EQ and a soft clipper on every track, the scale lit on the keys, and notes that end where you let go.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Thu Dec 17 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0.1-1
-- update to Thu Dec 17 2026-1
+* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0.2-1
+- update to Sat Dec 19 2026-1

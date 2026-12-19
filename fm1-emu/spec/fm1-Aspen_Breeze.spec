@@ -5,7 +5,7 @@
 # fm1-Aspen_Breeze.webp
 
 Name: fm1-Aspen_Breeze
-Version: 0.9.10
+Version: 0.9.11
 Release: 1%{?dist}
 Summary: A generative ambient instrument for the M-VAVE FM-1. Four independent organisms - Pad, Bells, Bass and Pulse - follow a chord and scale, listen to each other through a Matrix, and send events to a shared Event Engine. A drone and tape-like echo broaden the landscape.
 License: MPL-2.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/aspenbreeze-0.9.10.fwsc
+Source0: https://thefirmwarehub.com/fw/aspenbreeze-0.9.11.fwsc
 
 %description
 A generative ambient instrument for the M-VAVE FM-1. Four independent organisms - Pad, Bells, Bass and Pulse - follow a chord and scale, listen to each other through a Matrix, and send events to a shared Event Engine. A drone and tape-like echo broaden the landscape.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Thu Dec 17 2026 Yann Collette <ycollette.nospam@free.fr> - 0.9.10-1
-- update to Thu Dec 17 2026-1
+* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 0.9.11-1
+- update to Sat Dec 19 2026-1

@@ -5,11 +5,11 @@
 # fm1-orrery.webp
 
 Name: fm1-orrery
-Version: 1.0.1
+Version: 1.3.0
 Release: 1%{?dist}
-Summary: One six-operator FM sound you can read at a glance: a button is a page, four knob values in blue, green, white and orange over one picture. Operators drawn as bodies circling each other, a four-track looper with a sound and effects per track, 256 places for sounds, DX7 import.
+Summary: Watch six operators move as you play. Explore 21 instruments with five versions each, including five drum kits. Layer beats and melodies on a four-track looper that saves itself. Record stereo sound over USB, import DX7 patches and shape them with six effects, an arpeggiator and an LFO.
 License: GPL-3.0
-URL: https://github.com/itsmikato/orrery
+URL: https://github.com/itsmikato/orrery/discussions
 ExclusiveArch: x86_64 aarch64
 
 Vendor:       Audinux
@@ -17,10 +17,10 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/orrery-1.0.1.fwsc
+Source0: https://thefirmwarehub.com/fw/orrery-1.3.0.fwsc
 
 %description
-One six-operator FM sound you can read at a glance: a button is a page, four knob values in blue, green, white and orange over one picture. Operators drawn as bodies circling each other, a four-track looper with a sound and effects per track, 256 places for sounds, DX7 import.
+Watch six operators move as you play. Explore 21 instruments with five versions each, including five drum kits. Layer beats and melodies on a four-track looper that saves itself. Record stereo sound over USB, import DX7 patches and shape them with six effects, an arpeggiator and an LFO.
 
 %prep
 %setup -T -c -n fm1-%{name}
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Thu Dec 17 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0.1-1
-- update to Thu Dec 17 2026-1
+* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 1.3.0-1
+- update to Sat Dec 19 2026-1

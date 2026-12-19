@@ -5,7 +5,7 @@
 # fm1-PETAL.webp
 
 Name: fm1-PETAL
-Version: 0.5.1
+Version: 0.8.6
 Release: 1%{?dist}
 Summary: An Ableton Live controller: PLAY and REC run Live's transport, the knobs follow the selected device, tracks and scenes step and launch, key and tempo stay in sync. It plays chords from eleven buttons you shape, a bass line and Euclidean drums, each on its own MIDI channel. MIDI only.
 License: GPL-3.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/petal-0.5.1.fwsc
+Source0: https://thefirmwarehub.com/fw/petal-0.8.6.fwsc
 
 %description
 An Ableton Live controller: PLAY and REC run Live's transport, the knobs follow the selected device, tracks and scenes step and launch, key and tempo stay in sync. It plays chords from eleven buttons you shape, a bass line and Euclidean drums, each on its own MIDI channel. MIDI only.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Thu Dec 17 2026 Yann Collette <ycollette.nospam@free.fr> - 0.5.1-1
-- update to Thu Dec 17 2026-1
+* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 0.8.6-1
+- update to Sat Dec 19 2026-1
