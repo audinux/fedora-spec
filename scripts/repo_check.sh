@@ -1096,7 +1096,8 @@ https://github.com/GeorgeArtAcc/Q-LiM
 https://github.com/projectM-visualizer/frontend-sdl-cpp
 https://github.com/mburetorp/aamp
 https://github.com/ycollet/ribber
-https://github.com/mackie1985/SKUNK"
+https://github.com/mackie1985/SKUNK
+https://github.com/matricks/bam"
 
 # Missing repositories:
 # https://github.com/smbolton/stretchplayer (source on ycollet)
