@@ -8,14 +8,14 @@
 
 # Global variables for github repository
 %global commit0 dc783e4082d5d7555e3a128a487348d492f561b7
-%global gittag0 2.3.1
+%global gittag0 2.4.0
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-Squeegee
-Version: 2.3.1
+Version: 2.4.0
 Release: 2%{?dist}
 Summary: Squeegee plugin for Rack
 License: GPL-2.0-or-later
@@ -154,5 +154,5 @@ cp -r Squeegee_plugin/dist/Squeegee/* %{buildroot}%{_libexecdir}/Rack2/plugins/S
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.3.1-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.4.0-1
 - initial specfile

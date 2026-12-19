@@ -8,14 +8,14 @@
 
 # Global variables for github repository
 %global commit0 725605cc4fb798a6f67228264555005145460ff2
-%global gittag0 2.0.15
+%global gittag0 2.1.1
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-soccocore
-Version: 2.0.15
+Version: 2.1.1
 Release: 2%{?dist}
 Summary: soccocore plugin for Rack
 License: GPL-2.0-or-later
@@ -154,5 +154,5 @@ cp -r soccocore_plugin/dist/soccocore/* %{buildroot}%{_libexecdir}/Rack2/plugins
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.0.15-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.1.1-1
 - initial specfile
