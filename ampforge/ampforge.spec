@@ -5,7 +5,7 @@
 # Screenshot: ampforge.png
 
 Name: ampforge
-Version: 0.6.0
+Version: 0.7.1
 Release: 1%{?dist}
 Summary: Open-source guitar amp simulator plugin with a reorderable pedalboard chain (amp, cab IR, drive, mod, delay/reverb)
 License: GPL-3.0-or-later
@@ -114,6 +114,9 @@ install -m 755 %{__cmake_builddir}/bin/ampforge_main.clap %{buildroot}/%{_libdir
 %{_libdir}/clap/*
 
 %changelog
+* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 0.7.1-1
+- update to 0.7.1-1
+
 * Fri Dec 04 2026 Yann Collette <ycollette.nospam@free.fr> - 0.6.0-1
 - update to 0.6.0-1
 
