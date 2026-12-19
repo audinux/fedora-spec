@@ -140,6 +140,7 @@ if __name__ == "__main__":
         NAME = NAME.replace('*', '_')
         NAME = NAME.replace('^', '_')
         NAME = NAME.replace('\'', '_')
+        NAME = NAME.replace(':', '_')
         
         if IMAGE and CARD:
             EXT = CARD.split('/')[-1].split('.')[-1]

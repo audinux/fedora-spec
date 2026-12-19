@@ -4,7 +4,7 @@
 # Category: Synthesizer
 # fm1-GlyphBox:_FM-1_Pocket.webp
 
-Name: fm1-GlyphBox:_FM-1_Pocket
+Name: fm1-GlyphBox__FM-1_Pocket
 Version: 0.3
 Release: 1%{?dist}
 Summary: An eight-track music tracker for the FM-1. Build songs from reusable 16-step phrases, shape pulse, wave and noise instruments, and use tracker commands, filter, drive and delay. Save up to four songs on the device.
