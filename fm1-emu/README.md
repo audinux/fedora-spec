@@ -35,7 +35,20 @@ To get the catalog:
 $ ./get_catalog.sh
 ```
 
-Then, you can download the whole set of firmwares:
-```bash
-$ ./get_repositories.py
+Then, get the updates:
+```
+$ ./get_updates.sh
+$ diff updates_new.txt updates_old.txt
+```
+
+Adjust the diff and put this content into updates.sh.
+Download the firmwares and generate the updated specs int ~/rpmbuild/SPECS:
+```
+$ ./updates.sh
+```
+
+From time to time, do a complete generation and check if some firmwares are missing in the Audinux repository:
+```
+$ ./generate_spec.py
+$ ./check_build.py
 ```
