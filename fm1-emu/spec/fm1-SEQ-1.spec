@@ -5,9 +5,9 @@
 # fm1-SEQ-1.webp
 
 Name: fm1-SEQ-1
-Version: 0.3.1
+Version: 0.4.0
 Release: 1%{?dist}
-Summary: 16-track polymetric MIDI sequencer for USB, BLE and DIN. Hold-step P-locks, 7 non-destructive generators (Euclid, Bells, Grammar, Schillinger, Tonnetz, Counterpoint, Reich), Tonnetz conductor, 14 MIDI FX, LFO mod matrix, M8 tables and 16 save banks.
+Summary: Flagship compositional MIDI sequencer packed into an FM-1: 16 polymetric tracks, P-locks, M8 tables, Tonnetz & Diatonic orchestration, 7 generators, 12 MIDI FX & LFO matrix.
 License: GPL-3.0
 URL: https://github.com/PaoloQuaranta/SEQ-1
 ExclusiveArch: x86_64 aarch64
@@ -17,10 +17,10 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/seq1-0.3.1.fwsc
+Source0: https://thefirmwarehub.com/fw/seq1-0.4.0.fwsc
 
 %description
-16-track polymetric MIDI sequencer for USB, BLE and DIN. Hold-step P-locks, 7 non-destructive generators (Euclid, Bells, Grammar, Schillinger, Tonnetz, Counterpoint, Reich), Tonnetz conductor, 14 MIDI FX, LFO mod matrix, M8 tables and 16 save banks.
+Flagship compositional MIDI sequencer packed into an FM-1: 16 polymetric tracks, P-locks, M8 tables, Tonnetz & Diatonic orchestration, 7 generators, 12 MIDI FX & LFO matrix.
 
 %prep
 %setup -T -c -n fm1-%{name}
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 0.3.1-1
-- update to Sat Dec 19 2026-1
+* Sun Dec 20 2026 Yann Collette <ycollette.nospam@free.fr> - 0.4.0-1
+- update to Sun Dec 20 2026-1

@@ -5,7 +5,7 @@
 # fm1-Frodhes.webp
 
 Name: fm1-Frodhes
-Version: 0.9.20
+Version: 1.0.0
 Release: 1%{?dist}
 Summary: Physically modelled electric pianos (tine and reed types), vibraphone and marimba. No samples. 14 voices, drive, tremolo or wah, phaser, chorus, delay and reverb, tap tempo and MIDI clock, an arpeggiator, a sequencer, scales and presets.
 License: GPL-3.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/frodhes-0.9.20.fwsc
+Source0: https://thefirmwarehub.com/fw/frodhes-1.0.0.fwsc
 
 %description
 Physically modelled electric pianos (tine and reed types), vibraphone and marimba. No samples. 14 voices, drive, tremolo or wah, phaser, chorus, delay and reverb, tap tempo and MIDI clock, an arpeggiator, a sequencer, scales and presets.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 0.9.20-1
-- update to Sat Dec 19 2026-1
+* Sun Dec 20 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0.0-1
+- update to Sun Dec 20 2026-1
