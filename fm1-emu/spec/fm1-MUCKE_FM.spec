@@ -4,7 +4,7 @@
 # Category: Synthesizer
 
 Name: fm1-MUCKE_FM
-Version: 0.8.5
+Version: 0.8.7
 Release: 1%{?dist}
 Summary: A live groovebox firmware built on Fune: four tracks, each with its own engine (FM, a DFAM-style drum voice, a bass, a percussion kit, a pad synth), up to 16 steps a track, scenes, a live mode, 16 live effects and a style dice from techno to dub.
 License: MPL-2.0
@@ -16,7 +16,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/muckefm-0.8.5.fwsc
+Source0: https://thefirmwarehub.com/fw/muckefm-0.8.7.fwsc
 
 %description
 A live groovebox firmware built on Fune: four tracks, each with its own engine (FM, a DFAM-style drum voice, a bass, a percussion kit, a pad synth), up to 16 steps a track, scenes, a live mode, 16 live effects and a style dice from techno to dub.
@@ -33,5 +33,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sun Dec 20 2026 Yann Collette <ycollette.nospam@free.fr> - 0.8.5-1
+* Sun Dec 20 2026 Yann Collette <ycollette.nospam@free.fr> - 0.8.7-1
 - update to Sun Dec 20 2026-1
