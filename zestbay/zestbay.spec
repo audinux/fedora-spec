@@ -7,7 +7,7 @@
 %global debug_package %{nil}
 
 Name: zestbay
-Version: 1.6.1
+Version: 1.6.4
 Release: 1%{?dist}
 Summary: A PipeWire patchbay for Linux that visualizes your audio graph, hosts LV2 effects plugins inline, and auto-connects ports with persistent routing rules.
 License: MIT
@@ -107,6 +107,9 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}.desktop
 %{_datadir}/icons/hicolor/256x256/apps/zestbay-tray.png
 
 %changelog
+* Sun Dec 20 2026 Yann Collette <ycollette.nospam@free.fr> - 1.6.4-1
+- update to 1.6.4-1
+
 * Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 1.6.1-1
 - update to 1.6.1-1
 
