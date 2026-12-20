@@ -1,0 +1,38 @@
+# Status: active
+# Tag: Firmware, Groove
+# Type: FM1
+# Category: Synthesizer
+# fm1-AFTAB__The_SUN_.webp
+
+Name: fm1-AFTAB__The_SUN_
+Version: 1.0.2
+Release: 1%{?dist}
+Summary: A groovebox for the FM-1 in the spirit of the Roland S-1: a synth with 2 to 7 voice unison, two 4-operator FM lanes or FM plus a harmonic drone, 11 synthesised drums, a piano roll sequencer, arpeggiator and effects, with a 32-slot FM library.
+License: GPL-3.0
+URL: https://github.com/saeen007/AFTAB
+ExclusiveArch: x86_64 aarch64
+
+Vendor:       Audinux
+Distribution: Audinux
+
+BuildArch: noarch
+
+Source0: https://thefirmwarehub.com/fw/aftabthesun-1.0.2.fwsc
+
+%description
+A groovebox for the FM-1 in the spirit of the Roland S-1: a synth with 2 to 7 voice unison, two 4-operator FM lanes or FM plus a harmonic drone, 11 synthesised drums, a piano roll sequencer, arpeggiator and effects, with a 32-slot FM library.
+
+%prep
+%setup -T -c -n fm1-%{name}
+
+%install
+
+install -m755 -d %{buildroot}/%{_datadir}/fm1-firmware/
+install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
+
+%files
+%{_datadir}/fm1-firmware/*
+
+%changelog
+* Sun Dec 20 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0.2-1
+- update to Sun Dec 20 2026-1
