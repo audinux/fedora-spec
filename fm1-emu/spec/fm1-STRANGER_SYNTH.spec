@@ -5,7 +5,7 @@
 # fm1-STRANGER_SYNTH.webp
 
 Name: fm1-STRANGER_SYNTH
-Version: 0.10.1
+Version: 1.0
 Release: 1%{?dist}
 Summary: A performance synth in the spirit of the 80s analogue film scores: walls of detuned saws, arps on either hand following MIDI clock, chords from one finger, a sidechain, a heartbeat as the groove, eight tape and VHS performance effects, LINK to a second FM-1 with SIX MACHINES. A small town at night…
 License: MPL-2.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/strangersynth-0.10.1.fwsc
+Source0: https://thefirmwarehub.com/fw/strangersynth-1.0.fwsc
 
 %description
 A performance synth in the spirit of the 80s analogue film scores: walls of detuned saws, arps on either hand following MIDI clock, chords from one finger, a sidechain, a heartbeat as the groove, eight tape and VHS performance effects, LINK to a second FM-1 with SIX MACHINES. A small town at night…
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 0.10.1-1
-- update to Sat Dec 19 2026-1
+* Mon Dec 21 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0-1
+- update to Mon Dec 21 2026-1

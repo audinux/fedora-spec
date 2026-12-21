@@ -5,7 +5,7 @@
 # fm1-GEOMEUSIC.webp
 
 Name: fm1-GEOMEUSIC
-Version: 1.1
+Version: 1.2.1
 Release: 1%{?dist}
 Summary: visual geometric explorative fun for all minds of the ruliad
 License: GPL-3.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/geomeusic-1.1.fwsc
+Source0: https://thefirmwarehub.com/fw/geomeusic-1.2.1.fwsc
 
 %description
 visual geometric explorative fun for all minds of the ruliad
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 1.1-1
-- update to Sat Dec 19 2026-1
+* Mon Dec 21 2026 Yann Collette <ycollette.nospam@free.fr> - 1.2.1-1
+- update to Mon Dec 21 2026-1

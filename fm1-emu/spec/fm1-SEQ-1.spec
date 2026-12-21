@@ -5,7 +5,7 @@
 # fm1-SEQ-1.webp
 
 Name: fm1-SEQ-1
-Version: 0.4.0
+Version: 0.4.1
 Release: 1%{?dist}
 Summary: Flagship compositional MIDI sequencer packed into an FM-1: 16 polymetric tracks, P-locks, M8 tables, Tonnetz & Diatonic orchestration, 7 generators, 12 MIDI FX & LFO matrix.
 License: GPL-3.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/seq1-0.4.0.fwsc
+Source0: https://thefirmwarehub.com/fw/seq1-0.4.1.fwsc
 
 %description
 Flagship compositional MIDI sequencer packed into an FM-1: 16 polymetric tracks, P-locks, M8 tables, Tonnetz & Diatonic orchestration, 7 generators, 12 MIDI FX & LFO matrix.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sun Dec 20 2026 Yann Collette <ycollette.nospam@free.fr> - 0.4.0-1
-- update to Sun Dec 20 2026-1
+* Mon Dec 21 2026 Yann Collette <ycollette.nospam@free.fr> - 0.4.1-1
+- update to Mon Dec 21 2026-1

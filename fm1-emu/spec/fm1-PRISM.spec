@@ -5,7 +5,7 @@
 # fm1-PRISM.webp
 
 Name: fm1-PRISM
-Version: 0.1
+Version: 1.1
 Release: 1%{?dist}
 Summary: A chord voice for modular rigs, after 90s/00s digital synths: seven engines (wavetable, supersaw, VA, FM, additive, 8-bit chip, chip arp), chords or 4-voice poly, a filter, mod matrix, 7 LFO shapes, arp with latch, 8 sequencer patterns and a hot MOD output level for Eurorack.
 License: GPL-3.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/prism-0.1.fwsc
+Source0: https://thefirmwarehub.com/fw/prism-1.1.fwsc
 
 %description
 A chord voice for modular rigs, after 90s/00s digital synths: seven engines (wavetable, supersaw, VA, FM, additive, 8-bit chip, chip arp), chords or 4-voice poly, a filter, mod matrix, 7 LFO shapes, arp with latch, 8 sequencer patterns and a hot MOD output level for Eurorack.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sun Dec 20 2026 Yann Collette <ycollette.nospam@free.fr> - 0.1-1
-- update to Sun Dec 20 2026-1
+* Mon Dec 21 2026 Yann Collette <ycollette.nospam@free.fr> - 1.1-1
+- update to Mon Dec 21 2026-1

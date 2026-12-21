@@ -5,7 +5,7 @@
 # fm1-Son_of_Perk.webp
 
 Name: fm1-Son_of_Perk
-Version: 0.9
+Version: 1.0
 Release: 1%{?dist}
 Summary: Original 4-voice drum synth inspired by the workflow of the Erica Synths Perkons HD-01. Not affiliated with or endorsed by Erica Synths.
 License: GPL-3.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/sonofperk-0.9.fwsc
+Source0: https://thefirmwarehub.com/fw/sonofperk-1.0.fwsc
 
 %description
 Original 4-voice drum synth inspired by the workflow of the Erica Synths Perkons HD-01. Not affiliated with or endorsed by Erica Synths.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 0.9-1
-- update to Sat Dec 19 2026-1
+* Mon Dec 21 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0-1
+- update to Mon Dec 21 2026-1

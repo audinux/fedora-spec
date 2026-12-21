@@ -5,9 +5,9 @@
 # fm1-DUBPLATE.webp
 
 Name: fm1-DUBPLATE
-Version: 0.9.3
+Version: 0.9.4
 Release: 1%{?dist}
-Summary: Bass music groovebox firmware: eleven styles and 110 pieces, from heavy halftime and grime to footwork, floating jungle, dub roots and a dawn house tilt. An auto-DJ plays a set with drops, breakdowns and builds, and mixes one piece into the next. Record into any part, or turn the composer off and…
+Summary: Bass music groovebox firmware: twelve styles and 120 pieces, from heavy halftime and grime to footwork, floating jungle, dub roots, a dawn house tilt and microtonal test tones. An auto-DJ plays a set with drops, breakdowns and builds, and mixes one piece into the next. Record into any part, or…
 License: GPL-3.0
 URL: https://github.com/KyleWerle/DUBPLATE
 ExclusiveArch: x86_64 aarch64
@@ -17,10 +17,10 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/dubplate-0.9.3.fwsc
+Source0: https://thefirmwarehub.com/fw/dubplate-0.9.4.fwsc
 
 %description
-Bass music groovebox firmware: eleven styles and 110 pieces, from heavy halftime and grime to footwork, floating jungle, dub roots and a dawn house tilt. An auto-DJ plays a set with drops, breakdowns and builds, and mixes one piece into the next. Record into any part, or turn the composer off and…
+Bass music groovebox firmware: twelve styles and 120 pieces, from heavy halftime and grime to footwork, floating jungle, dub roots, a dawn house tilt and microtonal test tones. An auto-DJ plays a set with drops, breakdowns and builds, and mixes one piece into the next. Record into any part, or…
 
 %prep
 %setup -T -c -n fm1-%{name}
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 0.9.3-1
-- update to Sat Dec 19 2026-1
+* Mon Dec 21 2026 Yann Collette <ycollette.nospam@free.fr> - 0.9.4-1
+- update to Mon Dec 21 2026-1

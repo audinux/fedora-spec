@@ -5,7 +5,7 @@
 # fm1-Si_Zhu__SiZhu.webp
 
 Name: fm1-Si_Zhu__SiZhu
-Version: 0051
+Version: 0052
 Release: 1%{?dist}
 Summary: Play traditional Chinese instruments and ambient soundscapes on the FM-1. Shape guzheng tremolo, erhu bow pressure and dizi vibrato with knobs. The screen shows traditional instrument names and playing techniques in Simplified Chinese.
 License: AGPL-3.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/sizhu-0051.fwsc
+Source0: https://thefirmwarehub.com/fw/sizhu-0052.fwsc
 
 %description
 Play traditional Chinese instruments and ambient soundscapes on the FM-1. Shape guzheng tremolo, erhu bow pressure and dizi vibrato with knobs. The screen shows traditional instrument names and playing techniques in Simplified Chinese.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 0051-1
-- update to Sat Dec 19 2026-1
+* Mon Dec 21 2026 Yann Collette <ycollette.nospam@free.fr> - 0052-1
+- update to Mon Dec 21 2026-1

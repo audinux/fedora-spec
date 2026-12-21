@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/memcard-1.0.fwsc
+Source0: https://thefirmwarehub.com/fw/memcard-1.0+517fdd42.fwsc
 
 %description
 An ambient jungle machine for the FM-1: dreamy PS1-style pads, chopped breaks and synth bass. Layer pads and synthesised keys with ARP, record chord loops of up to 16 bars, add bass lines and punch-in effects, and save everything.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0-1
-- update to Sat Dec 19 2026-1
+* Mon Dec 21 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0-1
+- update to Mon Dec 21 2026-1

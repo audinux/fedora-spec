@@ -5,9 +5,9 @@
 # fm1-Evenkeel_FM1.webp
 
 Name: fm1-Evenkeel_FM1
-Version: 0.9.25
+Version: 0.9.27
 Release: 1%{?dist}
-Summary: A six-operator FM and sample synth for the FM-1: FM and sample voices, multis and effects, model synths (analog, morph, drums and more), filter and mix pages, and PLAY: hold, an arpeggiator, a Turing machine, a Markov chain that learns from your playing, and chords. TRS and USB-keyboard MIDI in, a…
+Summary: A six-operator FM and sample synth for the FM-1: FM and sample voices, multis and effects, model synths (analog, morph, drums and more), filter and mix pages, a mod matrix with tempo LFOs and step lanes in each voice (MIDI clock in), and PLAY: hold, an arpeggiator, a Turing machine, a Markov chain…
 License: AGPL-3.0
 URL: https://github.com/BestChickCorea/evenkeel-fm1
 ExclusiveArch: x86_64 aarch64
@@ -17,10 +17,10 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/evenkeelfm1-0.9.25.fwsc
+Source0: https://thefirmwarehub.com/fw/evenkeelfm1-0.9.27.fwsc
 
 %description
-A six-operator FM and sample synth for the FM-1: FM and sample voices, multis and effects, model synths (analog, morph, drums and more), filter and mix pages, and PLAY: hold, an arpeggiator, a Turing machine, a Markov chain that learns from your playing, and chords. TRS and USB-keyboard MIDI in, a…
+A six-operator FM and sample synth for the FM-1: FM and sample voices, multis and effects, model synths (analog, morph, drums and more), filter and mix pages, a mod matrix with tempo LFOs and step lanes in each voice (MIDI clock in), and PLAY: hold, an arpeggiator, a Turing machine, a Markov chain…
 
 %prep
 %setup -T -c -n fm1-%{name}
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sun Dec 20 2026 Yann Collette <ycollette.nospam@free.fr> - 0.9.25-1
-- update to Sun Dec 20 2026-1
+* Mon Dec 21 2026 Yann Collette <ycollette.nospam@free.fr> - 0.9.27-1
+- update to Mon Dec 21 2026-1

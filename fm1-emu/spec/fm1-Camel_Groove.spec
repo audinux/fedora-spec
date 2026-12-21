@@ -5,7 +5,7 @@
 # fm1-Camel_Groove.webp
 
 Name: fm1-Camel_Groove
-Version: 0.2.64
+Version: 0.2.66
 Release: 1.beta%{?dist}
 Summary: Techno meets rebetiko: five-part FM-1 groovebox (808, 303 acid, bass, VA/FM/plucked strings, SYNTH 3) generating TECHNO, techno-rebetiko and BREAKBEAT tracks — zeibekiko 9/8 in Hijaz, clean synthesized bouzouki/baglamas/tzouras with kompania, distinct Piraeus/Smyrna/Zeibekiko Dub/Hasapiko worlds…
 License: GPL-3.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/camelgroove-0.2.64-beta.fwsc
+Source0: https://thefirmwarehub.com/fw/camelgroove-0.2.66-beta.fwsc
 
 %description
 Techno meets rebetiko: five-part FM-1 groovebox (808, 303 acid, bass, VA/FM/plucked strings, SYNTH 3) generating TECHNO, techno-rebetiko and BREAKBEAT tracks — zeibekiko 9/8 in Hijaz, clean synthesized bouzouki/baglamas/tzouras with kompania, distinct Piraeus/Smyrna/Zeibekiko Dub/Hasapiko worlds…
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sun Dec 20 2026 Yann Collette <ycollette.nospam@free.fr> - 0.2.64-1.beta
-- update to Sun Dec 20 2026-1
+* Mon Dec 21 2026 Yann Collette <ycollette.nospam@free.fr> - 0.2.66-1.beta
+- update to Mon Dec 21 2026-1

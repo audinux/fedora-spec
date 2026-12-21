@@ -5,9 +5,9 @@
 # fm1-Simurgh.webp
 
 Name: fm1-Simurgh
-Version: 1.0.0
+Version: 1.1.1
 Release: 1%{?dist}
-Summary: Indoor use only. Play thirty recorded bird calls across seven valleys. Pick a flock of up to six birds and shape how often they sing, how far away they sound and how they answer one another. Weave a drone through wind and water. Let a train pass and listen for who comes back.
+Summary: Indoor use only. Play thirty recorded bird calls and pick a flock of up to six. Watch each bird move with its song. Press SEQ for a journey through seven valleys, each with a melody that changes from dawn to moonlight. Tap the last black key for Drone, Song, Harp, Bells or Roam.
 License: AGPL-3.0
 URL: https://github.com/du-song/fm1-simurgh
 ExclusiveArch: x86_64 aarch64
@@ -17,10 +17,10 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/simurgh-1.0.0.fwsc
+Source0: https://thefirmwarehub.com/fw/simurgh-1.1.0.fwsc
 
 %description
-Indoor use only. Play thirty recorded bird calls across seven valleys. Pick a flock of up to six birds and shape how often they sing, how far away they sound and how they answer one another. Weave a drone through wind and water. Let a train pass and listen for who comes back.
+Indoor use only. Play thirty recorded bird calls and pick a flock of up to six. Watch each bird move with its song. Press SEQ for a journey through seven valleys, each with a melody that changes from dawn to moonlight. Tap the last black key for Drone, Song, Harp, Bells or Roam.
 
 %prep
 %setup -T -c -n fm1-%{name}
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sun Dec 20 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0.0-1
-- update to Sun Dec 20 2026-1
+* Mon Dec 21 2026 Yann Collette <ycollette.nospam@free.fr> - 1.1.1-1
+- update to Mon Dec 21 2026-1
