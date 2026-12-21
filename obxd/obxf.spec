@@ -4,7 +4,7 @@
 # Category: Audio, Synthesizer
 
 Name: obxf
-Version: 1.0.3
+Version: 1.1.0
 Release: 2%{?dist}
 Summary: OB-Xf is a continuation and modernatization of the last open source release of OB-Xd by 2DaT and later discoDSP
 License: GPL-3.0-only
@@ -15,11 +15,10 @@ Vendor:       Audinux
 Distribution: Audinux
 
 # Usage: ./obxf-source.sh <TAG>
-#        ./obxf-source.sh v1.0.3
+#        ./obxf-source.sh v1.1.0
 
 Source0: OB-Xf.tar.gz
 Source1: obxf-source.sh
-Patch0: obxf-0002-remove-fetchcontent-for-fmt.patch
 
 BuildRequires: gcc gcc-c++
 BuildRequires: cmake
@@ -81,7 +80,7 @@ Requires: license-%{name}
 CLAP version of %{name}
 
 %prep
-%autosetup -p1 -n OB-Xf
+%autosetup -n OB-Xf
 
 %build
 
@@ -126,6 +125,9 @@ chrpath --delete `find %{buildroot}/usr/bin/ -executable -type f`
 %{_libdir}/clap/*
 
 %changelog
+* Mon Dec 21 2026 Yann Collette <ycollette.nospam@free.fr> - 1.1.0-1
+- update to 1.1.0-1
+
 * Sun Mar 29 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0.3-1
 - update to 1.0.3-1
 
