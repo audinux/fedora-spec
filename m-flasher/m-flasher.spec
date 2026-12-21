@@ -6,7 +6,7 @@
 %global debug_package %{nil}
 
 Name: m-flasher
-Version: 0.12.1
+Version: 0.13.0
 Release: 1%{?dist}
 Summary: Back up, restore and reinstall the firmware of an M-VAVE FM-1
 License: GPL-3.0-or-later
@@ -119,5 +119,8 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/*.desktop
 %{_libexecdir}/m-flasher/*
 
 %changelog
+* Sun Dec 20 2026 Yann Collette <ycollette.nospam@free.fr> - 0.13.0-1
+- update to 0.13.0-1
+
 * Tue Dec 01 2026 Yann Collette <ycollette.nospam@free.fr> - 0.12.1-1
 - Initial spec file
