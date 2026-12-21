@@ -1097,7 +1097,9 @@ https://github.com/projectM-visualizer/frontend-sdl-cpp
 https://github.com/mburetorp/aamp
 https://github.com/ycollet/ribber
 https://github.com/mackie1985/SKUNK
-https://github.com/matricks/bam"
+https://github.com/matricks/bam
+https://github.com/innermost47/grm-hand-pan
+https://github.com/innermost47/grm-monolith"
 
 # Missing repositories:
 # https://github.com/smbolton/stretchplayer (source on ycollet)
