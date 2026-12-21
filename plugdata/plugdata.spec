@@ -5,7 +5,7 @@
 # Screenshot: plugdata.png
 
 Name: plugdata
-Version: 0.9.3.2
+Version: 0.9.4
 Release: 2%{?dist}
 Summary: Pure Data as a plugin, with a new GUI
 URL: https://github.com/timothyschoen/PlugData
@@ -16,11 +16,10 @@ Vendor:       Audinux
 Distribution: Audinux
 
 # ./plugdata-source.sh <TAG>
-# ./plugdata-source.sh v0.9.3-2
+# ./plugdata-source.sh v0.9.4
 
 Source0: PlugData.tar.gz
 Source1: plugdata-source.sh
-Patch0: plugdata-0001-fix-fsqrt-cast.patch
 
 BuildRequires: gcc gcc-c++
 BuildRequires: cmake
@@ -112,9 +111,10 @@ cp -ra Plugins/CLAP/* %{buildroot}%{_libdir}/clap/
 
 cp Plugins/Standalone/* %{buildroot}%{_bindir}/
 
-install -m 755 -d %{buildroot}/%{_datadir}/icons/%{name}/
-install -m 755 -d %{buildroot}/%{_datadir}/icons/%{name}/
+install -m 755 -d %{buildroot}/%{_datadir}/pixmaps/
 install -m 644 -p Resources/Icons/plugdata_logo.png %{buildroot}/%{_datadir}/pixmaps/plugdata.png
+
+install -m 755 -d %{buildroot}/%{_fonstbasedir}/plugdata/
 install -m 644 -p Resources/Fonts/*.ttf %{buildroot}/%{_fontbasedir}/plugdata/
 
 install -m 755 -d %{buildroot}/%{_datadir}/applications/
@@ -157,6 +157,9 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/plugdata.desktop
 %{_libdir}/clap/*
 
 %changelog
+* Sun Dec 20 2026 Yann Collette <ycollette.nospam@free.fr> - 0.9.4-2
+- update to 0.9.4-2
+
 * Fri Mar 06 2026 Yann Collette <ycollette.nospam@free.fr> - 0.9.3.2-2
 - update to 0.9.3.2-2
 
