@@ -7,7 +7,7 @@
 %global debug_package %{nil}
 
 Name: veejay-gui
-Version: 1.6.0
+Version: 1.6.2
 Release: 4%{?dist}
 Summary: A 'visual' instrument and realtime video sampler (for live video improvisation)
 URL: https://github.com/c0ntrol/veejay
@@ -103,6 +103,9 @@ cd ..
 %{_datadir}/*
 
 %changelog
+* Sun Dec 20 2026 Yann Collette <ycollette.nospam@free.fr> - 1.6.2-1
+- update to 1.6.2-1
+
 * Fri Sep 04 2026 Yann Collette <ycollette.nospam@free.fr> - 1.6.0-1
 - update to 1.6.0-1
 
