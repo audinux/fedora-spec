@@ -1,1 +1,1 @@
-4385c2cebb08a475baaefdc7216cc60d  dusk-audio-plugins.tar.gz
+ae5c646b19c608719dee94e274bbe412  dusk-audio-plugins.tar.gz

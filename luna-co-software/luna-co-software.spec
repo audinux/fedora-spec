@@ -3,11 +3,11 @@
 # Type: Plugin, VST3, LV2
 # Category: Effect
 
-%global commit0 0c7264331557a31351d25e0198099816cedbea3e
+%global commit0 6e2d8027063e2592b0c1799305897f4674466d12
 
 Name: luna-co-software
 Version: 0.0.1
-Release: 17%{?dist}
+Release: 18%{?dist}
 Summary: A collection of professional audio VST3/LV2 plugins built with JUCE
 License: GPL-3.0-or-later
 URL: https://github.com/dusk-audio/dusk-audio-plugins
