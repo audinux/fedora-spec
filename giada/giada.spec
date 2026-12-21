@@ -6,7 +6,7 @@
 %global app_id com.giadamusic.Giada
 
 Name: giada
-Version: 1.6.0
+Version: 1.6.1
 Release: 2%{?dist}
 Summary: Your hardcore loop machine
 License: GPL-3.0-or-later AND MIT AND BSD-2-Clause
@@ -32,7 +32,7 @@ ExclusiveArch: x86_64 aarch64
 # proprietary license.)
 
 # Usage: ./giada-source.sh <TAG>
-#        ./giada-source.sh 1.6.0
+#        ./giada-source.sh 1.6.1
 
 Source0: giada.tar.gz
 Source1: giada-source.sh
@@ -125,6 +125,9 @@ desktop-file-validate %{buildroot}/%{_datadir}/applications/%{app_id}.desktop
 %{_datadir}/icons/hicolor/scalable/apps/%{app_id}.svg
 
 %changelog
+* Mon Dec 21 2026 Yann Collette <ycollette.nospam@free.fr> - 1.6.1-2
+- update to 1.6.1-2
+
 * Mon Sep 21 2026 Yann Collette <ycollette.nospam@free.fr> - 1.6.0-2
 - update to 1.6.0-2
 
