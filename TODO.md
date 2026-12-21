@@ -525,8 +525,6 @@
 | beatcrafter                              | https://github.com/innermost47/beatcrafter                                                                                                                  |
 | textura                                  | https://github.com/leonardoMirabal/textura                                                                                                                  |
 | frodhes                                  | https://github.com/leonardoMirabal/frodhes                                                                                                                  |
-| grm-monolith                             | https://github.com/innermost47/grm-monolith                                                                                                                 |
-| grm-hand-pan                             | https://github.com/innermost47/grm-hand-pan                                                                                                                 |
 | torqwave                                 | https://github.com/BobClawblaw/torqwave                                                                                                                     |
 | synte                                    | https://codeberg.org/synte/synte                                                                                                                            |
 | PARA-POLY-800                            | https://github.com/mtzvfilm/PARA-POLY-800                                                                                                                   |
@@ -552,6 +550,7 @@
 | knightcat                                | https://github.com/knightsnare/knightcat                                                                                                                    |
 | sysex-controls                           | https://codeberg.org/soyer/sysex-controls                                                                                                                   |
 | loomtrak                                 | https://github.com/franticnick/loomtrak                                                                                                                     |
+| traunwerk                                | https://github.com/trockenmoos-droid/traunwerk                                                                                                              |
 
 Check the following URL:
 - https://github.com/jmantra/LogicalArdour
