@@ -4,7 +4,7 @@
 # Category: Audio, Tool
 
 Name: lv2-neural-amp-modeler
-Version: 0.2.4
+Version: 0.2.5
 Release: 1%{?dist}
 Summary: Neural Amp Modeler LV2 plugin implementation
 License: MIT
@@ -15,7 +15,7 @@ Vendor:       Audinux
 Distribution: Audinux
 
 # Usage: ./neural-amp-modeler-source.sh <TAG>
-#        ./neural-amp-modeler-source.sh v0.2.4
+#        ./neural-amp-modeler-source.sh v0.2.5
 
 Source0: neural-amp-modeler-lv2.tar.gz
 Source1: neural-amp-modeler-source.sh
