@@ -8,14 +8,14 @@
 
 # Global variables for github repository
 %global commit0 ea7af65b9bd0f8a205f0c618a02b56d674db5e0f
-%global gittag0 2.3.2
+%global gittag0 2.4.1
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-SynTHBloK
-Version: 2.3.2
+Version: 2.4.1
 Release: 2%{?dist}
 Summary: SynTHBloK plugin for Rack
 License: GPL-2.0-or-later
@@ -62,7 +62,7 @@ BuildRequires: jq
 
 %description
 SynTHBloK plugin for Rack.
-A NoiZee ToyZ blank panel for empty rack space: badge, backlit or circuit look, 1 to 32 HP
+Dresses the whole rack: a background (colour, SynTHBloK looks or your image), a case around the modules from a library of case styles, and the patch title
 
 %prep
 %setup -n Rack
@@ -154,5 +154,5 @@ cp -r SynTHBloK_plugin/dist/SynTHBloK/* %{buildroot}%{_libexecdir}/Rack2/plugins
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.3.2-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.4.1-1
 - initial specfile
