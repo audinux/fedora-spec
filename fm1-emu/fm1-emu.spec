@@ -6,7 +6,7 @@
 %global debug_package %{nil}
 
 Name: fm1-emu
-Version: 0.6.0
+Version: 0.6.1
 Release: 2%{?dist}
 Summary: Emulator for the M-VAVE FM-1 pocket synth: runs its firmwares unchanged in the browser and natively
 License: MIT
@@ -17,7 +17,7 @@ Vendor:       Audinux
 Distribution: Audinux
 
 # Usage: ./fm1-emu-source.sh <TAG>
-#        ./fm1-emu-source.sh v0.6.0
+#        ./fm1-emu-source.sh v0.6.1
 
 Source0: fm1-emu.tar.gz
 Source1: fm1-emu-source.sh
@@ -122,6 +122,9 @@ install -m 755 crates/fm1-plugin/target/release/libfm1_plugin.so %{buildroot}%{_
 %{_libdir}/clap/*
 
 %changelog
+* Mon Dec 21 2026 Yann Collette <ycollette.nospam@free.fr> - 0.6.1-2
+- update to 0.6.1-2
+
 * Fri Dec 11 2026 Yann Collette <ycollette.nospam@free.fr> - 0.6.0-2
 - update to 0.6.0-2 - fix a typo
 
