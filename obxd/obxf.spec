@@ -3,6 +3,8 @@
 # Type: Plugin, Standalone, VST3, LV2, CLAP
 # Category: Audio, Synthesizer
 
+%global _cmake_shared_libs %{nil}
+
 Name: obxf
 Version: 1.1.0
 Release: 3%{?dist}
@@ -90,9 +92,7 @@ CLAP version of %{name}
 export CXXFLAGS=`echo $CXXFLAGS | sed -e "s/-Werror=redundant-move//g"`
 
 %cmake -DGIT_COMMIT_HASH="00000000" \
-       -DCMAKE_EXE_LINKER_FLAGS="-fuse-ld=mold" \
-       -DCMAKE_SHARED_LINKER_FLAGS="-fuse-ld=mold" \
-       -DCMAKE_MODULE_LINKER_FLAGS="-fuse-ld=mold"
+       -DBUILD_SHARED_LIBS:BOOL=OFF
 
 %cmake_build
 
@@ -100,26 +100,15 @@ export CXXFLAGS=`echo $CXXFLAGS | sed -e "s/-Werror=redundant-move//g"`
 
 install -m 755 -d %{buildroot}/%{_bindir}/
 cp -ra %{__cmake_builddir}/OB-Xf_artefacts/Standalone/* %{buildroot}/%{_bindir}/
-chrpath --delete `find %{buildroot}/usr/bin/ -executable -type f`
-patchelf --set-rpath '$ORIGIN/../%{_lib}/obxf/' `find %{buildroot}/usr/bin/ -executable -type f`
 
 install -m 755 -d %{buildroot}/%{_libdir}/vst3/
 cp -ra %{__cmake_builddir}/OB-Xf_artefacts/VST3/* %{buildroot}/%{_libdir}/vst3/
-chrpath --delete `find %{buildroot}/usr/%{_lib}/vst3/ -name "*.so"`
-patchelf --set-rpath '$ORIGIN/../%{_lib}/obxf/' `find %{buildroot}/usr/%{_lib}/vst3/ -name "*.so"`
 
 install -m 755 -d %{buildroot}/%{_libdir}/lv2/
 cp -ra %{__cmake_builddir}/OB-Xf_artefacts/LV2/* %{buildroot}/%{_libdir}/lv2/
-chrpath --delete `find %{buildroot}/usr/%{_lib}/lv2/ -name "*.so"`
-patchelf --set-rpath '$ORIGIN/../%{_lib}/obxf/' `find %{buildroot}/usr/%{_lib}/lv2/ -name "*.so"`
 
 install -m 755 -d %{buildroot}/%{_libdir}/clap/
 cp -ra %{__cmake_builddir}/OB-Xf_artefacts/CLAP/* %{buildroot}/%{_libdir}/clap/
-chrpath --delete `find %{buildroot}/usr/%{_lib}/clap/ -name "*.clap"`
-patchelf --set-rpath '$ORIGIN/../%{_lib}/obxf/' `find %{buildroot}/usr/%{_lib}/clap/ -name "*.clap"`
-
-install -m 755 -d %{buildroot}/%{_libdir}/obxf/
-install -m 755 %{__cmake_builddir}/libs/fmt/libfmt.so %{buildroot}%{_libdir}/obxf/
 
 install -m 755 -d %{buildroot}/%{_datadir}/%{name}/patches/
 cp -ra assets/installer/Surge\ Synth\ Team/OB-Xf/Patches/* %{buildroot}/%{_datadir}/%{name}/patches/
@@ -133,7 +122,6 @@ cp -ra assets/installer/Surge\ Synth\ Team/OB-Xf/Themes/* %{buildroot}/%{_datadi
 %files -n license-%{name}
 %doc README.md
 %license LICENSE
-%{_libdir}/obxf/*
 %{_datadir}/%{name}/patches/*
 %{_datadir}/%{name}/themes/*
 
