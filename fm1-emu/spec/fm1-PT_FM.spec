@@ -5,7 +5,7 @@
 # fm1-PT_FM.webp
 
 Name: fm1-PT_FM
-Version: 0.26
+Version: 1.3
 Release: 1%{?dist}
 Summary: A tracker: patterns up to 16 tracks wide play DX7 FM, Juno-106, TB-303 and chip synths, samples and FUSION (a chord, layer or kit on a key), 16 voices. A loop station, DJ decks, effects, punch-ins, automations, MIDI, USB audio. The copy here is old: the latest, 1.3, is on PT/FM's own page.
 License: GPL-3.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/ptfm-0.26+91deae9e.fwsc
+Source0: https://thefirmwarehub.com/fw/ptfm-1.3.fwsc
 
 %description
 A tracker: patterns up to 16 tracks wide play DX7 FM, Juno-106, TB-303 and chip synths, samples and FUSION (a chord, layer or kit on a key), 16 voices. A loop station, DJ decks, effects, punch-ins, automations, MIDI, USB audio. The copy here is old: the latest, 1.3, is on PT/FM's own page.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 0.26-1
-- update to Sat Dec 19 2026-1
+* Mon Dec 21 2026 Yann Collette <ycollette.nospam@free.fr> - 1.3-1
+- update to Mon Dec 21 2026-1

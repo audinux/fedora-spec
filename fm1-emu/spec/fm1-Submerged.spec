@@ -1,12 +1,13 @@
 # Status: active
-# Tag: Firmware, Other
+# Tag: Firmware, Groove
 # Type: FM1
 # Category: Synthesizer
+# fm1-Submerged.webp
 
 Name: fm1-Submerged
-Version: 1.0.1
+Version: 1.0.2
 Release: 1%{?dist}
-Summary: Submerged
+Summary: A dark dub-techno machine: chords, bass, kick and hats play themselves, drowned in a dub echo. Five layers to play and sequence, a page of punch-in effects, and a ghost that answers your chords.
 License: GPL-3.0
 URL: https://github.com/alb-bis/Submerged
 ExclusiveArch: x86_64 aarch64
@@ -16,10 +17,10 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/submerged-1.0.1.fwsc
+Source0: https://thefirmwarehub.com/fw/submerged-1.0.2.fwsc
 
 %description
-Submerged
+A dark dub-techno machine: chords, bass, kick and hats play themselves, drowned in a dub echo. Five layers to play and sequence, a page of punch-in effects, and a ghost that answers your chords.
 
 %prep
 %setup -T -c -n fm1-%{name}
@@ -33,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Mon Dec 21 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0.1-1
+* Mon Dec 21 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0.2-1
 - update to Mon Dec 21 2026-1

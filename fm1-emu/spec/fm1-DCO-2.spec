@@ -5,7 +5,7 @@
 # fm1-DCO-2.webp
 
 Name: fm1-DCO-2
-Version: 1.0.0
+Version: 1.1.0
 Release: 1%{?dist}
 Summary: A six-voice DCO synthesizer after the Roland Alpha Juno-2: a model of the DCO, the IR3R05 filter and the chorus, 512 tones in eight banks, an arpeggiator, a sequencer and chord mode, Ableton Link over Wi-Fi. Its page edits it and loads your own JU-2 OS ROM.
 License: GPL-3.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/dco2-1.0.0.fwsc
+Source0: https://thefirmwarehub.com/fw/dco2-1.1.0.fwsc
 
 %description
 A six-voice DCO synthesizer after the Roland Alpha Juno-2: a model of the DCO, the IR3R05 filter and the chorus, 512 tones in eight banks, an arpeggiator, a sequencer and chord mode, Ableton Link over Wi-Fi. Its page edits it and loads your own JU-2 OS ROM.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0.0-1
-- update to Sat Dec 19 2026-1
+* Mon Dec 21 2026 Yann Collette <ycollette.nospam@free.fr> - 1.1.0-1
+- update to Mon Dec 21 2026-1
