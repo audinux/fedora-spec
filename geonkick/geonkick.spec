@@ -4,7 +4,7 @@
 # Category: Audio, Synthesizer
 
 Name: geonkick
-Version: 3.9.2
+Version: 3.9.3
 Release: 2%{?dist}
 Summary: Drum Software Synthesizer
 URL: https://github.com/Geonkick-Synthesizer/geonkick
@@ -109,6 +109,9 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}.desktop
 %{_libdir}/vst3/*
 
 %changelog
+* Tue Dec 22 2026 Yann Collette <ycollette.nospam@free.fr> - 3.9.3-2
+- Update to 3.9.3-2
+
 * Thu Dec 10 2026 Yann Collette <ycollette.nospam@free.fr> - 3.9.2-2
 - Update to 3.9.2-2
 
