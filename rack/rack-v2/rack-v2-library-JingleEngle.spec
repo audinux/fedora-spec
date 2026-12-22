@@ -8,14 +8,14 @@
 
 # Global variables for github repository
 %global commit0 fbeb05aa30e3daea0a05ad06064ccff8d7ac2a9d
-%global gittag0 2.8.4
+%global gittag0 2.8.6
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-JingleEngle
-Version: 2.8.4
+Version: 2.8.6
 Release: 2%{?dist}
 Summary: JingleEngle plugin for Rack
 License: GPL-2.0-or-later
@@ -154,5 +154,5 @@ cp -r JingleEngle_plugin/dist/JingleEngle/* %{buildroot}%{_libexecdir}/Rack2/plu
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.8.4-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.8.6-1
 - initial specfile

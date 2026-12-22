@@ -8,14 +8,14 @@
 
 # Global variables for github repository
 %global commit0 4202912ae958633168011b1ac634e0b779b1f2f1
-%global gittag0 2.4.5
+%global gittag0 2.4.6
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-computerscare
-Version: 2.4.5
+Version: 2.4.6
 Release: 2%{?dist}
 Summary: computerscare plugin for Rack
 License: GPL-2.0-or-later
@@ -154,5 +154,5 @@ cp -r computerscare_plugin/dist/computerscare/* %{buildroot}%{_libexecdir}/Rack2
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.4.5-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.4.6-1
 - initial specfile
