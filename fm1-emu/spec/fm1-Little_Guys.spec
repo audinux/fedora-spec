@@ -5,7 +5,7 @@
 # fm1-Little_Guys.png
 
 Name: fm1-Little_Guys
-Version: 1.1
+Version: 1.1.1
 Release: 1%{?dist}
 Summary: Part virtual pet, part music maker, part beautiful nonsense. You hatch an egg and play it some notes. It eats them, grows up, and sings them back at you. Then it leaves.
 License: GPL-3.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/littleguys-1.1.fwsc
+Source0: https://thefirmwarehub.com/fw/littleguys-1.1.1.fwsc
 
 %description
 Part virtual pet, part music maker, part beautiful nonsense. You hatch an egg and play it some notes. It eats them, grows up, and sings them back at you. Then it leaves.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 1.1-1
-- update to Sat Dec 19 2026-1
+* Tue Dec 22 2026 Yann Collette <ycollette.nospam@free.fr> - 1.1.1-1
+- update to Tue Dec 22 2026-1

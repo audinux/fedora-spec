@@ -5,7 +5,7 @@
 # fm1-Tessera_MIDI.webp
 
 Name: fm1-Tessera_MIDI
-Version: 1.1
+Version: 1.2
 Release: 1%{?dist}
 Summary: The FM-1 as the sequencer at the centre of your setup. Tessera's generators, harmony and long-form shaping drive your synths, drum machines and modular over MIDI: 8 tracks, 32 mods, chords on any track, MIDI effects, routing, scenes and drum lanes. It makes no sound of its own.
 License: GPL-3.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/tessera-midi-1.1+6483aae1.fwsc
+Source0: https://thefirmwarehub.com/fw/tessera-midi-1.2.fwsc
 
 %description
 The FM-1 as the sequencer at the centre of your setup. Tessera's generators, harmony and long-form shaping drive your synths, drum machines and modular over MIDI: 8 tracks, 32 mods, chords on any track, MIDI effects, routing, scenes and drum lanes. It makes no sound of its own.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 1.1-1
-- update to Sat Dec 19 2026-1
+* Tue Dec 22 2026 Yann Collette <ycollette.nospam@free.fr> - 1.2-1
+- update to Tue Dec 22 2026-1

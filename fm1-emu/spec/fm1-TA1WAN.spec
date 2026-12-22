@@ -5,7 +5,7 @@
 # fm1-TA1WAN.webp
 
 Name: fm1-TA1WAN
-Version: 1.0.0
+Version: 1.1.7
 Release: 1%{?dist}
 Summary: TA1WAN (Taiwan): sixteen places in Taiwan, each a full-screen animated picture you play, from Jiufen lanterns and Alishan sunrise to the Mazu procession and the garbage-truck tune. Built on h1 by Jake Handy: same controls, loop recorder and sequencer, new art and sounds.
 License: MIT
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/ta1wan-1.0.0.fwsc
+Source0: https://thefirmwarehub.com/fw/ta1wan-1.1.7.fwsc
 
 %description
 TA1WAN (Taiwan): sixteen places in Taiwan, each a full-screen animated picture you play, from Jiufen lanterns and Alishan sunrise to the Mazu procession and the garbage-truck tune. Built on h1 by Jake Handy: same controls, loop recorder and sequencer, new art and sounds.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sun Dec 20 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0.0-1
-- update to Sun Dec 20 2026-1
+* Tue Dec 22 2026 Yann Collette <ycollette.nospam@free.fr> - 1.1.7-1
+- update to Tue Dec 22 2026-1

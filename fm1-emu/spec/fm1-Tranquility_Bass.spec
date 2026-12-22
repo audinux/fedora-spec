@@ -5,7 +5,7 @@
 # fm1-Tranquility_Bass.webp
 
 Name: fm1-Tranquility_Bass
-Version: 0.8
+Version: 0.9
 Release: 1%{?dist}
 Summary: Born of a lifelong love for Apollo and the 80s hip hop I grew up on: a drum machine with breakbeat-style kits playing inside a generative space score. Real NASA transmissions on the upper keys, and a drone, pads, pulse and radio comms you bend with GRAVITY.
 License: CC0-1.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/tranquilitybass-0.8.fwsc
+Source0: https://thefirmwarehub.com/fw/tranquilitybass-0.9.fwsc
 
 %description
 Born of a lifelong love for Apollo and the 80s hip hop I grew up on: a drum machine with breakbeat-style kits playing inside a generative space score. Real NASA transmissions on the upper keys, and a drone, pads, pulse and radio comms you bend with GRAVITY.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Mon Dec 21 2026 Yann Collette <ycollette.nospam@free.fr> - 0.8-1
-- update to Mon Dec 21 2026-1
+* Tue Dec 22 2026 Yann Collette <ycollette.nospam@free.fr> - 0.9-1
+- update to Tue Dec 22 2026-1

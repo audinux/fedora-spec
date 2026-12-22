@@ -5,7 +5,7 @@
 # fm1-B3_ORGAN.webp
 
 Name: fm1-B3_ORGAN
-Version: 0.8
+Version: 0.8.1
 Release: 1%{?dist}
 Summary: A B3 tonewheel organ computed from setBfree's own data: 91 wheels, drawbars for three manuals, key click, vibrato and chorus, percussion, overdrive, reverb, a Leslie and an output equalizer. All 110 setBfree programs, 16 of your own, and a web editor that reads and stores the FM-1's sound.
 License: GPL-3.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/b3organ-0.8.fwsc
+Source0: https://thefirmwarehub.com/fw/b3organ-0.8.1.fwsc
 
 %description
 A B3 tonewheel organ computed from setBfree's own data: 91 wheels, drawbars for three manuals, key click, vibrato and chorus, percussion, overdrive, reverb, a Leslie and an output equalizer. All 110 setBfree programs, 16 of your own, and a web editor that reads and stores the FM-1's sound.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 0.8-1
-- update to Sat Dec 19 2026-1
+* Tue Dec 22 2026 Yann Collette <ycollette.nospam@free.fr> - 0.8.1-1
+- update to Tue Dec 22 2026-1

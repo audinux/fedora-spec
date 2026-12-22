@@ -5,7 +5,7 @@
 # fm1-GIO-1.webp
 
 Name: fm1-GIO-1
-Version: 0.3.1
+Version: 0.3.2
 Release: 1.beta%{?dist}
 Summary: A generative disco machine after Giorgio Moroder's Munich sound. It plays itself: a sequenced bass, strings or choir, a lead that answers what you play on the white keys, four-on-the-floor drums. Nine songs, each a form with its own chords. Pick a song, key and bass pattern; hold or skip sections.
 License: MPL-2.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/gio-0.3.1-beta.fwsc
+Source0: https://thefirmwarehub.com/fw/gio-0.3.2-beta.fwsc
 
 %description
 A generative disco machine after Giorgio Moroder's Munich sound. It plays itself: a sequenced bass, strings or choir, a lead that answers what you play on the white keys, four-on-the-floor drums. Nine songs, each a form with its own chords. Pick a song, key and bass pattern; hold or skip sections.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 0.3.1-1.beta
-- update to Sat Dec 19 2026-1
+* Tue Dec 22 2026 Yann Collette <ycollette.nospam@free.fr> - 0.3.2-1.beta
+- update to Tue Dec 22 2026-1

@@ -5,7 +5,7 @@
 # fm1-BA-55.webp
 
 Name: fm1-BA-55
-Version: 0.4.0
+Version: 1.0
 Release: 1%{?dist}
 Summary: A bassline after the Erica Synths DB-01, with only what the DB-01 has: one VCO with sub and noise, BBD detune, overdrive, a Polivoks-style LP/BP filter, a drone-capable VCA, an LFO with 10 shapes, and its 64-step sequencer with accent, slide, mod track, pitch envelope and probability per step…
 License: MPL-2.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/ba55-0.4.0.fwsc
+Source0: https://thefirmwarehub.com/fw/ba55-1.0.fwsc
 
 %description
 A bassline after the Erica Synths DB-01, with only what the DB-01 has: one VCO with sub and noise, BBD detune, overdrive, a Polivoks-style LP/BP filter, a drone-capable VCA, an LFO with 10 shapes, and its 64-step sequencer with accent, slide, mod track, pitch envelope and probability per step…
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 0.4.0-1
-- update to Sat Dec 19 2026-1
+* Tue Dec 22 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0-1
+- update to Tue Dec 22 2026-1

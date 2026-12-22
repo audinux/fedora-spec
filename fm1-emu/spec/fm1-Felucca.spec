@@ -4,7 +4,7 @@
 # Category: Synthesizer
 
 Name: fm1-Felucca
-Version: 1.8.5
+Version: 1.8.6
 Release: 1%{?dist}
 Summary: The custom firmware the others build on: the FM-1's own synth engines, a sequencer, effects and a better panel, with an editor in the browser.
 License: GPL-3.0
@@ -16,7 +16,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/felucca-1.8.5.fwsc
+Source0: https://thefirmwarehub.com/fw/felucca-1.8.6.fwsc
 
 %description
 The custom firmware the others build on: the FM-1's own synth engines, a sequencer, effects and a better panel, with an editor in the browser.
@@ -33,5 +33,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 1.8.5-1
-- update to Sat Dec 19 2026-1
+* Tue Dec 22 2026 Yann Collette <ycollette.nospam@free.fr> - 1.8.6-1
+- update to Tue Dec 22 2026-1

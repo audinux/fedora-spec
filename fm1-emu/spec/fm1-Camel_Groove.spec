@@ -5,9 +5,9 @@
 # fm1-Camel_Groove.webp
 
 Name: fm1-Camel_Groove
-Version: 0.2.66
+Version: 0.2.67
 Release: 1.beta%{?dist}
-Summary: Techno meets rebetiko: five-part FM-1 groovebox (808, 303 acid, bass, VA/FM/plucked strings, SYNTH 3) generating TECHNO, techno-rebetiko and BREAKBEAT tracks — zeibekiko 9/8 in Hijaz, clean synthesized bouzouki/baglamas/tzouras with kompania, distinct Piraeus/Smyrna/Zeibekiko Dub/Hasapiko worlds…
+Summary: 0.2.67-beta: intro/ending edition — every generated track runs the full 4 bars (64 steps; 72 zeibekiko) with a longer melody arc; INTRO/THEME/ANSWER/ENDING (techno/breakbeat INTRO/BUILD/DROP/BREAK) differ every time in all three genres, the hybrid reading the build and answering gradually…
 License: GPL-3.0
 URL: https://github.com/JiannisCamel/camel-groove
 ExclusiveArch: x86_64 aarch64
@@ -17,10 +17,10 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/camelgroove-0.2.66-beta.fwsc
+Source0: https://thefirmwarehub.com/fw/camelgroove-0.2.67-beta.fwsc
 
 %description
-Techno meets rebetiko: five-part FM-1 groovebox (808, 303 acid, bass, VA/FM/plucked strings, SYNTH 3) generating TECHNO, techno-rebetiko and BREAKBEAT tracks — zeibekiko 9/8 in Hijaz, clean synthesized bouzouki/baglamas/tzouras with kompania, distinct Piraeus/Smyrna/Zeibekiko Dub/Hasapiko worlds…
+0.2.67-beta: intro/ending edition — every generated track runs the full 4 bars (64 steps; 72 zeibekiko) with a longer melody arc; INTRO/THEME/ANSWER/ENDING (techno/breakbeat INTRO/BUILD/DROP/BREAK) differ every time in all three genres, the hybrid reading the build and answering gradually…
 
 %prep
 %setup -T -c -n fm1-%{name}
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Mon Dec 21 2026 Yann Collette <ycollette.nospam@free.fr> - 0.2.66-1.beta
-- update to Mon Dec 21 2026-1
+* Tue Dec 22 2026 Yann Collette <ycollette.nospam@free.fr> - 0.2.67-1.beta
+- update to Tue Dec 22 2026-1

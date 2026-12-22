@@ -5,9 +5,9 @@
 # fm1-Radio_To_Drone.webp
 
 Name: fm1-Radio_To_Drone
-Version: 1.0.9
+Version: 1.2.0
 Release: 1%{?dist}
-Summary: Tune in to 489 live radio streams and listen to field recordings from around the world over Wi-Fi on the M-VAVE FM-1. Sample what you hear across three tracks, shape it with Clip, Grain, and Stretch, and build evolving soundscapes with Euclidean patterns, Orbit, and effects.
+Summary: Radio To Drone turns the M-VAVE FM-1 into a Wi-Fi soundscape machine. Explore over 500 radio stations, 100 field recordings and live microphones around the world. Sample a moment, then layer loops, grains and slow-moving drones across three tracks while the live stream plays on.
 License: MPL-2.0
 URL: https://github.com/MatiasBrunacci/radio-to-drone
 ExclusiveArch: x86_64 aarch64
@@ -17,10 +17,10 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/radiotodrone-1.0.9.fwsc
+Source0: https://thefirmwarehub.com/fw/radiotodrone-1.2.0.fwsc
 
 %description
-Tune in to 489 live radio streams and listen to field recordings from around the world over Wi-Fi on the M-VAVE FM-1. Sample what you hear across three tracks, shape it with Clip, Grain, and Stretch, and build evolving soundscapes with Euclidean patterns, Orbit, and effects.
+Radio To Drone turns the M-VAVE FM-1 into a Wi-Fi soundscape machine. Explore over 500 radio stations, 100 field recordings and live microphones around the world. Sample a moment, then layer loops, grains and slow-moving drones across three tracks while the live stream plays on.
 
 %prep
 %setup -T -c -n fm1-%{name}
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0.9-1
-- update to Sat Dec 19 2026-1
+* Tue Dec 22 2026 Yann Collette <ycollette.nospam@free.fr> - 1.2.0-1
+- update to Tue Dec 22 2026-1

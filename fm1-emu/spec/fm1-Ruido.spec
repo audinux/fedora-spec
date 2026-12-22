@@ -5,9 +5,9 @@
 # fm1-Ruido.webp
 
 Name: fm1-Ruido
-Version: 0.9.4
+Version: 0.9.5
 Release: 1%{?dist}
-Summary: Ruido is a 4-oscillator drone and noise synth with coupled voices, dual resonant filters, 8 LFOs, saved scenes with morphing, and pressure-sensitive punch-in effects. Built as a dry stereo source for FX pedals and modular rigs, now with TRS/USB MIDI input and a random patch generator in v0.9.
+Summary: Ruido is a 4-oscillator drone and noise synth with coupled voices, dual resonant filters, 8 LFOs, scene morphing, and pressure-sensitive keybed effects. Built as a dry stereo source for FX pedals and modular rigs, with TRS/USB MIDI input, a 20-key pressure looper, and a random patch generator.
 License: GPL-3.0
 URL: https://github.com/miguelhd/ruido
 ExclusiveArch: x86_64 aarch64
@@ -17,10 +17,10 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/ruido-0.9.4.fwsc
+Source0: https://thefirmwarehub.com/fw/ruido-0.9.5.fwsc
 
 %description
-Ruido is a 4-oscillator drone and noise synth with coupled voices, dual resonant filters, 8 LFOs, saved scenes with morphing, and pressure-sensitive punch-in effects. Built as a dry stereo source for FX pedals and modular rigs, now with TRS/USB MIDI input and a random patch generator in v0.9.
+Ruido is a 4-oscillator drone and noise synth with coupled voices, dual resonant filters, 8 LFOs, scene morphing, and pressure-sensitive keybed effects. Built as a dry stereo source for FX pedals and modular rigs, with TRS/USB MIDI input, a 20-key pressure looper, and a random patch generator.
 
 %prep
 %setup -T -c -n fm1-%{name}
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 0.9.4-1
-- update to Sat Dec 19 2026-1
+* Tue Dec 22 2026 Yann Collette <ycollette.nospam@free.fr> - 0.9.5-1
+- update to Tue Dec 22 2026-1

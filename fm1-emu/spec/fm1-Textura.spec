@@ -5,9 +5,9 @@
 # fm1-Textura.webp
 
 Name: fm1-Textura
-Version: 0.3.5
+Version: 0.3.7
 Release: 1%{?dist}
-Summary: A physical modelling synthesizer for the sounds of nature: rain, streams, fire, sand and stones, ice, wood, wind, thunder, insects and birds, each computed live, no samples. Four lanes play at once; the keys set how many and how active. Compressor, drive, filter, grain delay, reverb.
+Summary: A foley machine for ambient music: rain, streams, fire, sand and stones, ice, wood, wind, thunder, insects and birds, computed live from physical models, no samples. Four lanes play at once, then a compressor, drive, filter, grain delay and reverb shape them.
 License: GPL-3.0
 URL: https://github.com/leonardoMirabal/textura
 ExclusiveArch: x86_64 aarch64
@@ -17,10 +17,10 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/textura-0.3.5.fwsc
+Source0: https://thefirmwarehub.com/fw/textura-0.3.7.fwsc
 
 %description
-A physical modelling synthesizer for the sounds of nature: rain, streams, fire, sand and stones, ice, wood, wind, thunder, insects and birds, each computed live, no samples. Four lanes play at once; the keys set how many and how active. Compressor, drive, filter, grain delay, reverb.
+A foley machine for ambient music: rain, streams, fire, sand and stones, ice, wood, wind, thunder, insects and birds, computed live from physical models, no samples. Four lanes play at once, then a compressor, drive, filter, grain delay and reverb shape them.
 
 %prep
 %setup -T -c -n fm1-%{name}
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sun Dec 20 2026 Yann Collette <ycollette.nospam@free.fr> - 0.3.5-1
-- update to Sun Dec 20 2026-1
+* Tue Dec 22 2026 Yann Collette <ycollette.nospam@free.fr> - 0.3.7-1
+- update to Tue Dec 22 2026-1
