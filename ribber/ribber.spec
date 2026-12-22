@@ -5,11 +5,11 @@
 
 %global debug_package %{nil}
 
-%global commit0 dbe56df30df946f19e185aaabcbc65d4e96ee167
+%global commit0 67a0fba167b2d2cb09cd1839977631d6ae1de31a
 
 Name: ribber
 Version: 0.2.0
-Release: 2%{?dist}
+Release: 3%{?dist}
 Summary: A standalone Rust version of the Gibber live code environment
 License: MIT
 URL: https://github.com/ycollet/ribber
@@ -106,6 +106,9 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}.desktop
 %{_datadir}/applications/*
 
 %changelog
+* Mon Dec 21 2026 Yann Collette <ycollette.nospam@free.fr> - 0.2.0-3
+- update to 0.2.0-3
+
 * Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 0.2.0-2
 - update to 0.2.0-2
 
