@@ -8,14 +8,14 @@
 
 # Global variables for github repository
 %global commit0 0f871a8b0c9bf7900935edfd1c7bd13a0b03cf91
-%global gittag0 2.1.0
+%global gittag0 2.3.0
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-d0pelabs
-Version: 2.1.0
+Version: 2.3.0
 Release: 2%{?dist}
 Summary: d0pelabs plugin for Rack
 License: GPL-2.0-or-later
@@ -155,5 +155,5 @@ cp -r d0pelabs_plugin/dist/d0pelabs/* %{buildroot}%{_libexecdir}/Rack2/plugins/d
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.1.0-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.3.0-1
 - initial specfile

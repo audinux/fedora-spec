@@ -7,15 +7,15 @@
 %define use_static_rtaudio 0
 
 # Global variables for github repository
-%global commit0 faba49abe54a1c4f698fd134759281fad2e5693d
-%global gittag0 2.1.4
+%global commit0 a5516343293c96710bc5e2b8ead58b3f5eb92066
+%global gittag0 2.2.0
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-NoSuchDevice
-Version: 2.1.4
+Version: 2.2.0
 Release: 2%{?dist}
 Summary: NoSuchDevice plugin for Rack
 License: GPL-2.0-or-later
@@ -154,5 +154,5 @@ cp -r NoSuchDevice_plugin/dist/NoSuchDevice/* %{buildroot}%{_libexecdir}/Rack2/p
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.1.4-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.2.0-1
 - initial specfile

@@ -8,14 +8,14 @@
 
 # Global variables for github repository
 %global commit0 d17a0f9dc9f76d5f44b85240d203755c65abd960
-%global gittag0 2.1.0
+%global gittag0 2.3.0
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-reminiscence-of-the-unattained
-Version: 2.1.0
+Version: 2.3.0
 Release: 2%{?dist}
 Summary: reminiscence-of-the-unattained plugin for Rack
 License: GPL-2.0-or-later
@@ -154,5 +154,5 @@ cp -r reminiscence-of-the-unattained_plugin/dist/reminiscence-of-the-unattained/
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.1.0-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.3.0-1
 - initial specfile

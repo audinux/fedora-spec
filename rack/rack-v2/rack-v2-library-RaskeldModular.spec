@@ -8,14 +8,14 @@
 
 # Global variables for github repository
 %global commit0 4411d368eeddd3959a60ffb300f806ae57916a9e
-%global gittag0 2.0.0
+%global gittag0 2.3.0
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-RaskeldModular
-Version: 2.0.0
+Version: 2.3.0
 Release: 2%{?dist}
 Summary: RaskeldModular plugin for Rack
 License: GPL-2.0-or-later
@@ -154,5 +154,5 @@ cp -r RaskeldModular_plugin/dist/RaskeldModular/* %{buildroot}%{_libexecdir}/Rac
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.0.0-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.3.0-1
 - initial specfile
