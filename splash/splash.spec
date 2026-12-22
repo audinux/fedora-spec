@@ -4,7 +4,7 @@
 # Category: Tool
 
 Name: splash
-Version: 0.12.6
+Version: 0.13.0
 Release: 3%{?dist}
 Summary: Modular video-mapping software
 License: GPL-3.0-only
@@ -15,13 +15,15 @@ Vendor:       Audinux
 Distribution: Audinux
 
 # Usage: ./source-splash.sh <tag>
-#        ./source-splash.sh 0.12.6
+#        ./source-splash.sh 0.13.0
 
 Source0: splash.tar.gz
 Source1: source-splash.sh
 
 BuildRequires: gcc gcc-c++
 BuildRequires: cmake
+BuildRequires: doxygen
+BuildRequires: flamegraph
 BuildRequires: jsoncpp-devel
 BuildRequires: gsl-devel
 BuildRequires: zeromq-devel
@@ -33,10 +35,9 @@ BuildRequires: glm-devel
 BuildRequires: libmodplug-devel
 BuildRequires: libchromaprint-devel
 BuildRequires: portaudio-devel
-BuildRequires: ffmpeg-devel
+BuildRequires: (ffmpeg-free-devel or ffmpeg-devel)
 BuildRequires: glfw-devel
 BuildRequires: libltc-devel
-BuildRequires: doxygen
 BuildRequires: snappy-devel
 BuildRequires: mesa-libGL-devel
 BuildRequires: libuuid-devel
@@ -45,7 +46,7 @@ BuildRequires: libxkbcommon-devel
 BuildRequires: glm-devel
 BuildRequires: cppzmq-devel
 BuildRequires: doctest-devel
-BuildRequires: flamegraph
+BuildRequires: asio-devel
 BuildRequires: desktop-file-utils
 
 # hap
@@ -99,6 +100,9 @@ mv %{buildroot}/%{_datadir}/fonts/*.ttf %{buildroot}/%{_datadir}/fonts/%{name}/
 %{_datadir}/%{name}/*
 
 %changelog
+* Mon Dec 21 2026 Yann Collette <ycollette.nospam@free.fr> - 0.13.0-3
+- update to 0.13.0-3
+
 * Sat Oct 17 2026 Yann Collette <ycollette.nospam@free.fr> - 0.12.6-3
 - update to 0.12.6-3 - disable native build once again
 
