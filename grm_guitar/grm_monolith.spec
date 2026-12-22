@@ -4,7 +4,7 @@
 # Category: Effect
 
 Name: grm_monolith
-Version: 0.6.2
+Version: 0.6.3
 Release: 1%{?dist}
 Summary: A modular physical modeling synthesizer built with cppgrm and JUCE, coupling four vibrating bodies through modal synthesis and Sabine FDN room acoustics
 License: AGPL-3.0-or-later
@@ -117,5 +117,8 @@ cp -ra %{__cmake_builddir}/GrmMonolith_artefacts/Release/LV2/* %{buildroot}/%{_l
 %{_libdir}/lv2/*
 
 %changelog
+* Mon Dec 21 2026 Yann Collette <ycollette.nospam@free.fr> - 0.6.3-1
+- update to 0.6.3-1
+
 * Sun Dec 20 2026 Yann Collette <ycollette.nospam@free.fr> - 0.6.2-1
 - Initial spec file
