@@ -6,7 +6,7 @@
 %global debug_package %{nil}
 
 Name: luppolo
-Version: 0.3.1
+Version: 0.3.2
 Release: 1%{?dist}
 Epoch: 1
 Summary: A looper for Linux
@@ -100,6 +100,9 @@ appstream-util validate-relax --nonet %{buildroot}%{_datadir}/metainfo/page.code
 %{_datadir}/metainfo/*
 
 %changelog
+* Tue Dec 22 2026 Yann Collette <ycollette.nospam@free.fr> - 1:0.3.2-1
+- update to 1:0.3.2-1
+
 * Thu Nov 26 2026 Yann Collette <ycollette.nospam@free.fr> - 1:0.3.1-1
 - update to 1:0.3.1-1
 
