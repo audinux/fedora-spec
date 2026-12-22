@@ -551,6 +551,7 @@
 | sysex-controls                           | https://codeberg.org/soyer/sysex-controls                                                                                                                   |
 | loomtrak                                 | https://github.com/franticnick/loomtrak                                                                                                                     |
 | traunwerk                                | https://github.com/trockenmoos-droid/traunwerk                                                                                                              |
+| FM1VST                                   | https://github.com/Quixotic7/FM1VST                                                                                                                         |
 
 Check the following URL:
 - https://github.com/jmantra/LogicalArdour
