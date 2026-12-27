@@ -6,7 +6,7 @@
 %global _cmake_shared_libs %{nil}
 
 Name: obxf
-Version: 1.1.0
+Version: 1.1.2
 Release: 3%{?dist}
 Summary: OB-Xf is a continuation and modernatization of the last open source release of OB-Xd by 2DaT and later discoDSP
 License: GPL-3.0-only
@@ -17,7 +17,7 @@ Vendor:       Audinux
 Distribution: Audinux
 
 # Usage: ./obxf-source.sh <TAG>
-#        ./obxf-source.sh v1.1.0
+#        ./obxf-source.sh v1.1.2
 
 Source0: OB-Xf.tar.gz
 Source1: obxf-source.sh
@@ -135,6 +135,9 @@ cp -ra assets/installer/Surge\ Synth\ Team/OB-Xf/Themes/* %{buildroot}/%{_datadi
 %{_libdir}/clap/*
 
 %changelog
+* Sun Dec 27 2026 Yann Collette <ycollette.nospam@free.fr> - 1.1.2-3
+- update to 1.1.2-3
+
 * Mon Dec 21 2026 Yann Collette <ycollette.nospam@free.fr> - 1.1.0-3
 - update to 1.1.0-3
 
