@@ -5,7 +5,7 @@
 # fm1-FM1x.webp
 
 Name: fm1-FM1x
-Version: 0.7
+Version: 1.1
 Release: 1%{?dist}
 Summary: A ten-voice virtual analog synth in the spirit of late-90s analog modelling keyboards: two oscillators with sync, FM and ring mod, six filter types, two scenes that morph, a drawn four-track EG, arp and step sequencer. 32 warm, worn sounds: tape pads, sub basses, airy leads, arps.
 License: GPL-3.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/fm1x-0.7.fwsc
+Source0: https://thefirmwarehub.com/fw/fm1x-1.1.fwsc
 
 %description
 A ten-voice virtual analog synth in the spirit of late-90s analog modelling keyboards: two oscillators with sync, FM and ring mod, six filter types, two scenes that morph, a drawn four-track EG, arp and step sequencer. 32 warm, worn sounds: tape pads, sub basses, airy leads, arps.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sun Dec 27 2026 Yann Collette <ycollette.nospam@free.fr> - 0.7-1
+* Sun Dec 27 2026 Yann Collette <ycollette.nospam@free.fr> - 1.1-1
 - update to Sun Dec 27 2026-1

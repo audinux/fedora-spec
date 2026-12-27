@@ -5,7 +5,7 @@
 # fm1-KARMA.webp
 
 Name: fm1-KARMA
-Version: 3.1.6
+Version: 3.2
 Release: 1%{?dist}
 Summary: A four-track groovebox: an acid bass or a Juno-style poly, physical modelling, two dozen synthesis models and a drum synth. A 64-step sequencer with song mode, generators that write parts on one chord plan, pixel characters, and USB audio with six stems, MIDI out and DAW sync.
 License: GPL-3.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/karma-3.1.6.fwsc
+Source0: https://thefirmwarehub.com/fw/karma-3.2.fwsc
 
 %description
 A four-track groovebox: an acid bass or a Juno-style poly, physical modelling, two dozen synthesis models and a drum synth. A 64-step sequencer with song mode, generators that write parts on one chord plan, pixel characters, and USB audio with six stems, MIDI out and DAW sync.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 3.1.6-1
-- update to Sat Dec 19 2026-1
+* Sun Dec 27 2026 Yann Collette <ycollette.nospam@free.fr> - 3.2-1
+- update to Sun Dec 27 2026-1

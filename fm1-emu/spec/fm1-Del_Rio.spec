@@ -5,7 +5,7 @@
 # fm1-Del_Rio.webp
 
 Name: fm1-Del_Rio
-Version: 1.0.1
+Version: 1.0.3
 Release: 1%{?dist}
 Summary: A rhythm box of ceremony percussion: djembe, cajon, udu, clapsticks, maracas and triangle on the black keys, a step sequencer on the white keys. The berimbau and the capoeira's bateria have their own page. A tanpura and a shruti box sound alone or under the rhythm.
 License: MPL-2.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/delrio-1.0.1.fwsc
+Source0: https://thefirmwarehub.com/fw/delrio-1.0.3.fwsc
 
 %description
 A rhythm box of ceremony percussion: djembe, cajon, udu, clapsticks, maracas and triangle on the black keys, a step sequencer on the white keys. The berimbau and the capoeira's bateria have their own page. A tanpura and a shruti box sound alone or under the rhythm.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0.1-1
-- update to Sat Dec 19 2026-1
+* Sun Dec 27 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0.3-1
+- update to Sun Dec 27 2026-1

@@ -5,7 +5,7 @@
 # fm1-Beach__1981.webp
 
 Name: fm1-Beach__1981
-Version: 0.1.1
+Version: 0.2.0
 Release: 1%{?dist}
 Summary: Inspired by Beach House and the Yamaha PS-20, Beach, 1981 pairs 13 voices with eight rhythms and two drum kits. Latch a plucked arpeggio, let the bass follow your chords, then bring in the strings with a little pitch drift and stereo chorus.
 License: MIT
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/beach1981-0.1.1.fwsc
+Source0: https://thefirmwarehub.com/fw/beach1981-0.2.0.fwsc
 
 %description
 Inspired by Beach House and the Yamaha PS-20, Beach, 1981 pairs 13 voices with eight rhythms and two drum kits. Latch a plucked arpeggio, let the bass follow your chords, then bring in the strings with a little pitch drift and stereo chorus.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sun Dec 27 2026 Yann Collette <ycollette.nospam@free.fr> - 0.1.1-1
+* Sun Dec 27 2026 Yann Collette <ycollette.nospam@free.fr> - 0.2.0-1
 - update to Sun Dec 27 2026-1

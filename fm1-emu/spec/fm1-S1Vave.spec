@@ -4,9 +4,9 @@
 # Category: Synthesizer
 
 Name: fm1-S1Vave
-Version: 2.0.1
+Version: 3.0
 Release: 1%{?dist}
-Summary: An 8-voice virtual analog tweak synth: authentic 4-pole resonant filter, dual sub-oscillator, ADSR envelopes, 64-step sequencer, and hands-on live performance controls.
+Summary: An 8-voice dual-oscillator virtual analog tweak synth: SH-101 & 4-pole resonant filters, OSC 2 morph/sync/FM/ring, dual LFOs, phaser, ping-pong delay, BLE MIDI, USB audio IN+OUT, and 64-step sequencer.
 License: GPL-3.0
 URL: https://github.com/AndrewGG88/S1Vave
 ExclusiveArch: x86_64 aarch64
@@ -16,10 +16,10 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/s1vave-2.0.1.fwsc
+Source0: https://thefirmwarehub.com/fw/s1vave-3.0.fwsc
 
 %description
-An 8-voice virtual analog tweak synth: authentic 4-pole resonant filter, dual sub-oscillator, ADSR envelopes, 64-step sequencer, and hands-on live performance controls.
+An 8-voice dual-oscillator virtual analog tweak synth: SH-101 & 4-pole resonant filters, OSC 2 morph/sync/FM/ring, dual LFOs, phaser, ping-pong delay, BLE MIDI, USB audio IN+OUT, and 64-step sequencer.
 
 %prep
 %setup -T -c -n fm1-%{name}
@@ -33,5 +33,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 2.0.1-1
-- update to Sat Dec 19 2026-1
+* Sun Dec 27 2026 Yann Collette <ycollette.nospam@free.fr> - 3.0-1
+- update to Sun Dec 27 2026-1

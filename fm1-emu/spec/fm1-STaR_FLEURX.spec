@@ -5,7 +5,7 @@
 # fm1-STaR_FLEURX.webp
 
 Name: fm1-STaR_FLEURX
-Version: 1.3.0
+Version: 1.4.1
 Release: 1%{?dist}
 Summary: A sci-fi synth built around the ST@R•FL€X album. 90 sounds in eight track banks, a choir, a drum kit, a four-layer looper with a demo from every song, and a screen where your notes fly the ship, fight Monstro or set off a supernova.
 License: MPL-2.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/strflx-1.3.0.fwsc
+Source0: https://thefirmwarehub.com/fw/strflx-1.4.1.fwsc
 
 %description
 A sci-fi synth built around the ST@R•FL€X album. 90 sounds in eight track banks, a choir, a drum kit, a four-layer looper with a demo from every song, and a screen where your notes fly the ship, fight Monstro or set off a supernova.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sun Dec 27 2026 Yann Collette <ycollette.nospam@free.fr> - 1.3.0-1
+* Sun Dec 27 2026 Yann Collette <ycollette.nospam@free.fr> - 1.4.1-1
 - update to Sun Dec 27 2026-1
