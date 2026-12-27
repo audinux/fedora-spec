@@ -1,0 +1,38 @@
+# Status: active
+# Tag: Firmware, Groove
+# Type: FM1
+# Category: Synthesizer
+# fm1-HALATION.webp
+
+Name: fm1-HALATION
+Version: 1.2.1
+Release: 1%{?dist}
+Summary: A generative dark synth groovebox: four synth tracks and a drum machine that play by themselves or under your hands, with an ASCII tunnel that bends with your keys and pads. On the FM-1 and as a Vibe for VIBE FM.
+License: MPL-2.0
+URL: https://github.com/sog-maker/halation
+ExclusiveArch: x86_64 aarch64
+
+Vendor:       Audinux
+Distribution: Audinux
+
+BuildArch: noarch
+
+Source0: https://thefirmwarehub.com/fw/halation-1.2.1.fwsc
+
+%description
+A generative dark synth groovebox: four synth tracks and a drum machine that play by themselves or under your hands, with an ASCII tunnel that bends with your keys and pads. On the FM-1 and as a Vibe for VIBE FM.
+
+%prep
+%setup -T -c -n fm1-%{name}
+
+%install
+
+install -m755 -d %{buildroot}/%{_datadir}/fm1-firmware/
+install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
+
+%files
+%{_datadir}/fm1-firmware/*
+
+%changelog
+* Sun Dec 27 2026 Yann Collette <ycollette.nospam@free.fr> - 1.2.1-1
+- update to Sun Dec 27 2026-1
