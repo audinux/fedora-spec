@@ -552,6 +552,18 @@
 | loomtrak                                 | https://github.com/franticnick/loomtrak                                                                                                                     |
 | traunwerk                                | https://github.com/trockenmoos-droid/traunwerk                                                                                                              |
 | FM1VST                                   | https://github.com/Quixotic7/FM1VST                                                                                                                         |
+| smelter                                  | https://github.com/itsdpraven/smelter                                                                                                                       |
+| Rusty                                    | https://github.com/TheGoldiestGoldy/Rusty                                                                                                                   |
+| superduper-dsp                           | https://github.com/fortunto2/superduper-dsp                                                                                                                 |
+| SpaceMaid                                | https://github.com/GareBear99/SpaceMaid                                                                                                                     |
+| GlueMaid                                 | https://github.com/GareBear99/GlueMaid                                                                                                                      |
+| spaghetti-cdp                            | https://github.com/GnOhm-Labs/spaghetti-cdp                                                                                                                 |
+| kroup                                    | https://github.com/kleag/kroup                                                                                                                              |
+| guitariqx                                | https://github.com/kleag/guitariqx                                                                                                                          |
+| qjackrcd                                 | https://github.com/orouits/qjackrcd                                                                                                                         |
+| zxtune                                   | https://github.com/vitamin-caig/zxtune                                                                                                                      |
+| HippoPlayer                              | https://github.com/HippoPlayer/HippoPlayer                                                                                                                  |
+| rtpmidid                                 | https://github.com/davidmoreno/rtpmidid                                                                                                                     |
 
 Check the following URL:
 - https://github.com/jmantra/LogicalArdour
