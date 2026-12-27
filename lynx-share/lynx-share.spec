@@ -19,7 +19,7 @@
 %global build_ldflags %{build_ldflags} -fuse-ld=lld
 
 Name: lynx-share
-Version: 0.1.34
+Version: 0.1.35.1
 Release: 6%{?dist}
 Summary: Lightweight open-source DAW with the FL Studio workflow: Channel Rack, Piano Roll, Playlist, Mixer and .flp import
 License: AGPL-3.0-or-later
@@ -228,6 +228,9 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/lynx.desktop
 %{_libdir}/lv2/*
 
 %changelog
+* Sun Dec 27 2026 Yann Collette <ycollette.nospam@free.fr> - 0.1.35.1-1
+- update to 0.1.35.1-1
+
 * Mon Dec 07 2026 Yann Collette <ycollette.nospam@free.fr> - 0.1.34-1
 - update to 0.1.34-1
 
