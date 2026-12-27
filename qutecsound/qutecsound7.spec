@@ -5,7 +5,7 @@
 # Screenshot: csoundqt.png
 
 Name: qutecsound
-Version: 7.4.8
+Version: 7.5.0
 Release: 3%{?dist}
 Summary: A csound file editor
 URL: https://github.com/CsoundQt/CsoundQt
@@ -16,7 +16,7 @@ Vendor:       Audinux
 Distribution: Audinux
 
 # Usage: ./csoundqt-source.sh <TAG>
-#        ./csoundqt-source.sh v7.4.8
+#        ./csoundqt-source.sh v7.5.0
 
 Source0: CsoundQt.tar.gz
 Source1: csoundqt-source.sh
@@ -64,7 +64,7 @@ install -m 755 -d %{buildroot}/%{_datadir}/mime/packages/
 cp -a mime-types/*.xml %{buildroot}%{_datadir}/mime/packages/
 
 install -m 755 -d %{buildroot}/%{_bindir}/csoundqt
-install -m 755 bin/CsoundQt-d-cs7 %{buildroot}/%{_bindir}/csoundqt
+install -m 755 bin/csoundqt %{buildroot}/%{_bindir}/csoundqt
 
 install -m 755 -d %{buildroot}/%{_datadir}/icons/hicolor/scalable/apps/
 install -m 644 images/csoundqt.svg %{buildroot}/%{_datadir}/icons/hicolor/scalable/apps/
@@ -86,6 +86,9 @@ desktop-file-install --vendor '' \
 %{_datadir}/icons/hicolor/scalable/apps/*
 
 %changelog
+* Sun Dec 27 2026 Yann Collette <ycollette.nospam@free.fr> - 7.5.0-3
+- update to 7.5.0-3
+
 * Sun Nov 29 2026 Yann Collette <ycollette.nospam@free.fr> - 7.4.8-3
 - update to 7.4.8-3
 

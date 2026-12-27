@@ -1,1 +1,1 @@
-bff12317137d2aebb60902e64ee3d360  CsoundQt.tar.gz
+abdb5952ead8270f4c06e7161ae5bd8b  CsoundQt.tar.gz
