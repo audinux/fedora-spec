@@ -8,18 +8,18 @@
 
 # Global variables for github repository
 %global commit0 58c000daf7c13a05f2a9f50f46dcb935c31fdc69
-%global gittag0 2.0.0
+%global gittag0 2.0.2
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-Metcha
-Version: 2.0.0
+Version: 2.0.2
 Release: 2%{?dist}
 Summary: Metcha plugin for Rack
 License: GPL-2.0-or-later
-URL: https://github.com/inforlk/Metcha-Gemina
+URL: https://github.com/inforlk/Metcha
 ExclusiveArch: x86_64 aarch64
 
 Vendor:       Audinux
@@ -29,7 +29,7 @@ Distribution: Audinux
 # ./rack-source.sh v2.1.3
 
 Source0: Rack.tar.gz
-Source1: https://github.com/inforlk/Metcha-Gemina/archive/%{commit0}.tar.gz#/%{name}-%{shortcommit0}.tar.gz
+Source1: https://github.com/inforlk/Metcha/archive/%{commit0}.tar.gz#/%{name}-%{shortcommit0}.tar.gz
 Source2: Metcha_plugin.json
 Patch0: rack-v2-aarch64.patch
 
@@ -154,5 +154,5 @@ cp -r Metcha_plugin/dist/Metcha/* %{buildroot}%{_libexecdir}/Rack2/plugins/Metch
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.0.0-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.0.2-1
 - initial specfile

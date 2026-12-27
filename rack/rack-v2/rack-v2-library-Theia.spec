@@ -8,14 +8,14 @@
 
 # Global variables for github repository
 %global commit0 fc22620c8ecd91314b07ac15198e6f92d0c63420
-%global gittag0 2.3.0
+%global gittag0 2.3.9
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-Theia
-Version: 2.3.0
+Version: 2.3.9
 Release: 2%{?dist}
 Summary: Theia plugin for Rack
 License: GPL-2.0-or-later
@@ -62,7 +62,7 @@ BuildRequires: jq
 
 %description
 Theia plugin for Rack.
-Video sync generator: sets resolution and frame rate, with frame-locked CV outputs
+System: Video sync generator: sets resolution and frame rate, with frame-locked CV outputs
 
 %prep
 %setup -n Rack
@@ -154,5 +154,5 @@ cp -r Theia_plugin/dist/Theia/* %{buildroot}%{_libexecdir}/Rack2/plugins/Theia/
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.3.0-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.3.9-1
 - initial specfile

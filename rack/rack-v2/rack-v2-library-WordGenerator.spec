@@ -7,15 +7,15 @@
 %define use_static_rtaudio 0
 
 # Global variables for github repository
-%global commit0 25cd56b5e81b9b892a5f17658d659e790ec189f7
-%global gittag0 2.0.0
+%global commit0 fde28fdfb4dfb654ac737e261770843e79890bf2
+%global gittag0 2.0.1
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-WordGenerator
-Version: 2.0.0
+Version: 2.0.1
 Release: 2%{?dist}
 Summary: WordGenerator plugin for Rack
 License: GPL-2.0-or-later
@@ -154,5 +154,5 @@ cp -r WordGenerator_plugin/dist/WordGenerator/* %{buildroot}%{_libexecdir}/Rack2
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.0.0-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.0.1-1
 - initial specfile

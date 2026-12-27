@@ -8,14 +8,14 @@
 
 # Global variables for github repository
 %global commit0 c9cb2c20b7f58ec6ef455be802286e19984f090e
-%global gittag0 2.28.1
+%global gittag0 2.29.0
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-SignalFunctionSet
-Version: 2.28.1
+Version: 2.29.0
 Release: 2%{?dist}
 Summary: SignalFunctionSet plugin for Rack
 License: GPL-2.0-or-later
@@ -154,5 +154,5 @@ cp -r SignalFunctionSet_plugin/dist/SignalFunctionSet/* %{buildroot}%{_libexecdi
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.28.1-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.29.0-1
 - initial specfile
