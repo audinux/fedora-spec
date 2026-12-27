@@ -6,7 +6,7 @@
 %global pypi_name leggio
 
 Name: python-%{pypi_name}
-Version: 0.4.4
+Version: 0.4.5
 Release: 1%{?dist}
 Summary: Sheet music viewer for Linux: read your PDF scores from a screen on your music stand
 License: GPL-3.0-or-later
@@ -73,5 +73,8 @@ PDF files are never changed.
 %{_bindir}/leggio
 
 %changelog
+* Sun Dec 27 2026 Yann Collette <ycollette.nospam@free.fr> - 0.4.5-1
+- update to 0.4.5-1
+
 * Wed Nov 11 2026 Yann Collette <ycollette.nospam@free.fr> - 0.4.4-1
 - initial version of the spec
