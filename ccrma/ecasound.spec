@@ -4,9 +4,9 @@
 # Category: DAW
 
 # find out stuff about python
-%define pythonbin %(if [ -x /usr/bin/python2 ] ; then echo "python2" ; else echo "python3" ; fi)
-%define python_pkgsdir %(echo `%{pythonbin} -c "import sys; print (sys.prefix + '/%{_lib}/python' + sys.version[:3])"`)
-%define python_version %(echo `%{pythonbin} -c "import sys; print (sys.version[:3])"`)
+%define pythonbin "python3"
+%define python_pkgsdir %(echo `%{pythonbin} -c "import sys; print (sys.prefix + '/%{_lib}/python' + str(sys.version_info.major)+'.'+str(sys.version_info.minor))"`)
+%define python_version %(echo `%{pythonbin} -c "import sys; print (str(sys.version_info.major)+'.'+str(sys.version_info.minor))"`)
 %define python_compile_opt %{pythonbin} -O -c "import compileall; compileall.compile_dir('.')"
 %define python_compile %{pythonbin} -c "import compileall; compileall.compile_dir('.')"
 
@@ -15,26 +15,23 @@
 Summary: ecasound - multitrack audio processing tool
 Name: ecasound
 Version: 2.9.3
-Release: 1%{?dist}
-Epoch:   1
-URL: https://ecasound.seul.org/ecasound/
+Release: 2%{?dist}
+Epoch: 1
+URL: https://nosignal.fi/ecasound/index.php/
 ExclusiveArch: x86_64 aarch64
 License: GPL-2.0-or-later
 
 Vendor:       Planet CCRMA
 Distribution: Planet CCRMA
 
-Source0: http://ecasound.seul.org/download/ecasound-%{version}.tar.gz
+Source0: http://nosignal.fi/download/ecasound-%{version}.tar.gz
 
-BuildRequires: gcc
-BuildRequires: gcc-c++
+BuildRequires: gcc gcc-c++
 BuildRequires: make
 BuildRequires: ruby
 BuildRequires: ruby-devel
-BuildRequires: python2
-BuildRequires: python2-devel
 BuildRequires: python3
-BuildRequires: python2-devel
+BuildRequires: python3-devel
 BuildRequires: ncurses-devel
 BuildRequires: readline-devel
 BuildRequires: alsa-lib-devel
@@ -105,15 +102,20 @@ Ruby bindings to Ecasound Control Interface (ECI).
 
 %set_build_flags
 
+echo "DEBUG: python_pkgsdir - %{python_pkgsdir}"
+echo "DEBUG: python_version - %{python_version}"
+
 # add redhat/fedora optimizations, do not build with -g
 export CFLAGS=`echo $CFLAGS | sed -e "s/-Werror=format-security//g"`
 export CXXFLAGS=`echo $CXXFLAGS | sed -e "s/-Werror=format-security//g"`
+export LDFLAGS="`pkg-config --libs-only-L jack` $LDFLAGS"
 
 %configure --with-largefile \
 	   --enable-shared \
 	   --with-python-modules=%{_libdir}/python%{python_version} \
 	   CFLAGS="$CFLAGS" \
 	   CXXFLAGS="$CXXFLAGS"
+	   LDFLAGS="$LDFLAGS"
 
 %make_build
 
@@ -131,7 +133,8 @@ make docs
   %python_compile_opt
   %python_compile
   mkdir -p %{buildroot}%{python_pkgsdir}/site-packages/
-  install *.py *.pyc *.pyo %{buildroot}%{python_pkgsdir}/site-packages/
+  install *.py %{buildroot}%{python_pkgsdir}/site-packages/
+  cp -ra __pycache__ %{buildroot}%{python_pkgsdir}/site-packages/
   rm %{buildroot}%{python_pkgsdir}/site-packages/test{1,2}_stresstest.py
 )
 # ruby file is installed in the wrong place
@@ -139,8 +142,8 @@ mkdir -p $RPM_BUILD_ROOT%{_datadir}/ruby/vendor_ruby/
 cp rubyecasound/ecasound.rb $RPM_BUILD_ROOT%{_datadir}/ruby/vendor_ruby/
 rm -rf $RPM_BUILD_ROOT%{_usr}/local/share/ruby/
 
-# Fix python / python2
-sed -i -e "s/env python$/env python2/g" $RPM_BUILD_ROOT%{_bindir}/ecamonitor
+# Fix python / python3
+sed -i -e "s/env python$/env python3/g" $RPM_BUILD_ROOT%{_bindir}/ecamonitor
 
 # Cleanup
 rm -f %{buildroot}/%{_libdir}/libecasound.la
@@ -186,16 +189,16 @@ rm -f %{buildroot}/%{_libdir}/libkvutils.la
 %{_libdir}/libecasoundc.a
 
 %files -n pyecasound
-%defattr(644,root,root,755)
-%{python_pkgsdir}/site-packages/*.pyo
-%{python_pkgsdir}/site-packages/*.pyc
+%{python_pkgsdir}/site-packages/__pycache__/*
 %{python_pkgsdir}/site-packages/*.py
 
 %files -n rubyecasound
-%defattr(644,root,root,755)
 %{_datadir}/ruby/vendor_ruby/ecasound.rb
 
 %changelog
+* Sun Dec 27 2026 Yann Collette <ycollette.nospam@free.fr> - 2.9.3-3
+- Remove python2 dependency
+
 * Wed Oct 06 2021 Yann Collette <ycollette.nospam@free.fr> - 2.9.3-2
 - Fix for Fedora 35
 

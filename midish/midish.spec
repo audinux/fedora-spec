@@ -5,7 +5,7 @@
 
 Name: midish
 Version: 1.5.0
-Release: 1%{?dist}
+Release: 2%{?dist}
 Summary: Midish is an open-source MIDI sequencer/filter for Unix-like operating systems
 License: BSD-1-Clause
 URL: https://midish.org
@@ -49,7 +49,7 @@ Midish is open-source software distributed under a BSD-style license (compatible
 
 %files
 %doc README manual.html
-%{_bindir}/
+%{_bindir}/*
 %{_datadir}/examples/midish/midishrc
 %{_datadir}/examples/midish/sample.msh
 %{_mandir}/man1/midish.1.gz
@@ -57,6 +57,9 @@ Midish is open-source software distributed under a BSD-style license (compatible
 %{_mandir}/man1/smfrec.1.gz
 
 %changelog
+* Sun Dec 27 2026 Yann Collette <ycollette.nospam@free.fr> - 1.5.0-2
+- update to 1.5.0-2 - fix spec
+
 * Mon Aug 31 2026 Yann Collette <ycollette.nospam@free.fr> - 1.5.0-1
 - update to 1.5.0-1
 
