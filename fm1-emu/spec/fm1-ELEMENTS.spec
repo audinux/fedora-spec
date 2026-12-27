@@ -5,9 +5,9 @@
 # fm1-ELEMENTS.webp
 
 Name: fm1-ELEMENTS
-Version: 1.0.2
+Version: 1.0.3
 Release: 1%{?dist}
-Summary: Jam wirelessly in DUO on two FM-1s. Stack dirty sub-bass dub wubs, ambient pads and lush piano chords across 8 recorded layers and 12 instruments, each with its own effects, then punch in effects across the whole track. Record it all over USB.
+Summary: A live looper with 12 instruments and 8 layers. Stack dirty sub-bass dub wubs, ambient pads and lush piano chords, lock sounds to steps and record punch-in effects. Play it from a sequencer over TRS or USB MIDI, record the mix over USB, or jam wirelessly in DUO on two FM-1s.
 License: GPL-3.0
 URL: https://github.com/benwager/fm1-elements
 ExclusiveArch: x86_64 aarch64
@@ -17,10 +17,10 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/elements-1.0.2.fwsc
+Source0: https://thefirmwarehub.com/fw/elements-1.0.3.fwsc
 
 %description
-Jam wirelessly in DUO on two FM-1s. Stack dirty sub-bass dub wubs, ambient pads and lush piano chords across 8 recorded layers and 12 instruments, each with its own effects, then punch in effects across the whole track. Record it all over USB.
+A live looper with 12 instruments and 8 layers. Stack dirty sub-bass dub wubs, ambient pads and lush piano chords, lock sounds to steps and record punch-in effects. Play it from a sequencer over TRS or USB MIDI, record the mix over USB, or jam wirelessly in DUO on two FM-1s.
 
 %prep
 %setup -T -c -n fm1-%{name}
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Mon Dec 21 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0.2-1
-- update to Mon Dec 21 2026-1
+* Sun Dec 27 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0.3-1
+- update to Sun Dec 27 2026-1

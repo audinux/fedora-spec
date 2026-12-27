@@ -5,7 +5,7 @@
 # fm1-PlayLoop_FM.webp
 
 Name: fm1-PlayLoop_FM
-Version: 2.6.1
+Version: 2.6.2
 Release: 1%{?dist}
 Summary: A drum machine with 4 tracks of 16 steps, 48 built-in sounds and a synth editor, 16 punch-in effects, an LFO page, a humanize and random pattern generator, patterns and song mode. Ported from the Playdate. Ableton Link over Wi-Fi, USB audio and MIDI, a MIDI map for any controller, MIDI clock sync…
 License: GPL-3.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/playloopfm-2.6.1.fwsc
+Source0: https://thefirmwarehub.com/fw/playloopfm-2.6.2.fwsc
 
 %description
 A drum machine with 4 tracks of 16 steps, 48 built-in sounds and a synth editor, 16 punch-in effects, an LFO page, a humanize and random pattern generator, patterns and song mode. Ported from the Playdate. Ableton Link over Wi-Fi, USB audio and MIDI, a MIDI map for any controller, MIDI clock sync…
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Tue Dec 22 2026 Yann Collette <ycollette.nospam@free.fr> - 2.6.1-1
-- update to Tue Dec 22 2026-1
+* Sun Dec 27 2026 Yann Collette <ycollette.nospam@free.fr> - 2.6.2-1
+- update to Sun Dec 27 2026-1

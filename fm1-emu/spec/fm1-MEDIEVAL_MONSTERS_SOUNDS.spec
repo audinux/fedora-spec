@@ -5,7 +5,7 @@
 # fm1-MEDIEVAL_MONSTERS_SOUNDS.webp
 
 Name: fm1-MEDIEVAL_MONSTERS_SOUNDS
-Version: 1.0.0
+Version: 1.0.1
 Release: 1%{?dist}
 Summary: A medieval bestiary groovebox: the monsters in an illuminated book's margins play a shawm, a hurdy-gurdy, a psaltery, bells, a tabor and a Latin chant. Six tracks, per-step sound locks, conditions, MIDI FX, an abbey of eight effects, Bluetooth MIDI and USB audio.
 License: MPL-2.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/medievalmonsterssounds-1.0.0.fwsc
+Source0: https://thefirmwarehub.com/fw/medievalmonsterssounds-1.0.1.fwsc
 
 %description
 A medieval bestiary groovebox: the monsters in an illuminated book's margins play a shawm, a hurdy-gurdy, a psaltery, bells, a tabor and a Latin chant. Six tracks, per-step sound locks, conditions, MIDI FX, an abbey of eight effects, Bluetooth MIDI and USB audio.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0.0-1
-- update to Sat Dec 19 2026-1
+* Sun Dec 27 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0.1-1
+- update to Sun Dec 27 2026-1

@@ -5,9 +5,9 @@
 # fm1-SIDOU.webp
 
 Name: fm1-SIDOU
-Version: 2.1.1
+Version: 2.5.0
 Release: 1%{?dist}
-Summary: Turns the FM-1 into a C64 SID machine: two SIDs measured on real chips, a GoatTracker 2 tracker-sequencer with swing, Euclid, ratchets and punch pads, .sid playback, .sid to song and sounds, LAB, DAW parts and chords, AI-made songs and sounds, Bluetooth MIDI, Bluetooth and USB keyboards, Live Link.
+Summary: Turns the FM-1 into a C64 SID machine: two SIDs, a GoatTracker 2 tracker-sequencer with swing, Euclid, ratchets, punch pads and drums over bass, .sid playback, PSID and RSID to song and sounds, LAB, DAW parts and chords, AI songs and sounds, Bluetooth and USB keyboards, ASID out, Live Link.
 License: GPL-3.0
 URL: https://github.com/dsablic/sidou
 ExclusiveArch: x86_64 aarch64
@@ -17,10 +17,10 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/sidou-2.1.1.fwsc
+Source0: https://thefirmwarehub.com/fw/sidou-2.5.0.fwsc
 
 %description
-Turns the FM-1 into a C64 SID machine: two SIDs measured on real chips, a GoatTracker 2 tracker-sequencer with swing, Euclid, ratchets and punch pads, .sid playback, .sid to song and sounds, LAB, DAW parts and chords, AI-made songs and sounds, Bluetooth MIDI, Bluetooth and USB keyboards, Live Link.
+Turns the FM-1 into a C64 SID machine: two SIDs, a GoatTracker 2 tracker-sequencer with swing, Euclid, ratchets, punch pads and drums over bass, .sid playback, PSID and RSID to song and sounds, LAB, DAW parts and chords, AI songs and sounds, Bluetooth and USB keyboards, ASID out, Live Link.
 
 %prep
 %setup -T -c -n fm1-%{name}
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 2.1.1-1
-- update to Sat Dec 19 2026-1
+* Sun Dec 27 2026 Yann Collette <ycollette.nospam@free.fr> - 2.5.0-1
+- update to Sun Dec 27 2026-1

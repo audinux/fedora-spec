@@ -5,7 +5,7 @@
 # fm1-AFTERBURNER.webp
 
 Name: fm1-AFTERBURNER
-Version: 0.8.0
+Version: 0.9.1
 Release: 1%{?dist}
 Summary: A six-part Strudel groovebox. Split steps, alternate notes, write a rhythm for each drum and move the arrangement through chord changes. Map four knobs to live effects. Back up first. Switching through stock V15 can erase projects, patterns and user samples.
 License: GPL-3.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/afterburner-0.8.0.fwsc
+Source0: https://thefirmwarehub.com/fw/afterburner-0.9.1.fwsc
 
 %description
 A six-part Strudel groovebox. Split steps, alternate notes, write a rhythm for each drum and move the arrangement through chord changes. Map four knobs to live effects. Back up first. Switching through stock V15 can erase projects, patterns and user samples.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Tue Dec 22 2026 Yann Collette <ycollette.nospam@free.fr> - 0.8.0-1
-- update to Tue Dec 22 2026-1
+* Sun Dec 27 2026 Yann Collette <ycollette.nospam@free.fr> - 0.9.1-1
+- update to Sun Dec 27 2026-1

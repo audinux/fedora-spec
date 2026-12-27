@@ -5,9 +5,9 @@
 # fm1-FMTRON.webp
 
 Name: fm1-FMTRON
-Version: 1.9.53
+Version: 1.9.54
 Release: 1%{?dist}
-Summary: Mellotron-style tape rompler for FM-1: 12 selectable CC0 instruments (78 in editor + your WAVs), 1 of 8 rhythm kits, Sloop groovebox, SAT/WOW/FLUT/WEAR.
+Summary: Mellotron-style tape groovebox for FM-1: 3 tape tracks + drums, 12 CC0 instruments on device (78 in editor, plus your WAVs), Sloop sequencer, tape SAT/WOW/FLUT/WEAR and MIDI performance controls.
 License: GPL-3.0
 URL: https://github.com/Tower0fSilence/FMtron
 ExclusiveArch: x86_64 aarch64
@@ -17,10 +17,10 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/fmtron-1.9.53.fwsc
+Source0: https://thefirmwarehub.com/fw/fmtron-1.9.54.fwsc
 
 %description
-Mellotron-style tape rompler for FM-1: 12 selectable CC0 instruments (78 in editor + your WAVs), 1 of 8 rhythm kits, Sloop groovebox, SAT/WOW/FLUT/WEAR.
+Mellotron-style tape groovebox for FM-1: 3 tape tracks + drums, 12 CC0 instruments on device (78 in editor, plus your WAVs), Sloop sequencer, tape SAT/WOW/FLUT/WEAR and MIDI performance controls.
 
 %prep
 %setup -T -c -n fm1-%{name}
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 1.9.53-1
-- update to Sat Dec 19 2026-1
+* Sun Dec 27 2026 Yann Collette <ycollette.nospam@free.fr> - 1.9.54-1
+- update to Sun Dec 27 2026-1

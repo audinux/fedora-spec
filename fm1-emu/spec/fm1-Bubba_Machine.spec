@@ -2,11 +2,12 @@
 # Tag: Firmware, Groove
 # Type: FM1
 # Category: Synthesizer
+# fm1-Bubba_Machine.webp
 
 Name: fm1-Bubba_Machine
-Version: 0.10.0
+Version: 0.12.0
 Release: 1.beta%{?dist}
-Summary: A six-track groovebox written from scratch: TR drums from Plaits' 808 and 909 models, a sampler with a 16-slice slicer, a bass and three free tracks (analog, 6-op FM, 303 acid), scenes and fills, all at 44.1 kHz.
+Summary: A groovebox in the spirit of an MPC or a Maschine: six tracks, ten machines. Chop a sample into 16 pads, play 16 chords from the white keys, and sequence with chance, repeats and nudge on every step. Drums, 303, FM, wavetable, poly, strings, mallets and piano, each with its own screen.
 License: GPL-3.0
 URL: https://github.com/Erbubar23/bubba-machine
 ExclusiveArch: x86_64 aarch64
@@ -16,10 +17,10 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/bubba-0.10.0-beta.fwsc
+Source0: https://thefirmwarehub.com/fw/bubba-0.12.0-beta.fwsc
 
 %description
-A six-track groovebox written from scratch: TR drums from Plaits' 808 and 909 models, a sampler with a 16-slice slicer, a bass and three free tracks (analog, 6-op FM, 303 acid), scenes and fills, all at 44.1 kHz.
+A groovebox in the spirit of an MPC or a Maschine: six tracks, ten machines. Chop a sample into 16 pads, play 16 chords from the white keys, and sequence with chance, repeats and nudge on every step. Drums, 303, FM, wavetable, poly, strings, mallets and piano, each with its own screen.
 
 %prep
 %setup -T -c -n fm1-%{name}
@@ -33,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 0.10.0-1.beta
-- update to Sat Dec 19 2026-1
+* Sun Dec 27 2026 Yann Collette <ycollette.nospam@free.fr> - 0.12.0-1.beta
+- update to Sun Dec 27 2026-1

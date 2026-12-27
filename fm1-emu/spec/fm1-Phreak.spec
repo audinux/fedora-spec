@@ -5,7 +5,7 @@
 # fm1-Phreak.webp
 
 Name: fm1-Phreak
-Version: 0.9.214
+Version: 0.9.216
 Release: 1%{?dist}
 Summary: Dub techno and drum machine firmware: stabs, chord and metal voices, an eight-lane drum rack with its own machines and step locks, a chord generator, dub delay and three LFOs. Based on Felucca.
 License: GPL-3.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/phreak-0.9.214+73336121.fwsc
+Source0: https://thefirmwarehub.com/fw/phreak-0.9.216.fwsc
 
 %description
 Dub techno and drum machine firmware: stabs, chord and metal voices, an eight-lane drum rack with its own machines and step locks, a chord generator, dub delay and three LFOs. Based on Felucca.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Mon Dec 21 2026 Yann Collette <ycollette.nospam@free.fr> - 0.9.214-1
-- update to Mon Dec 21 2026-1
+* Sun Dec 27 2026 Yann Collette <ycollette.nospam@free.fr> - 0.9.216-1
+- update to Sun Dec 27 2026-1

@@ -5,7 +5,7 @@
 # fm1-cozy-fm1-games.webp
 
 Name: fm1-cozy-fm1-games
-Version: 0.9.4
+Version: 0.9.5
 Release: 1%{?dist}
 Summary: 13-in-1 retro arcade multicart for the M-VAVE FM-1: Snake, Tetris, Arkanoid, OutRun (FM+drums OST), Synth Hero, Frogger, Galaga, Pac-Man, Dino Run, Flappy Bird, Circus Charlie, Lady Bug, and Dig Dug — with per-game LEDs and saved high scores.
 License: GPL-3.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/cozyfm1games-0.9.4.fwsc
+Source0: https://thefirmwarehub.com/fw/cozyfm1games-0.9.5.fwsc
 
 %description
 13-in-1 retro arcade multicart for the M-VAVE FM-1: Snake, Tetris, Arkanoid, OutRun (FM+drums OST), Synth Hero, Frogger, Galaga, Pac-Man, Dino Run, Flappy Bird, Circus Charlie, Lady Bug, and Dig Dug — with per-game LEDs and saved high scores.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 0.9.4-1
-- update to Sat Dec 19 2026-1
+* Sun Dec 27 2026 Yann Collette <ycollette.nospam@free.fr> - 0.9.5-1
+- update to Sun Dec 27 2026-1

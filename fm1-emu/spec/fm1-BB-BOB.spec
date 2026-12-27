@@ -5,7 +5,7 @@
 # fm1-BB-BOB.webp
 
 Name: fm1-BB-BOB
-Version: 51
+Version: 52
 Release: 1%{?dist}
 Summary: A 50-tune Western swing bandstand with generated originals, band cues, steel solos and a Then / Now control that brings in acid bass and drum-machine beats.
 License: GPL-3.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/bbbob-51.fwsc
+Source0: https://thefirmwarehub.com/fw/bbbob-52.fwsc
 
 %description
 A 50-tune Western swing bandstand with generated originals, band cues, steel solos and a Then / Now control that brings in acid bass and drum-machine beats.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 51-1
-- update to Sat Dec 19 2026-1
+* Sun Dec 27 2026 Yann Collette <ycollette.nospam@free.fr> - 52-1
+- update to Sun Dec 27 2026-1

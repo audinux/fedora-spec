@@ -5,7 +5,7 @@
 # fm1-MDMA.webp
 
 Name: fm1-MDMA
-Version: 1.2.5
+Version: 1.2.7
 Release: 1%{?dist}
 Summary: Performance firmware for FM-1 with built-in Wi-Fi, Bluetooth, live radio, sampling, and FM Reader accessibility
 License: GPL-3.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/mdma-1.2.5.fwsc
+Source0: https://thefirmwarehub.com/fw/mdma-1.2.7.fwsc
 
 %description
 Performance firmware for FM-1 with built-in Wi-Fi, Bluetooth, live radio, sampling, and FM Reader accessibility
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Tue Dec 22 2026 Yann Collette <ycollette.nospam@free.fr> - 1.2.5-1
-- update to Tue Dec 22 2026-1
+* Sun Dec 27 2026 Yann Collette <ycollette.nospam@free.fr> - 1.2.7-1
+- update to Sun Dec 27 2026-1

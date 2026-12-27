@@ -5,9 +5,9 @@
 # fm1-Manta.webp
 
 Name: fm1-Manta
-Version: 1.1
+Version: 1.3.2
 Release: 1%{?dist}
-Summary: Generative Latin grooves for the FM-1: a band on the clave in twelve styles, from salsa and mambo to bolero, bossa and tango, with sampled percussion, upright piano, brass, sax, violins and double bass. Lead the band with hits and a mambo, take the trumpet solo on the keys, or play and edit each…
+Summary: Generative Latin grooves for the FM-1: a band on the clave in twelve styles, from salsa and mambo to bolero, bossa and tango, with sampled percussion, piano, brass, sax, violins and double bass. Lead the band with hits, take the trumpet solo on the keys, or play and edit each instrument.
 License: GPL-3.0
 URL: https://github.com/delirioux/manta
 ExclusiveArch: x86_64 aarch64
@@ -17,10 +17,10 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/manta-1.1.fwsc
+Source0: https://thefirmwarehub.com/fw/manta-1.3.2.fwsc
 
 %description
-Generative Latin grooves for the FM-1: a band on the clave in twelve styles, from salsa and mambo to bolero, bossa and tango, with sampled percussion, upright piano, brass, sax, violins and double bass. Lead the band with hits and a mambo, take the trumpet solo on the keys, or play and edit each…
+Generative Latin grooves for the FM-1: a band on the clave in twelve styles, from salsa and mambo to bolero, bossa and tango, with sampled percussion, piano, brass, sax, violins and double bass. Lead the band with hits, take the trumpet solo on the keys, or play and edit each instrument.
 
 %prep
 %setup -T -c -n fm1-%{name}
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 1.1-1
-- update to Sat Dec 19 2026-1
+* Sun Dec 27 2026 Yann Collette <ycollette.nospam@free.fr> - 1.3.2-1
+- update to Sun Dec 27 2026-1

@@ -5,9 +5,9 @@
 # fm1-Compas.webp
 
 Name: fm1-Compas
-Version: 1.4
+Version: 1.5
 Release: 1%{?dist}
-Summary: Compás 1.4 is a bilingual Latin rhythm section with 38 sourced groove studies, 6/8 and 12/8, cued song parts, 727 percussion, bass and effects. Shape hit timing, Tighten and flams; stronger output and saved shows.
+Summary: Compás 1.5 is a bilingual Latin rhythm section with 38 groove studies, cued song parts, 6/8 and 12/8 step editing, 727 recordings, nine synthesized percussion voices, bass and Kumbia. Undo your last save. Installing firmware erases saved shows.
 License: GPL-3.0
 URL: https://github.com/TexasRADIO/compas-firmware
 ExclusiveArch: x86_64 aarch64
@@ -17,10 +17,10 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/compas-1.4-rc6.fwsc
+Source0: https://thefirmwarehub.com/fw/compas-1.5.fwsc
 
 %description
-Compás 1.4 is a bilingual Latin rhythm section with 38 sourced groove studies, 6/8 and 12/8, cued song parts, 727 percussion, bass and effects. Shape hit timing, Tighten and flams; stronger output and saved shows.
+Compás 1.5 is a bilingual Latin rhythm section with 38 groove studies, cued song parts, 6/8 and 12/8 step editing, 727 recordings, nine synthesized percussion voices, bass and Kumbia. Undo your last save. Installing firmware erases saved shows.
 
 %prep
 %setup -T -c -n fm1-%{name}
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 1.4-1
-- update to Sat Dec 19 2026-1
+* Sun Dec 27 2026 Yann Collette <ycollette.nospam@free.fr> - 1.5-1
+- update to Sun Dec 27 2026-1

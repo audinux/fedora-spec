@@ -5,9 +5,9 @@
 # fm1-Porchlight.webp
 
 Name: fm1-Porchlight
-Version: 0.5.3
-Release: 1.rc1%{?dist}
-Summary: A Midwest emo groovebox for the M-VAVE FM-1. Two guitars trade clean arpeggios and palm-muted chords over bass and drums. Play riffs and shape verses and choruses across 12 styles inspired by American Football, The Get Up Kids, Braid and more.
+Version: 0.6.7
+Release: 1%{?dist}
+Summary: An emo band in your hand. Porchlight turns the M-VAVE FM-1 into a Midwest emo groovebox, with two guitars, bass, drums, trumpet and more. Explore 25 presets, 100 arrangements and 256 variation settings. Play, tweak and build your own songs, or connect to your computer, plug in your guitar and take…
 License: MIT
 URL: https://github.com/andreashxc/porchlight
 ExclusiveArch: x86_64 aarch64
@@ -17,10 +17,10 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/porchlight-0.5.3-rc1.fwsc
+Source0: https://thefirmwarehub.com/fw/porchlight-0.6.7.fwsc
 
 %description
-A Midwest emo groovebox for the M-VAVE FM-1. Two guitars trade clean arpeggios and palm-muted chords over bass and drums. Play riffs and shape verses and choruses across 12 styles inspired by American Football, The Get Up Kids, Braid and more.
+An emo band in your hand. Porchlight turns the M-VAVE FM-1 into a Midwest emo groovebox, with two guitars, bass, drums, trumpet and more. Explore 25 presets, 100 arrangements and 256 variation settings. Play, tweak and build your own songs, or connect to your computer, plug in your guitar and take…
 
 %prep
 %setup -T -c -n fm1-%{name}
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Mon Dec 21 2026 Yann Collette <ycollette.nospam@free.fr> - 0.5.3-1.rc1
-- update to Mon Dec 21 2026-1
+* Sun Dec 27 2026 Yann Collette <ycollette.nospam@free.fr> - 0.6.7-1
+- update to Sun Dec 27 2026-1
