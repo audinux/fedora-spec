@@ -5,7 +5,7 @@
 
 Summary: Chiptune tracker for making chiptune-like music on a modern computer.
 Name: protracker2
-Version: 1.95
+Version: 1.96
 Release: 4%{?dist}
 License: BSD-3-Clause
 URL: https://16-bits.org/pt.php
@@ -145,6 +145,9 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}-alsa.desktop
 %{_datadir}/applications/*
 
 %changelog
+* Sun Dec 27 2026 Yann Collette <ycollette.nospam@free.fr> - 1.96-4
+- update to 1.96-4
+
 * Sat Dec 12 2026 Yann Collette <ycollette.nospam@free.fr> - 1.95-4
 - update to 1.95-4
 
