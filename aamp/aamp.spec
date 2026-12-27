@@ -6,7 +6,7 @@
 %global debug_package %{nil}
 
 Name: aamp
-Version: 3.0.0
+Version: 3.1.0
 Release: 1%{?dist}
 Summary: aamp (An Accurate Module Player) is a portable module player built around custom accurate replayers with a strong focus on correctness in every aspect
 License: MPL-2.0
@@ -95,5 +95,8 @@ desktop-file-validate %{buildroot}/%{_datadir}/applications/%{name}.desktop
 %{_datadir}/icons/hicolor/scalable/apps/*
 
 %changelog
+* Sun Dec 27 2026 Yann Collette <ycollette.nospam@free.fr> - 3.1.0-1
+- update to 3.1.0-1
+
 * Fri Dec 18 2026 Yann Collette <ycollette.nospam@free.fr> - 3.0.0-1
 - initial version of the spec
