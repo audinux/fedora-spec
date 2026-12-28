@@ -564,6 +564,8 @@
 | zxtune                                   | https://github.com/vitamin-caig/zxtune                                                                                                                      |
 | HippoPlayer                              | https://github.com/HippoPlayer/HippoPlayer                                                                                                                  |
 | rtpmidid                                 | https://github.com/davidmoreno/rtpmidid                                                                                                                     |
+| altar                                    | https://github.com/iamlamprey/altar                                                                                                                         |
+| Gridline                                 | https://github.com/lolitemaultes/Gridline                                                                                                                   |
 
 Check the following URL:
 - https://github.com/jmantra/LogicalArdour

@@ -218,22 +218,22 @@ $ dnf install qemu-device-display-qxl
 
 Without audio:
 ```
-$ qemu-kvm -m 2048 -vga qxl -display sdl -cdrom fedora-44-Audinux.iso
+$ qemu-kvm -smp 2 -m 2048 -vga qxl -display sdl -cdrom fedora-44-Audinux.iso
 ```
 
 With audio and usb:
 ```
-$ qemu-kvm -m 2048 -vga qxl -usb -device intel-hda -device hda-duplex -display sdl -cdrom fedora-44-Audinux.iso
+$ qemu-kvm -smp 2 -m 2048 -vga qxl -usb -device intel-hda -device hda-duplex -display sdl -cdrom fedora-44-Audinux.iso
 ```
 
 With audio, usb and with 2 cpus:
 ```
-$ qemu-kvm -m 2048 -vga qxl -usb -device intel-hda -device hda-duplex -smp cpus=2 -display sdl -cdrom fedora-44-Audinux.iso
+$ qemu-kvm -smp 2 -m 2048 -vga qxl -usb -device intel-hda -device hda-duplex -smp cpus=2 -display sdl -cdrom fedora-44-Audinux.iso
 ```
 
 To test the USB bootable file:
 ```
-$ qemu-kvm -m 2048 -vga qxl -display sdl -smp cpus=2 -usb -device intel-hda -device hda-duplex -drive file=fedora-44-Audinux.iso -boot menu=on
+$ qemu-kvm -smp 2 -m 2048 -vga qxl -display sdl -smp cpus=2 -usb -device intel-hda -device hda-duplex -drive file=fedora-44-Audinux.iso -boot menu=on
 ```
 
 To mount a usb device:
@@ -247,13 +247,13 @@ Bus 002 Device 003: ID 18d1:4e11 Google Inc. Nexus One
 Manually, using qemu-kvm command line
 
 ```
-$ qemu-kvm -m 2048 -name Audinux -display sdl -cdrom fedora-44-Audinux.iso -usb -device usb-host,hostbus=2,hostaddr=3
+$ qemu-kvm -smp 2 -m 2048 -name Audinux -display sdl -cdrom fedora-44-Audinux.iso -usb -device usb-host,hostbus=2,hostaddr=3
 ```
 
 To test the ISO file with a UEFI BIOS:
 ```
 $ dnf install edk2-ovmf
-$ qemu-kvm -m 2048 -vga qxl -display sdl -cdrom fedora-44-Audinux.iso -bios /usr/share/edk2/ovmf/OVMF_CODE.fd
+$ qemu-kvm -smp 2 -m 2048 -vga qxl -display sdl -cdrom fedora-44-Audinux.iso -bios /usr/share/edk2/ovmf/OVMF_CODE.fd
 ```
 
 To test the aarch64 version:
