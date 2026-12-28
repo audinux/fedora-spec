@@ -4,7 +4,7 @@
 # Category: Audio, Effect, Synthesizer
 
 Name: surge-xt
-Version: 1.4.1
+Version: 1.4.2
 Release: 3%{?dist}
 Summary: A VST3 Synthesizer and Effects, including Airwindows
 License: GPL-2.0-or-later
@@ -15,7 +15,7 @@ Vendor:       Audinux
 Distribution: Audinux
 
 # Usage: ./source-surge.sh <project> <tag>
-#        ./source-surge.sh surge v1.4.1
+#        ./source-surge.sh surge v1.4.2
 
 Source0: surge.tar.gz
 Source1: source-surge.sh
@@ -169,6 +169,9 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/Surge-XT-FX.desktop
 %{_libdir}/clap/*
 
 %changelog
+* Mon Dec 28 2026 Yann Collette <ycollette.nospam@free.fr> - 1.4.2-3
+- update to 1.4.2-3
+
 * Sun Dec 27 2026 Yann Collette <ycollette.nospam@free.fr> - 1.4.1-3
 - update to 1.4.1-3
 
