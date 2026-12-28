@@ -4,6 +4,25 @@ import json
 import os
 import shutil
 import sys
+import requests
+
+
+URL_CATALOG="https://thefirmwarehub.com/catalog.json"
+
+
+def download_file(url, filename):
+    response = requests.get(url)
+
+    if response.status_code == 200:
+        with open(filename, 'wb') as file:
+            file.write(response.content)
+        print(f'File downloaded: {filename}')
+    else:
+        print(f'Failed to download file: {filename}')
+
+
+download_file(URL_CATALOG, 'catalog.json')
+
 
 with open("catalog.json", 'r', encoding="utf-8") as f:
     catalog = json.load(f)
