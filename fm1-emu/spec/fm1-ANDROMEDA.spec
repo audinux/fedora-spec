@@ -6,7 +6,7 @@
 
 Name: fm1-ANDROMEDA
 Version: 1.8.2
-Release: 1.an3.r9%{?dist}
+Release: 1.an4.r10%{?dist}
 Summary: Ambient music that writes itself. Pick one of 13 moods and ALIGN builds a whole 4-track piece, always in key; AUTO keeps it growing from your own notes. A three-head SPACE TAPE echo with spring, SKY macros with ECLIPSE, and visions drawn live from the sound: cymatics, harmonograph, attractor, orrery
 License: GPL-3.0
 URL: https://github.com/drophlex/ANDROMEDAFM1
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/andromeda-1.8.2-an3-r9.fwsc
+Source0: https://thefirmwarehub.com/fw/andromeda-1.8.2-an4-r10.fwsc
 
 %description
 Ambient music that writes itself. Pick one of 13 moods and ALIGN builds a whole 4-track piece, always in key; AUTO keeps it growing from your own notes. A three-head SPACE TAPE echo with spring, SKY macros with ECLIPSE, and visions drawn live from the sound: cymatics, harmonograph, attractor, orrery
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 1.8.2-1.an3.r9
-- update to Sat Dec 19 2026-1
+* Mon Dec 28 2026 Yann Collette <ycollette.nospam@free.fr> - 1.8.2-1.an4.r10
+- update to Mon Dec 28 2026-1

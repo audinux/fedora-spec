@@ -5,9 +5,9 @@
 # fm1-Alpha_DCO.webp
 
 Name: fm1-Alpha_DCO
-Version: 0.1.6
+Version: 0.1.7
 Release: 1%{?dist}
-Summary: A six-voice synth inspired by Roland's Alpha Juno: pulse, saw, sub and noise into a resonant filter, multi-stage envelope and chorus. Imports Alpha Juno and MKS-50 SysEx tones. Adds 16 original patches, a four-target macro and a 16-step sequencer. Independent project, not affiliated with Roland.
+Summary: A six-voice synth inspired by Roland's Alpha Juno: pulse, saw, sub and noise into a resonant filter, multi-stage envelope and chorus. Imports Alpha Juno and MKS-50 SysEx tones. Adds 64 original patches, a four-target macro and a 16-step sequencer. Independent project, not affiliated with Roland.
 License: GPL-3.0
 URL: https://github.com/hexsecs/alpha-dco
 ExclusiveArch: x86_64 aarch64
@@ -17,10 +17,10 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/alphadco-1-v0.1.6.fwsc
+Source0: https://thefirmwarehub.com/fw/alphadco-0.1.7.fwsc
 
 %description
-A six-voice synth inspired by Roland's Alpha Juno: pulse, saw, sub and noise into a resonant filter, multi-stage envelope and chorus. Imports Alpha Juno and MKS-50 SysEx tones. Adds 16 original patches, a four-target macro and a 16-step sequencer. Independent project, not affiliated with Roland.
+A six-voice synth inspired by Roland's Alpha Juno: pulse, saw, sub and noise into a resonant filter, multi-stage envelope and chorus. Imports Alpha Juno and MKS-50 SysEx tones. Adds 64 original patches, a four-target macro and a 16-step sequencer. Independent project, not affiliated with Roland.
 
 %prep
 %setup -T -c -n fm1-%{name}
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sun Dec 27 2026 Yann Collette <ycollette.nospam@free.fr> - 0.1.6-1
-- update to Sun Dec 27 2026-1
+* Mon Dec 28 2026 Yann Collette <ycollette.nospam@free.fr> - 0.1.7-1
+- update to Mon Dec 28 2026-1

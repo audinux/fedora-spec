@@ -5,7 +5,7 @@
 # fm1-orrery.webp
 
 Name: fm1-orrery
-Version: 1.5.1
+Version: 1.6.0
 Release: 1%{?dist}
 Summary: A dreamy FM synth where every sound is a small solar system that moves as you play. Warm electric pianos, tape and lo-fi sounds, soft pads, basses and five drum kits. Loop four tracks, lean on a key to make the note waver, and record in stereo over USB. You can try it in the browser first.
 License: GPL-3.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/orrery-1.5.1.fwsc
+Source0: https://thefirmwarehub.com/fw/orrery-1.6.0.fwsc
 
 %description
 A dreamy FM synth where every sound is a small solar system that moves as you play. Warm electric pianos, tape and lo-fi sounds, soft pads, basses and five drum kits. Loop four tracks, lean on a key to make the note waver, and record in stereo over USB. You can try it in the browser first.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sun Dec 27 2026 Yann Collette <ycollette.nospam@free.fr> - 1.5.1-1
-- update to Sun Dec 27 2026-1
+* Mon Dec 28 2026 Yann Collette <ycollette.nospam@free.fr> - 1.6.0-1
+- update to Mon Dec 28 2026-1

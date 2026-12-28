@@ -5,7 +5,7 @@
 # fm1-Music_Box.webp
 
 Name: fm1-Music_Box
-Version: 1.9.9
+Version: 2.2.0
 Release: 1%{?dist}
 Summary: A cylinder music box for the FM-1. Sixteen tunes come pinned and ready to play, with five combs from single to zither. Pin your own tunes from the keys, tune all 27 teeth, copy phrases, or play the comb as a synth or an arpeggiator. It plays in the browser too.
 License: MPL-2.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/musicbox-1.9.9.fwsc
+Source0: https://thefirmwarehub.com/fw/musicbox-2.2.0.fwsc
 
 %description
 A cylinder music box for the FM-1. Sixteen tunes come pinned and ready to play, with five combs from single to zither. Pin your own tunes from the keys, tune all 27 teeth, copy phrases, or play the comb as a synth or an arpeggiator. It plays in the browser too.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sun Dec 27 2026 Yann Collette <ycollette.nospam@free.fr> - 1.9.9-1
-- update to Sun Dec 27 2026-1
+* Mon Dec 28 2026 Yann Collette <ycollette.nospam@free.fr> - 2.2.0-1
+- update to Mon Dec 28 2026-1

@@ -4,7 +4,7 @@
 # Category: Synthesizer
 
 Name: fm1-FMini-1
-Version: 2.6.0
+Version: 2.6.9
 Release: 1%{?dist}
 Summary: A three-oscillator monosynth in the spirit of the classic Moogs: a 24 dB/octave ladder filter, two contours, 100 factory patches, an arpeggiator, a sequencer and MIDI. Built on Felucca.
 License: GPL-3.0
@@ -16,7 +16,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/fmini-2.6.0.fwsc
+Source0: https://thefirmwarehub.com/fw/fmini-2.6.9.fwsc
 
 %description
 A three-oscillator monosynth in the spirit of the classic Moogs: a 24 dB/octave ladder filter, two contours, 100 factory patches, an arpeggiator, a sequencer and MIDI. Built on Felucca.
@@ -33,5 +33,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 2.6.0-1
-- update to Sat Dec 19 2026-1
+* Mon Dec 28 2026 Yann Collette <ycollette.nospam@free.fr> - 2.6.9-1
+- update to Mon Dec 28 2026-1
