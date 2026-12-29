@@ -1,0 +1,38 @@
+# Status: active
+# Tag: Firmware, Other
+# Type: FM1
+# Category: Synthesizer
+# fm1-RAMBLE.webp
+
+Name: fm1-RAMBLE
+Version: 1.0.0
+Release: 1%{?dist}
+Summary: Offline text-to-speech for the FM-1. Type a line, hear it in one of four voices and arrange up to eight phrases over drums and three synth or sample tracks. Record a word, play its syllables, freeze a vowel or stretch it into a pad.
+License: MPL-2.0
+URL: https://github.com/krachmaninoff/ramble-fm1
+ExclusiveArch: x86_64 aarch64
+
+Vendor:       Audinux
+Distribution: Audinux
+
+BuildArch: noarch
+
+Source0: https://thefirmwarehub.com/fw/ramble-1.0.0.fwsc
+
+%description
+Offline text-to-speech for the FM-1. Type a line, hear it in one of four voices and arrange up to eight phrases over drums and three synth or sample tracks. Record a word, play its syllables, freeze a vowel or stretch it into a pad.
+
+%prep
+%setup -T -c -n fm1-%{name}
+
+%install
+
+install -m755 -d %{buildroot}/%{_datadir}/fm1-firmware/
+install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
+
+%files
+%{_datadir}/fm1-firmware/*
+
+%changelog
+* Tue Dec 29 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0.0-1
+- update to Tue Dec 29 2026-1
