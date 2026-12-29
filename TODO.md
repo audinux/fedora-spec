@@ -566,6 +566,7 @@
 | rtpmidid                                 | https://github.com/davidmoreno/rtpmidid                                                                                                                     |
 | altar                                    | https://github.com/iamlamprey/altar                                                                                                                         |
 | Gridline                                 | https://github.com/lolitemaultes/Gridline                                                                                                                   |
+| cantus-daw                               | https://github.com/luis314159/cantus-daw                                                                                                                    |
 
 Check the following URL:
 - https://github.com/jmantra/LogicalArdour
@@ -581,7 +582,6 @@ Check the following URL:
 - https://github.com/ovniaudio
 - https://github.com/CoconutAudio
 - https://github.com/FreeMixer
-- https://github.com/odoare
 - https://github.com/SpeakingColors
 
 Circuit simulator:
