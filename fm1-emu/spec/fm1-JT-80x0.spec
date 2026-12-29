@@ -5,7 +5,7 @@
 # fm1-JT-80x0.webp
 
 Name: fm1-JT-80x0
-Version: 4.6
+Version: 4.8
 Release: 1%{?dist}
 Summary: A JP-8000/8080-style virtual analog on twelve voices: the JT-8000 engine ported to the FM-1, with Super Saw, the JP filter, multi-effects, delay, a plate reverb, an arpeggiator and 64 programs, every knob on the JP-8080's own MIDI CCs.
 License: GPL-3.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/mvance-4.6.fwsc
+Source0: https://thefirmwarehub.com/fw/mvance-4.8.fwsc
 
 %description
 A JP-8000/8080-style virtual analog on twelve voices: the JT-8000 engine ported to the FM-1, with Super Saw, the JP filter, multi-effects, delay, a plate reverb, an arpeggiator and 64 programs, every knob on the JP-8080's own MIDI CCs.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Mon Dec 28 2026 Yann Collette <ycollette.nospam@free.fr> - 4.6-1
-- update to Mon Dec 28 2026-1
+* Tue Dec 29 2026 Yann Collette <ycollette.nospam@free.fr> - 4.8-1
+- update to Tue Dec 29 2026-1

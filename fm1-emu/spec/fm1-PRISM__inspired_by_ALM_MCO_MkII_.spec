@@ -5,7 +5,7 @@
 # fm1-PRISM__inspired_by_ALM_MCO_MkII_.webp
 
 Name: fm1-PRISM__inspired_by_ALM_MCO_MkII_
-Version: 2.0
+Version: 2.0.1
 Release: 1%{?dist}
 Summary: Twelve engines inspired by 80s and 90s synths: PPG/Waldorf wavetable, Roland JP-8000 supersaw, VA, FM, Kawai K5, C64 chip, formant, pluck, bell, bow, pipe. One-key chords or 4-voice poly, 6 filters, 9 effects, arp, generative sequencer. Chords inspired by ALM MCO MkII. Not affiliated with makers.
 License: GPL-3.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/prism-2.0.fwsc
+Source0: https://thefirmwarehub.com/fw/prism-2.0.1.fwsc
 
 %description
 Twelve engines inspired by 80s and 90s synths: PPG/Waldorf wavetable, Roland JP-8000 supersaw, VA, FM, Kawai K5, C64 chip, formant, pluck, bell, bow, pipe. One-key chords or 4-voice poly, 6 filters, 9 effects, arp, generative sequencer. Chords inspired by ALM MCO MkII. Not affiliated with makers.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Mon Dec 28 2026 Yann Collette <ycollette.nospam@free.fr> - 2.0-1
-- update to Mon Dec 28 2026-1
+* Tue Dec 29 2026 Yann Collette <ycollette.nospam@free.fr> - 2.0.1-1
+- update to Tue Dec 29 2026-1

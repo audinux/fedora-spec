@@ -5,9 +5,9 @@
 # fm1-FM1-DJ3000.webp
 
 Name: fm1-FM1-DJ3000
-Version: 1.3
-Release: 1%{?dist}
-Summary: One DJ deck per FM-1 for rekordbox MP3s from a Mac: hot cues, loops, key lock. Up to six share one beat over WiFi (two tested). USB stick playback is not tested on a real unit. Made from DJ-FM 1500 by Francisco Outón. Presented by Element 83, a Bass Music Producer/DJ from the Pacific Northwest USA.
+Version: 1.4
+Release: 1.beta%{?dist}
+Summary: One DJ deck per FM-1 for rekordbox MP3s from a USB stick or a Mac: hot cues, loops, key lock. Up to six share one beat over WiFi (two tested). Made from DJ-FM 1500 by Francisco Outón. Presented by Element 83, a Bass Music Producer/DJ from the Pacific Northwest USA.
 License: MPL-2.0
 URL: https://github.com/Element83-music/fm1-dj3000
 ExclusiveArch: x86_64 aarch64
@@ -17,10 +17,10 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/fm1dj3000-1.3.fwsc
+Source0: https://thefirmwarehub.com/fw/fm1dj3000-1.4-beta.fwsc
 
 %description
-One DJ deck per FM-1 for rekordbox MP3s from a Mac: hot cues, loops, key lock. Up to six share one beat over WiFi (two tested). USB stick playback is not tested on a real unit. Made from DJ-FM 1500 by Francisco Outón. Presented by Element 83, a Bass Music Producer/DJ from the Pacific Northwest USA.
+One DJ deck per FM-1 for rekordbox MP3s from a USB stick or a Mac: hot cues, loops, key lock. Up to six share one beat over WiFi (two tested). Made from DJ-FM 1500 by Francisco Outón. Presented by Element 83, a Bass Music Producer/DJ from the Pacific Northwest USA.
 
 %prep
 %setup -T -c -n fm1-%{name}
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sun Dec 27 2026 Yann Collette <ycollette.nospam@free.fr> - 1.3-1
-- update to Sun Dec 27 2026-1
+* Tue Dec 29 2026 Yann Collette <ycollette.nospam@free.fr> - 1.4-1.beta
+- update to Tue Dec 29 2026-1

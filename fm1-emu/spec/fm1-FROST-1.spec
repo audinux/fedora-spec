@@ -5,9 +5,9 @@
 # fm1-FROST-1.webp
 
 Name: fm1-FROST-1
-Version: 0.6
-Release: 1.beta%{?dist}
-Summary: Autoplay black metal generator. Riffs, drums, bass and atmosphere play by themselves, song after song, in seven styles from raw to dungeon synth. Steer style, intensity, tempo and lo-fi, hold keys for tremolo riffs and play 19 performance effects.
+Version: 1.0.1
+Release: 1%{?dist}
+Summary: Press PLAY and the frost sets in. A black metal groovebox that writes its own songs: riffs, blast beats, bass and atmosphere in seven styles from raw to dungeon synth. Steer intensity, tempo and lo-fi, hold a key for tremolo riffs, play 19 effects.
 License: MPL-2.0
 URL: https://github.com/DoctorHobel/frost-1
 ExclusiveArch: x86_64 aarch64
@@ -17,10 +17,10 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/frost1-0.6-beta.fwsc
+Source0: https://thefirmwarehub.com/fw/frost1-1.0.1.fwsc
 
 %description
-Autoplay black metal generator. Riffs, drums, bass and atmosphere play by themselves, song after song, in seven styles from raw to dungeon synth. Steer style, intensity, tempo and lo-fi, hold keys for tremolo riffs and play 19 performance effects.
+Press PLAY and the frost sets in. A black metal groovebox that writes its own songs: riffs, blast beats, bass and atmosphere in seven styles from raw to dungeon synth. Steer intensity, tempo and lo-fi, hold a key for tremolo riffs, play 19 effects.
 
 %prep
 %setup -T -c -n fm1-%{name}
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sun Dec 27 2026 Yann Collette <ycollette.nospam@free.fr> - 0.6-1.beta
-- update to Sun Dec 27 2026-1
+* Tue Dec 29 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0.1-1
+- update to Tue Dec 29 2026-1

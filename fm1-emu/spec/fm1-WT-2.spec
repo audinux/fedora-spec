@@ -5,9 +5,9 @@
 # fm1-WT-2.webp
 
 Name: fm1-WT-2
-Version: 41
+Version: 40
 Release: 1%{?dist}
-Summary: Open-source, Elektron-style wavetable and Reese-bass synth for the FM-1, with its own workflow: Vowel filter, MORPH TO, LFOs drawn on the keyboard, 64-step sequencer. The Chrome web editor now mirrors the FM-1 screen. An iOS and iPad companion app, also standalone, is in review with Apple.
+Summary: Open-source wavetable synth for the M-VAVE FM-1 with a charcoal and warm orange LCD. Hardware Screen Mirror lets the Chrome web editor and the iOS app follow the FM-1 screen. Orchid-style Chord Mode on page 76, Step Edit, SCULPT and GENERATE sequencer pages, Octatrack-style parameter locks, and…
 License: GPL-3.0
 URL: https://github.com/DedrichVonDorn/WT-2
 ExclusiveArch: x86_64 aarch64
@@ -17,10 +17,10 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/wt2-41.fwsc
+Source0: https://thefirmwarehub.com/fw/wt2-40.fwsc
 
 %description
-Open-source, Elektron-style wavetable and Reese-bass synth for the FM-1, with its own workflow: Vowel filter, MORPH TO, LFOs drawn on the keyboard, 64-step sequencer. The Chrome web editor now mirrors the FM-1 screen. An iOS and iPad companion app, also standalone, is in review with Apple.
+Open-source wavetable synth for the M-VAVE FM-1 with a charcoal and warm orange LCD. Hardware Screen Mirror lets the Chrome web editor and the iOS app follow the FM-1 screen. Orchid-style Chord Mode on page 76, Step Edit, SCULPT and GENERATE sequencer pages, Octatrack-style parameter locks, and…
 
 %prep
 %setup -T -c -n fm1-%{name}
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Mon Dec 28 2026 Yann Collette <ycollette.nospam@free.fr> - 41-1
-- update to Mon Dec 28 2026-1
+* Tue Dec 29 2026 Yann Collette <ycollette.nospam@free.fr> - 40-1
+- update to Tue Dec 29 2026-1

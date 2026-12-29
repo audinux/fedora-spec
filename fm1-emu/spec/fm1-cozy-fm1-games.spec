@@ -5,9 +5,9 @@
 # fm1-cozy-fm1-games.webp
 
 Name: fm1-cozy-fm1-games
-Version: 0.10.0
+Version: 0.11.0
 Release: 1%{?dist}
-Summary: 16-in-1 retro arcade & synth multicart for the M-VAVE FM-1 with 5-tab menu, Audio Engine v3 (7 dynamic YM2151 FM patches + 8-piece 80s PCM drums + full-length OutRun OST), Gorillas (dual-knob), Synth Simon (key LEDs), Synth Hero, 2048, Tetris, OutRun, Arkanoid, Galaga, Frogger, Circus Charlie…
+Summary: 16-in-1 retro arcade & synth multicart for the M-VAVE FM-1 with 5-tab menu, persistent global audio and control settings, Audio Engine v3 (7 dynamic YM2151 FM patches + 8-piece 80s PCM drums + full-length OutRun OST), Gorillas (dual-knob), Synth Simon (key LEDs), Synth Hero, 2048, Tetris, OutRun…
 License: GPL-3.0
 URL: https://github.com/gaskb/cozy-fm1-games
 ExclusiveArch: x86_64 aarch64
@@ -17,10 +17,10 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/cozyfm1games-0.10.0.fwsc
+Source0: https://thefirmwarehub.com/fw/cozyfm1games-0.11.0.fwsc
 
 %description
-16-in-1 retro arcade & synth multicart for the M-VAVE FM-1 with 5-tab menu, Audio Engine v3 (7 dynamic YM2151 FM patches + 8-piece 80s PCM drums + full-length OutRun OST), Gorillas (dual-knob), Synth Simon (key LEDs), Synth Hero, 2048, Tetris, OutRun, Arkanoid, Galaga, Frogger, Circus Charlie…
+16-in-1 retro arcade & synth multicart for the M-VAVE FM-1 with 5-tab menu, persistent global audio and control settings, Audio Engine v3 (7 dynamic YM2151 FM patches + 8-piece 80s PCM drums + full-length OutRun OST), Gorillas (dual-knob), Synth Simon (key LEDs), Synth Hero, 2048, Tetris, OutRun…
 
 %prep
 %setup -T -c -n fm1-%{name}
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Mon Dec 28 2026 Yann Collette <ycollette.nospam@free.fr> - 0.10.0-1
-- update to Mon Dec 28 2026-1
+* Tue Dec 29 2026 Yann Collette <ycollette.nospam@free.fr> - 0.11.0-1
+- update to Tue Dec 29 2026-1

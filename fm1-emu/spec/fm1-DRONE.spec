@@ -5,7 +5,7 @@
 # fm1-DRONE.webp
 
 Name: fm1-DRONE
-Version: 1.1
+Version: 1.2
 Release: 1%{?dist}
 Summary: A dark ambient drone synthesizer. Nine engines: swarms of detuned oscillators, layers, resonators, a choir, grains cut live from what the others play, and more. They run into a reverb from 1.5 seconds to for ever with FREEZE. Keys latch, so a chord stands while you shape it.
 License: GPL-3.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/drne-1.1.fwsc
+Source0: https://thefirmwarehub.com/fw/drne-1.2.fwsc
 
 %description
 A dark ambient drone synthesizer. Nine engines: swarms of detuned oscillators, layers, resonators, a choir, grains cut live from what the others play, and more. They run into a reverb from 1.5 seconds to for ever with FREEZE. Keys latch, so a chord stands while you shape it.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 1.1-1
-- update to Sat Dec 19 2026-1
+* Tue Dec 29 2026 Yann Collette <ycollette.nospam@free.fr> - 1.2-1
+- update to Tue Dec 29 2026-1

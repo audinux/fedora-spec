@@ -5,7 +5,7 @@
 # fm1-VOXBORG.webp
 
 Name: fm1-VOXBORG
-Version: 0.7.0
+Version: 0.7.1
 Release: 1%{?dist}
 Summary: A choir of men, women, children and robots. One key sings evolving four-part harmonies. Record a loop, pick who sings, and make the choir speak with a 16-band vocoder: your voice over USB, or a talking robot. Based on CHOIR-1 (David's choirs) by Alan Sapede.
 License: MIT
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/voxborg-0.7.0.fwsc
+Source0: https://thefirmwarehub.com/fw/voxborg-0.7.1.fwsc
 
 %description
 A choir of men, women, children and robots. One key sings evolving four-part harmonies. Record a loop, pick who sings, and make the choir speak with a 16-band vocoder: your voice over USB, or a talking robot. Based on CHOIR-1 (David's choirs) by Alan Sapede.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sun Dec 27 2026 Yann Collette <ycollette.nospam@free.fr> - 0.7.0-1
-- update to Sun Dec 27 2026-1
+* Tue Dec 29 2026 Yann Collette <ycollette.nospam@free.fr> - 0.7.1-1
+- update to Tue Dec 29 2026-1

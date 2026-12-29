@@ -5,7 +5,7 @@
 # fm1-MUCKE_FM.webp
 
 Name: fm1-MUCKE_FM
-Version: 0.8.54
+Version: 0.8.57
 Release: 1%{?dist}
 Summary: Five classics rebuilt, nothing sampled: two basses, percussion, a drum kit, a 70s string machine. Song Dice rolls whole songs, live mode plays them. Keeps your FM-1's original bootloader. The hub installs the firmware only: our own installer (see the README) adds the five instruments and songs.
 License: MPL-2.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/muckefm-0.8.54.fwsc
+Source0: https://thefirmwarehub.com/fw/muckefm-0.8.57.fwsc
 
 %description
 Five classics rebuilt, nothing sampled: two basses, percussion, a drum kit, a 70s string machine. Song Dice rolls whole songs, live mode plays them. Keeps your FM-1's original bootloader. The hub installs the firmware only: our own installer (see the README) adds the five instruments and songs.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Mon Dec 28 2026 Yann Collette <ycollette.nospam@free.fr> - 0.8.54-1
-- update to Mon Dec 28 2026-1
+* Tue Dec 29 2026 Yann Collette <ycollette.nospam@free.fr> - 0.8.57-1
+- update to Tue Dec 29 2026-1

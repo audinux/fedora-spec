@@ -5,7 +5,7 @@
 # fm1-PEAK.webp
 
 Name: fm1-PEAK
-Version: 0.18.1
+Version: 0.18.2
 Release: 1%{?dist}
 Summary: An eight-voice synthesizer for techno and ambient: 254 patches from pads and drones to dub chords, basses and drums, a 64-step sequencer with live recording, and two sounds at once with four notes each. Stereo USB audio goes straight into your DAW.
 License: MPL-2.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/peak-0.18.1.fwsc
+Source0: https://thefirmwarehub.com/fw/peak-0.18.2.fwsc
 
 %description
 An eight-voice synthesizer for techno and ambient: 254 patches from pads and drones to dub chords, basses and drums, a 64-step sequencer with live recording, and two sounds at once with four notes each. Stereo USB audio goes straight into your DAW.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sun Dec 27 2026 Yann Collette <ycollette.nospam@free.fr> - 0.18.1-1
-- update to Sun Dec 27 2026-1
+* Tue Dec 29 2026 Yann Collette <ycollette.nospam@free.fr> - 0.18.2-1
+- update to Tue Dec 29 2026-1
