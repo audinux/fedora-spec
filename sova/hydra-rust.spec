@@ -6,11 +6,11 @@
 
 %global debug_package %{nil}
 
-%global commit0 e678ad705601938de33b295e00a9de455307d1ff
+%global commit0 46601355258d2bf7b0ddd9ddb690cfb23e5fa1fb
 
 Name: hydra-rust
 Version: 0.0.1
-Release: 44%{?dist}
+Release: 46%{?dist}
 Summary: Prototype of hydra remade in Rust
 License: AGPL-3.0-or-later
 URL: https://github.com/sova-org/hydra-rust
@@ -20,7 +20,6 @@ Vendor:       Audinux
 Distribution: Audinux
 
 Source0: https://github.com/ycollet/hydra-rust/archive/%{commit0}.tar.gz#/hydra-rust.tar.gz
-Source1: hydra-examples.tar.gz
 
 BuildRequires: gcc gcc-c++
 BuildRequires: git
@@ -97,7 +96,7 @@ rustup-init -y --no-modify-path --default-toolchain nightly-aarch64-unknown-linu
 %endif
 source cargo/env
 
-cargo build --release --features all
+cargo build --release -p hydra-rust -p hydra-mcp --features all
 
 cargo xtask bundle hydra-plugin --release
 
@@ -105,6 +104,8 @@ cargo xtask bundle hydra-plugin --release
 
 install -m 755 -d %{buildroot}/%{_bindir}/
 install -m 755 target/release/hydra %{buildroot}/%{_bindir}/
+install -m 755 target/release/hydra-mcp %{buildroot}/%{_bindir}/
+install -m 755 target/release/hydra-plugin %{buildroot}/%{_bindir}/
 
 install -m 755 -d %{buildroot}/%{_libdir}/vst3/
 cp -ra target/bundled/Hydra.vst3 %{buildroot}/%{_libdir}/vst3/
@@ -113,9 +114,6 @@ install -m 755 -d %{buildroot}/%{_libdir}/clap/
 cp -ra target/bundled/Hydra.clap %{buildroot}/%{_libdir}/clap/
 
 install -m 755 -d %{buildroot}/%{_datadir}/%{name}/
-pushd %{buildroot}/%{_datadir}/%{name}/
-tar xvfz %{SOURCE1}
-popd
 
 install -m 755 -d %{buildroot}/%{_datadir}/%{name}/examples/
 cp -ra examples/* %{buildroot}/%{_datadir}/%{name}/examples/
@@ -149,12 +147,13 @@ desktop-file-install                         \
 desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}.desktop
 
 %files -n license-%{name}
-%doc README.md CHANGELOG.md SPEC.md DOCUMENTATION.md
+%doc README.md CHANGELOG.md SPEC.md DOCUMENTATION.md MCP.md
 %license LICENSE
 
 %files
-%{_bindir}/*
-%{_datadir}/%{name}/hydra-examples/*
+%{_bindir}/hydra
+%{_bindir}/hydra-plugin
+%{_bindir}/hydra-mcp
 %{_datadir}/%{name}/examples/*
 %{_datadir}/icons/hicolor/scalable/apps/*
 %{_datadir}/pixmaps/*
@@ -167,6 +166,12 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}.desktop
 %{_libdir}/clap/*
 
 %changelog
+* Mon Dec 28 2026 Yann Collette <ycollette.nospam@free.fr> - 0.0.1-46
+- update to 0.0.1-46 - update to last master
+
+* Mon Dec 28 2026 Yann Collette <ycollette.nospam@free.fr> - 0.0.1-45
+- update to 0.0.1-45 - update to last master
+
 * Sun Dec 27 2026 Yann Collette <ycollette.nospam@free.fr> - 0.0.1-44
 - update to 0.0.1-44 - update to last master
 
