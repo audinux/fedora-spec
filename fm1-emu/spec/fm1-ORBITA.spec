@@ -2,12 +2,12 @@
 # Tag: Firmware, Synthesizer
 # Type: FM1
 # Category: Synthesizer
-# fm1-ORBITA.webp
+# Screenshot: fm1-ORBITA.webp
 
 Name: fm1-ORBITA
-Version: 2.0.15
+Version: 2.0.17
 Release: 1%{?dist}
-Summary: A generative FM instrument: three voices play interlocking euclidean rhythms while the screen draws their orbits live as Lissajous figures, polar roses and epicycles. NEW: ARP opens SOUNDS, pick each voice from 33 sounds. Turn density, phase and FM ratio, switch scenes, play the keys over it.
+Summary: Three FM voices create interlocking rhythms while the screen draws their orbits in real time. Press PLAY, shape the patterns with density and phase, switch scenes, or play along on the keys. Each voice has 33 sounds.
 License: GPL-3.0
 URL: https://github.com/drophlex/ORBITA
 ExclusiveArch: x86_64 aarch64
@@ -20,7 +20,7 @@ BuildArch: noarch
 Source0: https://thefirmwarehub.com/fw/orbita-2.0.14.fwsc
 
 %description
-A generative FM instrument: three voices play interlocking euclidean rhythms while the screen draws their orbits live as Lissajous figures, polar roses and epicycles. NEW: ARP opens SOUNDS, pick each voice from 33 sounds. Turn density, phase and FM ratio, switch scenes, play the keys over it.
+Three FM voices create interlocking rhythms while the screen draws their orbits in real time. Press PLAY, shape the patterns with density and phase, switch scenes, or play along on the keys. Each voice has 33 sounds.
 
 %prep
 %setup -T -c -n fm1-%{name}
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 2.0.15-1
-- update to Sat Dec 19 2026-1
+* Wed Dec 30 2026 Yann Collette <ycollette.nospam@free.fr> - 2.0.17-1
+- update to Wed Dec 30 2026-1

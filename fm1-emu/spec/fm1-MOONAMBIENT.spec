@@ -2,7 +2,7 @@
 # Tag: Firmware, Synthesizer
 # Type: FM1
 # Category: Synthesizer
-# fm1-MOONAMBIENT.webp
+# Screenshot: fm1-MOONAMBIENT.webp
 
 Name: fm1-MOONAMBIENT
 Version: 2.1.0

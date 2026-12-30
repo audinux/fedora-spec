@@ -2,7 +2,7 @@
 # Tag: Firmware, Drum
 # Type: FM1
 # Category: Synthesizer
-# fm1-Dark_Matter_Techno_Beats.webp
+# Screenshot: fm1-Dark_Matter_Techno_Beats.webp
 
 Name: fm1-Dark_Matter_Techno_Beats
 Version: 0.3.1

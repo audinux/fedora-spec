@@ -2,7 +2,7 @@
 # Tag: Firmware, Synthesizer
 # Type: FM1
 # Category: Synthesizer
-# fm1-ESS-1.webp
+# Screenshot: fm1-ESS-1.webp
 
 Name: fm1-ESS-1
 Version: 2.1.0
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Mon Dec 21 2026 Yann Collette <ycollette.nospam@free.fr> - 2.1.0-1
-- update to Mon Dec 21 2026-1
+* Wed Dec 30 2026 Yann Collette <ycollette.nospam@free.fr> - 2.1.0-1
+- update to Wed Dec 30 2026-1

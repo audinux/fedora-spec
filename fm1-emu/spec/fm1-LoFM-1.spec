@@ -2,7 +2,7 @@
 # Tag: Firmware, Other
 # Type: FM1
 # Category: Synthesizer
-# fm1-LoFM-1.webp
+# Screenshot: fm1-LoFM-1.webp
 
 Name: fm1-LoFM-1
 Version: 0.6.0

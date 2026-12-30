@@ -2,7 +2,7 @@
 # Tag: Firmware, Synthesizer
 # Type: FM1
 # Category: Synthesizer
-# fm1-NCC_-_Novation_Circuit_Companion.webp
+# Screenshot: fm1-NCC_-_Novation_Circuit_Companion.webp
 
 Name: fm1-NCC_-_Novation_Circuit_Companion
 Version: 0.7
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 0.7-1
-- update to Sat Dec 19 2026-1
+* Wed Dec 30 2026 Yann Collette <ycollette.nospam@free.fr> - 0.7-1
+- update to Wed Dec 30 2026-1

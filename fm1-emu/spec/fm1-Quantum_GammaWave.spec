@@ -2,7 +2,7 @@
 # Tag: Firmware, Groove
 # Type: FM1
 # Category: Synthesizer
-# fm1-Quantum_GammaWave.webp
+# Screenshot: fm1-Quantum_GammaWave.webp
 
 Name: fm1-Quantum_GammaWave
 Version: 3.6.20

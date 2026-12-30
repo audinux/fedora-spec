@@ -2,7 +2,7 @@
 # Tag: Firmware, Synthesizer
 # Type: FM1
 # Category: Synthesizer
-# fm1-FM_101.webp
+# Screenshot: fm1-FM_101.webp
 
 Name: fm1-FM_101
 Version: 0.8.2
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sun Dec 27 2026 Yann Collette <ycollette.nospam@free.fr> - 0.8.2-1.beta
-- update to Sun Dec 27 2026-1
+* Wed Dec 30 2026 Yann Collette <ycollette.nospam@free.fr> - 0.8.2-1.beta
+- update to Wed Dec 30 2026-1

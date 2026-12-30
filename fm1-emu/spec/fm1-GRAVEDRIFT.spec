@@ -2,7 +2,7 @@
 # Tag: Firmware, Groove
 # Type: FM1
 # Category: Synthesizer
-# fm1-GRAVEDRIFT.webp
+# Screenshot: fm1-GRAVEDRIFT.webp
 
 Name: fm1-GRAVEDRIFT
 Version: 4.5

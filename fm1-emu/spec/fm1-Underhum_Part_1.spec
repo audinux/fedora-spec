@@ -2,7 +2,7 @@
 # Tag: Firmware, Other
 # Type: FM1
 # Category: Synthesizer
-# fm1-Underhum_Part_1.webp
+# Screenshot: fm1-Underhum_Part_1.webp
 
 Name: fm1-Underhum_Part_1
 Version: 1.0

@@ -2,7 +2,7 @@
 # Tag: Firmware, Groove
 # Type: FM1
 # Category: Synthesizer
-# fm1-ROCK-1.webp
+# Screenshot: fm1-ROCK-1.webp
 
 Name: fm1-ROCK-1
 Version: 1.0.2

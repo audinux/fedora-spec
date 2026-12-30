@@ -2,7 +2,7 @@
 # Tag: Firmware, Synthesizer
 # Type: FM1
 # Category: Synthesizer
-# fm1-VOXBORG.webp
+# Screenshot: fm1-VOXBORG.webp
 
 Name: fm1-VOXBORG
 Version: 0.9.1

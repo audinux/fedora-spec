@@ -2,7 +2,7 @@
 # Tag: Firmware, Groove
 # Type: FM1
 # Category: Synthesizer
-# fm1-RESON8.webp
+# Screenshot: fm1-RESON8.webp
 
 Name: fm1-RESON8
 Version: 1.0.2

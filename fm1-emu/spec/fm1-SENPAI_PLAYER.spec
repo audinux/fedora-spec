@@ -2,7 +2,7 @@
 # Tag: Firmware, Other
 # Type: FM1
 # Category: Synthesizer
-# fm1-SENPAI_PLAYER.webp
+# Screenshot: fm1-SENPAI_PLAYER.webp
 
 Name: fm1-SENPAI_PLAYER
 Version: 1.1.4
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 1.1.4-1
-- update to Sat Dec 19 2026-1
+* Wed Dec 30 2026 Yann Collette <ycollette.nospam@free.fr> - 1.1.4-1
+- update to Wed Dec 30 2026-1

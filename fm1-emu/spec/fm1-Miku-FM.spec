@@ -2,10 +2,10 @@
 # Tag: Firmware, Synthesizer
 # Type: FM1
 # Category: Synthesizer
-# fm1-Miku-FM.webp
+# Screenshot: fm1-Miku-FM.webp
 
 Name: fm1-Miku-FM
-Version: 0.9
+Version: 1.0
 Release: 1%{?dist}
 Summary: A singing songwriter: a pixel singer sings your songs in Japanese and English, consonants and all, over FM chords, bass and drums. Type words on the keys or in the web editor, play them a syllable per note, shape her voice and watch her dance. 10 song slots.
 License: GPL-3.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://github.com/MichaelAPerry/MIKU-FM1/releases/download/v0.9/miku-fm-0.9.fwsc
+Source0: https://github.com/MichaelAPerry/MIKU-FM1/releases/download/v1.0/miku-fm-1.0.fwsc
 
 %description
 A singing songwriter: a pixel singer sings your songs in Japanese and English, consonants and all, over FM chords, bass and drums. Type words on the keys or in the web editor, play them a syllable per note, shape her voice and watch her dance. 10 song slots.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 0.9-1
-- update to Sat Dec 19 2026-1
+* Wed Dec 30 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0-1
+- update to Wed Dec 30 2026-1

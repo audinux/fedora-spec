@@ -2,7 +2,7 @@
 # Tag: Firmware, Other
 # Type: FM1
 # Category: Synthesizer
-# fm1-RAMBLE.webp
+# Screenshot: fm1-RAMBLE.webp
 
 Name: fm1-RAMBLE
 Version: 1.1.2

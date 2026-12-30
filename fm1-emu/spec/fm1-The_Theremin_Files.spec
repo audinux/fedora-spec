@@ -2,7 +2,7 @@
 # Tag: Firmware, Other
 # Type: FM1
 # Category: Synthesizer
-# fm1-The_Theremin_Files.webp
+# Screenshot: fm1-The_Theremin_Files.webp
 
 Name: fm1-The_Theremin_Files
 Version: 0.07
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sun Dec 27 2026 Yann Collette <ycollette.nospam@free.fr> - 0.07-1
-- update to Sun Dec 27 2026-1
+* Wed Dec 30 2026 Yann Collette <ycollette.nospam@free.fr> - 0.07-1
+- update to Wed Dec 30 2026-1

@@ -2,7 +2,7 @@
 # Tag: Firmware, Groove
 # Type: FM1
 # Category: Synthesizer
-# fm1-Hexambient.webp
+# Screenshot: fm1-Hexambient.webp
 
 Name: fm1-Hexambient
 Version: 0.071
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Tue Dec 29 2026 Yann Collette <ycollette.nospam@free.fr> - 0.071-1
-- update to Tue Dec 29 2026-1
+* Wed Dec 30 2026 Yann Collette <ycollette.nospam@free.fr> - 0.071-1
+- update to Wed Dec 30 2026-1

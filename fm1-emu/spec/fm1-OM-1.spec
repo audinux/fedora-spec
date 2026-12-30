@@ -2,12 +2,12 @@
 # Tag: Firmware, Synthesizer
 # Type: FM1
 # Category: Synthesizer
-# fm1-OM-1.webp
+# Screenshot: fm1-OM-1.webp
 
 Name: fm1-OM-1
 Version: 0.071
 Release: 1%{?dist}
-Summary: Seventeen instruments, each a full-screen animated picture you play, with velocity from the FM-1's own keys. ACID is a spinning lemon, ORIG plays nine FM voices. Loops in layers, steps, eight song slots, arpeggiator and metronome. Made from h1 by Jake Handy.
+Summary: Jake Handy's h1, taken further. New in OM-1: ACID, a resonant bass drawn as a spinning lemon, ORIG with nine FM voices, eight slots for whole songs, loop and steps playing together, and key velocity (from CTL-1). Fifteen of h1's animated instruments are here, too.
 License: MIT
 URL: https://github.com/ascorbin/om-1
 ExclusiveArch: x86_64 aarch64
@@ -20,7 +20,7 @@ BuildArch: noarch
 Source0: https://thefirmwarehub.com/fw/om1-0.071.fwsc
 
 %description
-Seventeen instruments, each a full-screen animated picture you play, with velocity from the FM-1's own keys. ACID is a spinning lemon, ORIG plays nine FM voices. Loops in layers, steps, eight song slots, arpeggiator and metronome. Made from h1 by Jake Handy.
+Jake Handy's h1, taken further. New in OM-1: ACID, a resonant bass drawn as a spinning lemon, ORIG with nine FM voices, eight slots for whole songs, loop and steps playing together, and key velocity (from CTL-1). Fifteen of h1's animated instruments are here, too.
 
 %prep
 %setup -T -c -n fm1-%{name}
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sun Dec 27 2026 Yann Collette <ycollette.nospam@free.fr> - 0.071-1
-- update to Sun Dec 27 2026-1
+* Wed Dec 30 2026 Yann Collette <ycollette.nospam@free.fr> - 0.071-1
+- update to Wed Dec 30 2026-1

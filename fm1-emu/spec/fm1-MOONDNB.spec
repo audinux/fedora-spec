@@ -2,7 +2,7 @@
 # Tag: Firmware, Synthesizer
 # Type: FM1
 # Category: Synthesizer
-# fm1-MOONDNB.webp
+# Screenshot: fm1-MOONDNB.webp
 
 Name: fm1-MOONDNB
 Version: 2.1.0

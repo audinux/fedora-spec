@@ -2,7 +2,7 @@
 # Tag: Firmware, Synthesizer
 # Type: FM1
 # Category: Synthesizer
-# fm1-AMASS-20.webp
+# Screenshot: fm1-AMASS-20.webp
 
 Name: fm1-AMASS-20
 Version: 1.3

@@ -2,7 +2,7 @@
 # Tag: Firmware, Other
 # Type: FM1
 # Category: Synthesizer
-# fm1-SEQTRAK_Sidecar.webp
+# Screenshot: fm1-SEQTRAK_Sidecar.webp
 
 Name: fm1-SEQTRAK_Sidecar
 Version: 0.18.0

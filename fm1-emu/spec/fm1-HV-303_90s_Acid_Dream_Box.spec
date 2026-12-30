@@ -2,7 +2,7 @@
 # Tag: Firmware, Synthesizer
 # Type: FM1
 # Category: Synthesizer
-# fm1-HV-303_90s_Acid_Dream_Box.png
+# Screenshot: fm1-HV-303_90s_Acid_Dream_Box.png
 
 Name: fm1-HV-303_90s_Acid_Dream_Box
 Version: 2.2.14
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 2.2.14-1.3030
-- update to Sat Dec 19 2026-1
+* Wed Dec 30 2026 Yann Collette <ycollette.nospam@free.fr> - 2.2.14-1.3030
+- update to Wed Dec 30 2026-1

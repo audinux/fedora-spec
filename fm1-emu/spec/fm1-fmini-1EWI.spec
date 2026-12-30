@@ -2,7 +2,7 @@
 # Tag: Firmware, Synthesizer
 # Type: FM1
 # Category: Synthesizer
-# fm1-fmini-1EWI.webp
+# Screenshot: fm1-fmini-1EWI.webp
 
 Name: fm1-fmini-1EWI
 Version: 2.6.8

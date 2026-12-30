@@ -2,7 +2,7 @@
 # Tag: Firmware, Other
 # Type: FM1
 # Category: Synthesizer
-# fm1-FM1-DJ3000.webp
+# Screenshot: fm1-FM1-DJ3000.webp
 
 Name: fm1-FM1-DJ3000
 Version: 1.4
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Tue Dec 29 2026 Yann Collette <ycollette.nospam@free.fr> - 1.4-1.beta
-- update to Tue Dec 29 2026-1
+* Wed Dec 30 2026 Yann Collette <ycollette.nospam@free.fr> - 1.4-1.beta
+- update to Wed Dec 30 2026-1

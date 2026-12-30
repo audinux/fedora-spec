@@ -2,7 +2,7 @@
 # Tag: Firmware, Groove
 # Type: FM1
 # Category: Synthesizer
-# fm1-Dark_Matter_Techno_Patterns.webp
+# Screenshot: fm1-Dark_Matter_Techno_Patterns.webp
 
 Name: fm1-Dark_Matter_Techno_Patterns
 Version: 0.9.2

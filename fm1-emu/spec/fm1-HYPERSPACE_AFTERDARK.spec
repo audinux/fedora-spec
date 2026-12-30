@@ -2,7 +2,7 @@
 # Tag: Firmware, Groove
 # Type: FM1
 # Category: Synthesizer
-# fm1-HYPERSPACE_AFTERDARK.webp
+# Screenshot: fm1-HYPERSPACE_AFTERDARK.webp
 
 Name: fm1-HYPERSPACE_AFTERDARK
 Version: 0.1.0
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sun Dec 27 2026 Yann Collette <ycollette.nospam@free.fr> - 0.1.0-1
-- update to Sun Dec 27 2026-1
+* Wed Dec 30 2026 Yann Collette <ycollette.nospam@free.fr> - 0.1.0-1
+- update to Wed Dec 30 2026-1

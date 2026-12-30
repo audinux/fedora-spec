@@ -2,7 +2,7 @@
 # Tag: Firmware, Synthesizer
 # Type: FM1
 # Category: Synthesizer
-# fm1-Gravitone_Prism.webp
+# Screenshot: fm1-Gravitone_Prism.webp
 
 Name: fm1-Gravitone_Prism
 Version: 1.0.1

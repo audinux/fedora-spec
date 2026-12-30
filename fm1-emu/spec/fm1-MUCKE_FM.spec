@@ -2,7 +2,7 @@
 # Tag: Firmware, Groove
 # Type: FM1
 # Category: Synthesizer
-# fm1-MUCKE_FM.webp
+# Screenshot: fm1-MUCKE_FM.webp
 
 Name: fm1-MUCKE_FM
 Version: 0.9.0

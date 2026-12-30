@@ -2,7 +2,7 @@
 # Tag: Firmware, Groove
 # Type: FM1
 # Category: Synthesizer
-# fm1-UMBRAL_-_Melodic_Techno_Groovebox.webp
+# Screenshot: fm1-UMBRAL_-_Melodic_Techno_Groovebox.webp
 
 Name: fm1-UMBRAL_-_Melodic_Techno_Groovebox
 Version: 3.36

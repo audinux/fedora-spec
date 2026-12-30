@@ -2,7 +2,7 @@
 # Tag: Firmware, Synthesizer
 # Type: FM1
 # Category: Synthesizer
-# fm1-Sunset_Driver.webp
+# Screenshot: fm1-Sunset_Driver.webp
 
 Name: fm1-Sunset_Driver
 Version: 0.2
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Mon Dec 21 2026 Yann Collette <ycollette.nospam@free.fr> - 0.2-1
-- update to Mon Dec 21 2026-1
+* Wed Dec 30 2026 Yann Collette <ycollette.nospam@free.fr> - 0.2-1
+- update to Wed Dec 30 2026-1

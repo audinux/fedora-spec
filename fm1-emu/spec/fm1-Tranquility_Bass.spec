@@ -2,7 +2,7 @@
 # Tag: Firmware, Groove
 # Type: FM1
 # Category: Synthesizer
-# fm1-Tranquility_Bass.webp
+# Screenshot: fm1-Tranquility_Bass.webp
 
 Name: fm1-Tranquility_Bass
 Version: 0.9
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Tue Dec 22 2026 Yann Collette <ycollette.nospam@free.fr> - 0.9-1
-- update to Tue Dec 22 2026-1
+* Wed Dec 30 2026 Yann Collette <ycollette.nospam@free.fr> - 0.9-1
+- update to Wed Dec 30 2026-1

@@ -2,7 +2,7 @@
 # Tag: Firmware, Synthesizer
 # Type: FM1
 # Category: Synthesizer
-# fm1-ThereWolf.webp
+# Screenshot: fm1-ThereWolf.webp
 
 Name: fm1-ThereWolf
 Version: 0.11.2

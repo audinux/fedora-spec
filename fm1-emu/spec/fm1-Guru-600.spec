@@ -2,7 +2,7 @@
 # Tag: Firmware, Synthesizer
 # Type: FM1
 # Category: Synthesizer
-# fm1-Guru-600.webp
+# Screenshot: fm1-Guru-600.webp
 
 Name: fm1-Guru-600
 Version: 1.10.0

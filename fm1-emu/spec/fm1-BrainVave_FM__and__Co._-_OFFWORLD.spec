@@ -2,7 +2,7 @@
 # Tag: Firmware, Synthesizer
 # Type: FM1
 # Category: Synthesizer
-# fm1-BrainVave_FM__and__Co._-_OFFWORLD.webp
+# Screenshot: fm1-BrainVave_FM__and__Co._-_OFFWORLD.webp
 
 Name: fm1-BrainVave_FM__and__Co._-_OFFWORLD
 Version: 0.1.2
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Mon Dec 28 2026 Yann Collette <ycollette.nospam@free.fr> - 0.1.2-1.beta
-- update to Mon Dec 28 2026-1
+* Wed Dec 30 2026 Yann Collette <ycollette.nospam@free.fr> - 0.1.2-1.beta
+- update to Wed Dec 30 2026-1

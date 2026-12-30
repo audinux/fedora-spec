@@ -2,7 +2,7 @@
 # Tag: Firmware, Other
 # Type: FM1
 # Category: Synthesizer
-# fm1-TALA.webp
+# Screenshot: fm1-TALA.webp
 
 Name: fm1-TALA
 Version: 1.3
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Tue Dec 29 2026 Yann Collette <ycollette.nospam@free.fr> - 1.3-1
-- update to Tue Dec 29 2026-1
+* Wed Dec 30 2026 Yann Collette <ycollette.nospam@free.fr> - 1.3-1
+- update to Wed Dec 30 2026-1

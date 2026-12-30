@@ -2,7 +2,7 @@
 # Tag: Firmware, Synthesizer
 # Type: FM1
 # Category: Synthesizer
-# fm1-Uranus_16.webp
+# Screenshot: fm1-Uranus_16.webp
 
 Name: fm1-Uranus_16
 Version: 1.0.2

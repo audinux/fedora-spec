@@ -2,7 +2,7 @@
 # Tag: Firmware, Synthesizer
 # Type: FM1
 # Category: Synthesizer
-# fm1-STaR_FLEURX.webp
+# Screenshot: fm1-STaR_FLEURX.webp
 
 Name: fm1-STaR_FLEURX
 Version: 1.5.0

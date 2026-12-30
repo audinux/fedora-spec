@@ -2,7 +2,7 @@
 # Tag: Firmware, Tracker
 # Type: FM1
 # Category: Synthesizer
-# fm1-F8_Tracker.png
+# Screenshot: fm1-F8_Tracker.png
 
 Name: fm1-F8_Tracker
 Version: 0.1.7

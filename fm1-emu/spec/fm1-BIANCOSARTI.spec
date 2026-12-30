@@ -2,7 +2,7 @@
 # Tag: Firmware, Synthesizer
 # Type: FM1
 # Category: Synthesizer
-# fm1-BIANCOSARTI.png
+# Screenshot: fm1-BIANCOSARTI.png
 
 Name: fm1-BIANCOSARTI
 Version: 0.5
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Mon Dec 28 2026 Yann Collette <ycollette.nospam@free.fr> - 0.5-1.beta
-- update to Mon Dec 28 2026-1
+* Wed Dec 30 2026 Yann Collette <ycollette.nospam@free.fr> - 0.5-1.beta
+- update to Wed Dec 30 2026-1

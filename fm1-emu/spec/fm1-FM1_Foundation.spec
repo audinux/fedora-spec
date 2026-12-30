@@ -2,7 +2,7 @@
 # Tag: Firmware, Synthesizer
 # Type: FM1
 # Category: Synthesizer
-# fm1-FM1_Foundation.webp
+# Screenshot: fm1-FM1_Foundation.webp
 
 Name: fm1-FM1_Foundation
 Version: 1.1.0

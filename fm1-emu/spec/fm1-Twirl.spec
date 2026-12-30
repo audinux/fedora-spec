@@ -2,7 +2,7 @@
 # Tag: Firmware, Tracker
 # Type: FM1
 # Category: Synthesizer
-# fm1-Twirl.png
+# Screenshot: fm1-Twirl.png
 
 Name: fm1-Twirl
 Version: 0.4
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sun Dec 27 2026 Yann Collette <ycollette.nospam@free.fr> - 0.4-1
-- update to Sun Dec 27 2026-1
+* Wed Dec 30 2026 Yann Collette <ycollette.nospam@free.fr> - 0.4-1
+- update to Wed Dec 30 2026-1

@@ -2,7 +2,7 @@
 # Tag: Firmware, Groove
 # Type: FM1
 # Category: Synthesizer
-# fm1-SEIZE.webp
+# Screenshot: fm1-SEIZE.webp
 
 Name: fm1-SEIZE
 Version: 0.2.6

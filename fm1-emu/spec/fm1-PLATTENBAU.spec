@@ -2,7 +2,7 @@
 # Tag: Firmware, Groove
 # Type: FM1
 # Category: Synthesizer
-# fm1-PLATTENBAU.webp
+# Screenshot: fm1-PLATTENBAU.webp
 
 Name: fm1-PLATTENBAU
 Version: 0.1.3

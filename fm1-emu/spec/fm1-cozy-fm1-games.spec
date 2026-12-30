@@ -2,7 +2,7 @@
 # Tag: Firmware, Other
 # Type: FM1
 # Category: Synthesizer
-# fm1-cozy-fm1-games.webp
+# Screenshot: fm1-cozy-fm1-games.webp
 
 Name: fm1-cozy-fm1-games
 Version: 0.13.0

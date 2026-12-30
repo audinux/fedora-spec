@@ -2,7 +2,7 @@
 # Tag: Firmware, Groove
 # Type: FM1
 # Category: Synthesizer
-# fm1-FREITAKT.webp
+# Screenshot: fm1-FREITAKT.webp
 
 Name: fm1-FREITAKT
 Version: 1.2.0

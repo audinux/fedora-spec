@@ -2,7 +2,7 @@
 # Tag: Firmware, Groove
 # Type: FM1
 # Category: Synthesizer
-# fm1-Tandem.webp
+# Screenshot: fm1-Tandem.webp
 
 Name: fm1-Tandem
 Version: 0.1.2

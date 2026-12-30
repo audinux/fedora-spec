@@ -2,7 +2,7 @@
 # Tag: Firmware, Groove
 # Type: FM1
 # Category: Synthesizer
-# fm1-MBV-1.webp
+# Screenshot: fm1-MBV-1.webp
 
 Name: fm1-MBV-1
 Version: 1.0.2

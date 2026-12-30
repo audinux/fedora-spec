@@ -2,7 +2,7 @@
 # Tag: Firmware, Groove
 # Type: FM1
 # Category: Synthesizer
-# fm1-BRUSSELS.webp
+# Screenshot: fm1-BRUSSELS.webp
 
 Name: fm1-BRUSSELS
 Version: 0.9.3
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sun Dec 20 2026 Yann Collette <ycollette.nospam@free.fr> - 0.9.3-1
-- update to Sun Dec 20 2026-1
+* Wed Dec 30 2026 Yann Collette <ycollette.nospam@free.fr> - 0.9.3-1
+- update to Wed Dec 30 2026-1

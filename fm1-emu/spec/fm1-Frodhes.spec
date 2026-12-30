@@ -2,7 +2,7 @@
 # Tag: Firmware, Synthesizer
 # Type: FM1
 # Category: Synthesizer
-# fm1-Frodhes.webp
+# Screenshot: fm1-Frodhes.webp
 
 Name: fm1-Frodhes
 Version: 1.0.2

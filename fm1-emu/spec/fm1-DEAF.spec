@@ -2,7 +2,7 @@
 # Tag: Firmware, Chords
 # Type: FM1
 # Category: Synthesizer
-# fm1-DEAF.webp
+# Screenshot: fm1-DEAF.webp
 
 Name: fm1-DEAF
 Version: 1.0
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Mon Dec 21 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0-1.beta2
-- update to Mon Dec 21 2026-1
+* Wed Dec 30 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0-1.beta2
+- update to Wed Dec 30 2026-1

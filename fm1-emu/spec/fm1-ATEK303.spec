@@ -2,7 +2,7 @@
 # Tag: Firmware, Synthesizer
 # Type: FM1
 # Category: Synthesizer
-# fm1-ATEK303.webp
+# Screenshot: fm1-ATEK303.webp
 
 Name: fm1-ATEK303
 Version: 1.7.3

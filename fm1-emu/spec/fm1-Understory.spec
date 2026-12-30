@@ -2,7 +2,7 @@
 # Tag: Firmware, Drum
 # Type: FM1
 # Category: Synthesizer
-# fm1-Understory.webp
+# Screenshot: fm1-Understory.webp
 
 Name: fm1-Understory
 Version: 0.9.1

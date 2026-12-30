@@ -2,7 +2,7 @@
 # Tag: Firmware, Other
 # Type: FM1
 # Category: Synthesizer
-# fm1-AISLING_FX-1.webp
+# Screenshot: fm1-AISLING_FX-1.webp
 
 Name: fm1-AISLING_FX-1
 Version: 2.0

@@ -2,7 +2,7 @@
 # Tag: Firmware, Drum
 # Type: FM1
 # Category: Synthesizer
-# fm1-Come_and_Play.webp
+# Screenshot: fm1-Come_and_Play.webp
 
 Name: fm1-Come_and_Play
 Version: 2.6
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 2.6-1
-- update to Sat Dec 19 2026-1
+* Wed Dec 30 2026 Yann Collette <ycollette.nospam@free.fr> - 2.6-1
+- update to Wed Dec 30 2026-1

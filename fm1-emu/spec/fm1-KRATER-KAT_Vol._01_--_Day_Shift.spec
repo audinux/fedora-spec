@@ -2,7 +2,7 @@
 # Tag: Firmware, Groove
 # Type: FM1
 # Category: Synthesizer
-# fm1-KRATER-KAT_Vol._01_--_Day_Shift.webp
+# Screenshot: fm1-KRATER-KAT_Vol._01_--_Day_Shift.webp
 
 Name: fm1-KRATER-KAT_Vol._01_--_Day_Shift
 Version: 1.0.0
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Tue Dec 22 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0.0-1
-- update to Tue Dec 22 2026-1
+* Wed Dec 30 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0.0-1
+- update to Wed Dec 30 2026-1

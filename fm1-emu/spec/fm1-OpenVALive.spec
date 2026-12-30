@@ -2,7 +2,7 @@
 # Tag: Firmware, Groove
 # Type: FM1
 # Category: Synthesizer
-# fm1-OpenVALive.webp
+# Screenshot: fm1-OpenVALive.webp
 
 Name: fm1-OpenVALive
 Version: 0.3.7
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Mon Dec 21 2026 Yann Collette <ycollette.nospam@free.fr> - 0.3.7-1
-- update to Mon Dec 21 2026-1
+* Wed Dec 30 2026 Yann Collette <ycollette.nospam@free.fr> - 0.3.7-1
+- update to Wed Dec 30 2026-1

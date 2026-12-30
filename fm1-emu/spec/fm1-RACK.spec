@@ -2,7 +2,7 @@
 # Tag: Firmware, Groove
 # Type: FM1
 # Category: Synthesizer
-# fm1-RACK.webp
+# Screenshot: fm1-RACK.webp
 
 Name: fm1-RACK
 Version: 4.4

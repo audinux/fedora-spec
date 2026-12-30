@@ -2,7 +2,7 @@
 # Tag: Firmware, Synthesizer
 # Type: FM1
 # Category: Synthesizer
-# fm1-AISLING.webp
+# Screenshot: fm1-AISLING.webp
 
 Name: fm1-AISLING
 Version: 1.13.1

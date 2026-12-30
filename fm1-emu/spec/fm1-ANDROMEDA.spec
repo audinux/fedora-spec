@@ -1,13 +1,13 @@
 # Status: active
-# Tag: Firmware, Groove
+# Tag: Firmware, Synthesizer
 # Type: FM1
 # Category: Synthesizer
-# fm1-ANDROMEDA.webp
+# Screenshot: fm1-ANDROMEDA.webp
 
 Name: fm1-ANDROMEDA
 Version: 1.8.2
 Release: 1.an4.r10%{?dist}
-Summary: Ambient music that writes itself. Pick one of 13 moods and ALIGN builds a whole 4-track piece, always in key; AUTO keeps it growing from your own notes. A three-head SPACE TAPE echo with spring, SKY macros with ECLIPSE, and visions drawn live from the sound: cymatics, harmonograph, attractor, orrery
+Summary: A generative ambient synth with four tracks of pads, bells, bass and soft beats. Choose from 13 moods, create evolving music that stays in key, and play along through tape echo. Explore 60 sounds arranged as a star map.
 License: GPL-3.0
 URL: https://github.com/drophlex/ANDROMEDAFM1
 ExclusiveArch: x86_64 aarch64
@@ -20,7 +20,7 @@ BuildArch: noarch
 Source0: https://thefirmwarehub.com/fw/andromeda-1.8.2-an4-r10.fwsc
 
 %description
-Ambient music that writes itself. Pick one of 13 moods and ALIGN builds a whole 4-track piece, always in key; AUTO keeps it growing from your own notes. A three-head SPACE TAPE echo with spring, SKY macros with ECLIPSE, and visions drawn live from the sound: cymatics, harmonograph, attractor, orrery
+A generative ambient synth with four tracks of pads, bells, bass and soft beats. Choose from 13 moods, create evolving music that stays in key, and play along through tape echo. Explore 60 sounds arranged as a star map.
 
 %prep
 %setup -T -c -n fm1-%{name}
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Mon Dec 28 2026 Yann Collette <ycollette.nospam@free.fr> - 1.8.2-1.an4.r10
-- update to Mon Dec 28 2026-1
+* Wed Dec 30 2026 Yann Collette <ycollette.nospam@free.fr> - 1.8.2-1.an4.r10
+- update to Wed Dec 30 2026-1

@@ -2,7 +2,7 @@
 # Tag: Firmware, Other
 # Type: FM1
 # Category: Synthesizer
-# fm1-Radio_To_Drone.webp
+# Screenshot: fm1-Radio_To_Drone.webp
 
 Name: fm1-Radio_To_Drone
 Version: 1.4.0
