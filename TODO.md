@@ -567,6 +567,7 @@
 | altar                                    | https://github.com/iamlamprey/altar                                                                                                                         |
 | Gridline                                 | https://github.com/lolitemaultes/Gridline                                                                                                                   |
 | cantus-daw                               | https://github.com/luis314159/cantus-daw                                                                                                                    |
+| feathers                                 | https://github.com/owlet-labs/feathers                                                                                                                      |
 
 Check the following URL:
 - https://github.com/jmantra/LogicalArdour
