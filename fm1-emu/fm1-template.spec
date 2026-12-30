@@ -2,7 +2,7 @@
 # Tag: Firmware, <CATEGORY>
 # Type: FM1
 # Category: Synthesizer
-# <IMAGE>
+# Screenshot: <IMAGE>
 
 Name: fm1-<NAME>
 Version: <VERSION>
