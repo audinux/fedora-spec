@@ -118,6 +118,9 @@ install -m 755 -d %{buildroot}/%{_datadir}/%{name}/
 install -m 755 -d %{buildroot}/%{_datadir}/%{name}/examples/
 cp -ra examples/* %{buildroot}/%{_datadir}/%{name}/examples/
 
+install -m 755 -d %{buildroot}/%{_datadir}/%{name}/libraries/
+cp -ra libraries/* %{buildroot}/%{_datadir}/%{name}/libraries/
+
 # Install icon
 install -m 755 -d %{buildroot}/%{_datadir}/pixmaps/
 cp assets/hydra.png %{buildroot}/%{_datadir}/pixmaps/
@@ -155,6 +158,7 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}.desktop
 %{_bindir}/hydra-plugin
 %{_bindir}/hydra-mcp
 %{_datadir}/%{name}/examples/*
+%{_datadir}/%{name}/libraries/*
 %{_datadir}/icons/hicolor/scalable/apps/*
 %{_datadir}/pixmaps/*
 %{_datadir}/applications/*
