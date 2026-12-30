@@ -5,7 +5,7 @@
 # fm1-FM1_Foundation.webp
 
 Name: fm1-FM1_Foundation
-Version: 1.0.9
+Version: 1.1.0
 Release: 1%{?dist}
 Summary: Build polished FM-1 instruments faster with Foundation's responsive accelerating encoders, reusable page families, consistent navigation and LED behavior, and developer diagnostics—built on Charles Vestal's open-source fm1-base.
 License: MPL-2.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/foundation-1.0.9.fwsc
+Source0: https://thefirmwarehub.com/fw/foundation-1.1.0.fwsc
 
 %description
 Build polished FM-1 instruments faster with Foundation's responsive accelerating encoders, reusable page families, consistent navigation and LED behavior, and developer diagnostics—built on Charles Vestal's open-source fm1-base.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sun Dec 27 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0.9-1
-- update to Sun Dec 27 2026-1
+* Wed Dec 30 2026 Yann Collette <ycollette.nospam@free.fr> - 1.1.0-1
+- update to Wed Dec 30 2026-1

@@ -5,9 +5,9 @@
 # fm1-AMASS-20.webp
 
 Name: fm1-AMASS-20
-Version: 1.2.1
+Version: 1.3
 Release: 1%{?dist}
-Summary: AMASS-20 is an independent digital replica of the Korg MS-20 for the FM-1. Explore 48 sounds and 10 guided patch recipes. Trace cables, probe virtual voltages and use the external signal processor to turn USB audio into pitch and triggers. Save your MIDI settings for the next session.
+Summary: AMASS-20 brings an MS-20 inspired patchbay and 15 alternate synth engines to the FM-1. Browse 63 factory sounds by category or engine, preview the wiring and switch engines without losing your edits. Save up to 16 patches with their synth and cables.
 License: MPL-2.0
 URL: https://github.com/krachmaninoff/amass-20
 ExclusiveArch: x86_64 aarch64
@@ -17,10 +17,10 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/amass20-1.2.1.fwsc
+Source0: https://thefirmwarehub.com/fw/amass20-1.3.fwsc
 
 %description
-AMASS-20 is an independent digital replica of the Korg MS-20 for the FM-1. Explore 48 sounds and 10 guided patch recipes. Trace cables, probe virtual voltages and use the external signal processor to turn USB audio into pitch and triggers. Save your MIDI settings for the next session.
+AMASS-20 brings an MS-20 inspired patchbay and 15 alternate synth engines to the FM-1. Browse 63 factory sounds by category or engine, preview the wiring and switch engines without losing your edits. Save up to 16 patches with their synth and cables.
 
 %prep
 %setup -T -c -n fm1-%{name}
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sun Dec 27 2026 Yann Collette <ycollette.nospam@free.fr> - 1.2.1-1
-- update to Sun Dec 27 2026-1
+* Wed Dec 30 2026 Yann Collette <ycollette.nospam@free.fr> - 1.3-1
+- update to Wed Dec 30 2026-1

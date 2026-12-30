@@ -5,9 +5,9 @@
 # fm1-GRAVEDRIFT.webp
 
 Name: fm1-GRAVEDRIFT
-Version: 4.4
+Version: 4.5
 Release: 1%{?dist}
-Summary: A haunted dungeon synth, made from GHOULBOX by Jason Persinger. Nola Drift adds her own voice as an instrument, old horns, an accordion, a bone flute and wine glasses, a reverb that blooms, 64 patterns in 4 banks, and a sequencer that answers your phrases and brings deleted notes back as ghosts.
+Summary: Play, and SEANCE remembers it, even if you weren't recording. HAUNT brings deleted notes back as ghosts. ANSWER replies to your phrases, MUTATE reshapes your rhythm. With Nola Drift's own voice, a bone flute, wine glasses, a blooming reverb and 64 patterns. Made from GHOULBOX by Jason Persinger.
 License: GPL-3.0
 URL: https://github.com/SammiBabe666/gravedrift
 ExclusiveArch: x86_64 aarch64
@@ -17,10 +17,10 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/gravedrift-4.4.fwsc
+Source0: https://thefirmwarehub.com/fw/gravedrift-4.5.fwsc
 
 %description
-A haunted dungeon synth, made from GHOULBOX by Jason Persinger. Nola Drift adds her own voice as an instrument, old horns, an accordion, a bone flute and wine glasses, a reverb that blooms, 64 patterns in 4 banks, and a sequencer that answers your phrases and brings deleted notes back as ghosts.
+Play, and SEANCE remembers it, even if you weren't recording. HAUNT brings deleted notes back as ghosts. ANSWER replies to your phrases, MUTATE reshapes your rhythm. With Nola Drift's own voice, a bone flute, wine glasses, a blooming reverb and 64 patterns. Made from GHOULBOX by Jason Persinger.
 
 %prep
 %setup -T -c -n fm1-%{name}
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Tue Dec 29 2026 Yann Collette <ycollette.nospam@free.fr> - 4.4-1
-- update to Tue Dec 29 2026-1
+* Wed Dec 30 2026 Yann Collette <ycollette.nospam@free.fr> - 4.5-1
+- update to Wed Dec 30 2026-1

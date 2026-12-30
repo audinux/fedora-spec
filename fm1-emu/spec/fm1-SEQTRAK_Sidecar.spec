@@ -5,7 +5,7 @@
 # fm1-SEQTRAK_Sidecar.webp
 
 Name: fm1-SEQTRAK_Sidecar
-Version: 0.17.0
+Version: 0.18.0
 Release: 1%{?dist}
 Summary: Turns the FM-1 into a hands-on controller for the Yamaha SEQTRAK: mute the 11 tracks on the black keys, mix, play and edit sounds, copy patterns, all with names and values on screen. It makes no sound of its own: you need a SEQTRAK, connected by USB-C.
 License: MPL-2.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/seqtraksidecar-0.17.0.fwsc
+Source0: https://thefirmwarehub.com/fw/seqtraksidecar-0.18.0.fwsc
 
 %description
 Turns the FM-1 into a hands-on controller for the Yamaha SEQTRAK: mute the 11 tracks on the black keys, mix, play and edit sounds, copy patterns, all with names and values on screen. It makes no sound of its own: you need a SEQTRAK, connected by USB-C.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Tue Dec 29 2026 Yann Collette <ycollette.nospam@free.fr> - 0.17.0-1
-- update to Tue Dec 29 2026-1
+* Wed Dec 30 2026 Yann Collette <ycollette.nospam@free.fr> - 0.18.0-1
+- update to Wed Dec 30 2026-1

@@ -5,8 +5,8 @@
 # fm1-FREITAKT.webp
 
 Name: fm1-FREITAKT
-Version: 1.1.0
-Release: 1%{?dist}
+Version: 1.2.0
+Release: 1.beta%{?dist}
 Summary: Play the FM-1 like an Elektron box: scenes A/B with a crossfader, parameter slides that glide every machine's notes and knobs, machine locks and free polymeter/polyrhythm up to 1024 steps
 License: GPL-3.0
 URL: https://github.com/StripedBear/freitakt
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/freitakt-1.1.0.fwsc
+Source0: https://thefirmwarehub.com/fw/freitakt-1.2.0-beta.fwsc
 
 %description
 Play the FM-1 like an Elektron box: scenes A/B with a crossfader, parameter slides that glide every machine's notes and knobs, machine locks and free polymeter/polyrhythm up to 1024 steps
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 1.1.0-1
-- update to Sat Dec 19 2026-1
+* Wed Dec 30 2026 Yann Collette <ycollette.nospam@free.fr> - 1.2.0-1.beta
+- update to Wed Dec 30 2026-1

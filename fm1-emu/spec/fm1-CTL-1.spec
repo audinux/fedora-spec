@@ -4,7 +4,7 @@
 # Category: Synthesizer
 
 Name: fm1-CTL-1
-Version: 1.1.1
+Version: 1.2
 Release: 1%{?dist}
 Summary: A MIDI controller: notes in any scale with its chords on the black keys, four banks of knobs, an arpeggiator and Euclidean drums, with General MIDI sounds of its own when nothing is connected.
 License: MPL-2.0
@@ -16,7 +16,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/ctl-1.1.1.fwsc
+Source0: https://thefirmwarehub.com/fw/ctl-1.2.fwsc
 
 %description
 A MIDI controller: notes in any scale with its chords on the black keys, four banks of knobs, an arpeggiator and Euclidean drums, with General MIDI sounds of its own when nothing is connected.
@@ -33,5 +33,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 1.1.1-1
-- update to Sat Dec 19 2026-1
+* Wed Dec 30 2026 Yann Collette <ycollette.nospam@free.fr> - 1.2-1
+- update to Wed Dec 30 2026-1

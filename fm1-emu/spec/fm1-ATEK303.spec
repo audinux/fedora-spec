@@ -5,9 +5,9 @@
 # fm1-ATEK303.webp
 
 Name: fm1-ATEK303
-Version: 1.6.1
+Version: 1.7.3
 Release: 1%{?dist}
-Summary: A TB-303 style acid synth with its own pattern generator: press PLAY and a line plays. Generate, mutate and undo patterns up to 64 steps, edit steps in a piano roll, add drive, chorus, synced delay and plate reverb. The ATEK303 engine from VCV Rack with 14 oscillators and its fine tuning, 15…
+Summary: A TB-303 style acid synth with its own pattern generator: press PLAY and a line plays. Step sequencer with step locks, loops, EUCLID and TURING, 46 scales, 14 oscillators, two LFOs, drive, chorus, phaser, delay and reverb. Two banks of 64 patterns, MIDI in, out and clock, and a web editor.
 License: GPL-3.0
 URL: https://github.com/animatek/FM1-Animatek
 ExclusiveArch: x86_64 aarch64
@@ -17,10 +17,10 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/atek303-1.6.1.fwsc
+Source0: https://thefirmwarehub.com/fw/atek303-1.7.3.fwsc
 
 %description
-A TB-303 style acid synth with its own pattern generator: press PLAY and a line plays. Generate, mutate and undo patterns up to 64 steps, edit steps in a piano roll, add drive, chorus, synced delay and plate reverb. The ATEK303 engine from VCV Rack with 14 oscillators and its fine tuning, 15…
+A TB-303 style acid synth with its own pattern generator: press PLAY and a line plays. Step sequencer with step locks, loops, EUCLID and TURING, 46 scales, 14 oscillators, two LFOs, drive, chorus, phaser, delay and reverb. Two banks of 64 patterns, MIDI in, out and clock, and a web editor.
 
 %prep
 %setup -T -c -n fm1-%{name}
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Sat Dec 19 2026 Yann Collette <ycollette.nospam@free.fr> - 1.6.1-1
-- update to Sat Dec 19 2026-1
+* Wed Dec 30 2026 Yann Collette <ycollette.nospam@free.fr> - 1.7.3-1
+- update to Wed Dec 30 2026-1
