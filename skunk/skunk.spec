@@ -4,7 +4,7 @@
 # Category: Effect
 
 Name: skunk
-Version: 2.2.2
+Version: 2.2.3
 Release: 1%{?dist}
 Summary: Free & open-source guitar amp simulator
 License: AGPL-3.0-or-later
@@ -112,6 +112,9 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}.desktop
 %{_libdir}/vst3/*
 
 %changelog
+* Wed Dec 30 2026 Yann Collette <ycollette.nospam@free.fr> - 2.2.3-1
+- updated to 2.2.3-1
+
 * Sun Dec 27 2026 Yann Collette <ycollette.nospam@free.fr> - 2.2.2-1
 - updated to 2.2.2-1
 
