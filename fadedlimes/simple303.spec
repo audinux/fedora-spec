@@ -4,7 +4,7 @@
 # Category: Synthesizer
 
 Name: simple303
-Version: 1.0.0
+Version: 1.1.0
 Release: 1%{?dist}
 Summary: Simple multi-platform virtual TB-303
 License: MIT
@@ -14,7 +14,7 @@ ExclusiveArch: x86_64 aarch64
 Vendor:       Audinux
 Distribution: Audinux
 
-Source0: https://github.com/Fadedlimes/Simple303/archive/refs/tags/v%{version}.tar.gz#/%{name}-%{version}.tar.gz
+Source0: https://github.com/Fadedlimes/Simple303/archive/refs/tags/%{version}.tar.gz#/%{name}-%{version}.tar.gz
 
 BuildRequires: gcc gcc-c++
 BuildRequires: cmake
@@ -72,5 +72,8 @@ cp -vfr %{__cmake_builddir}/Simple303_artefacts/VST3/* %{buildroot}/%{_libdir}/v
 %{_libdir}/vst3/*
 
 %changelog
+* Thu Dec 31 2026 Yann Collette <ycollette.nospam@free.fr> - 1.1.0-1
+- update to 1.1.0-1
+
 * Sun Sep 06 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0.0-1
 - Initial spec file
