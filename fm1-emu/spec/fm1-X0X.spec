@@ -4,7 +4,7 @@
 # Category: Synthesizer
 
 Name: fm1-X0X
-Version: 1.3.1
+Version: 1.4
 Release: 1%{?dist}
 Summary: A groovebox: 909 and 808 drums, two 303s with TB-3PO, a breakbeat generator and song mode.
 License: GPL-3.0
@@ -16,7 +16,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/x0x-1.3.1.fwsc
+Source0: https://thefirmwarehub.com/fw/x0x-1.4.fwsc
 
 %description
 A groovebox: 909 and 808 drums, two 303s with TB-3PO, a breakbeat generator and song mode.
@@ -33,5 +33,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Wed Dec 30 2026 Yann Collette <ycollette.nospam@free.fr> - 1.3.1-1
-- update to Wed Dec 30 2026-1
+* Thu Dec 31 2026 Yann Collette <ycollette.nospam@free.fr> - 1.4-1
+- update to Thu Dec 31 2026-1

@@ -5,9 +5,9 @@
 # Screenshot: fm1-KARMA.webp
 
 Name: fm1-KARMA
-Version: 3.2
+Version: 3.2.1
 Release: 1%{?dist}
-Summary: A four-track groovebox: an acid bass or a Juno-style poly, physical modelling, two dozen synthesis models and a drum synth. A 64-step sequencer with song mode, generators that write parts on one chord plan, pixel characters, and USB audio with six stems, MIDI out and DAW sync.
+Summary: A four-track groovebox: acid bass, Juno-style poly, physical modelling, two dozen synthesis models and a drum synth. Record into it over USB or Bluetooth, slice it, or sing through the vocoder. A 64-step sequencer with song mode, generators that write parts, Bluetooth MIDI and stems over USB.
 License: GPL-3.0
 URL: https://github.com/eatyourgreensstudio-dotcom/karma-fm1
 ExclusiveArch: x86_64 aarch64
@@ -17,10 +17,10 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/karma-3.2.fwsc
+Source0: https://thefirmwarehub.com/fw/karma-3.2.1.fwsc
 
 %description
-A four-track groovebox: an acid bass or a Juno-style poly, physical modelling, two dozen synthesis models and a drum synth. A 64-step sequencer with song mode, generators that write parts on one chord plan, pixel characters, and USB audio with six stems, MIDI out and DAW sync.
+A four-track groovebox: acid bass, Juno-style poly, physical modelling, two dozen synthesis models and a drum synth. Record into it over USB or Bluetooth, slice it, or sing through the vocoder. A 64-step sequencer with song mode, generators that write parts, Bluetooth MIDI and stems over USB.
 
 %prep
 %setup -T -c -n fm1-%{name}
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Wed Dec 30 2026 Yann Collette <ycollette.nospam@free.fr> - 3.2-1
-- update to Wed Dec 30 2026-1
+* Thu Dec 31 2026 Yann Collette <ycollette.nospam@free.fr> - 3.2.1-1
+- update to Thu Dec 31 2026-1

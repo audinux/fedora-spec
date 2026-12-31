@@ -4,7 +4,7 @@
 # Category: Synthesizer
 
 Name: fm1-Polly
-Version: 0.6.5
+Version: 0.7
 Release: 1%{?dist}
 Summary: A pocket arranger after the QY70: pick a style, play three keys for a chord and a band of eight follows, songs from sections, General MIDI sounds from Sonivox EAS, and a General MIDI module over MIDI in.
 License: GPL-3.0
@@ -16,7 +16,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/polly-0.6.5.fwsc
+Source0: https://thefirmwarehub.com/fw/polly-0.7.fwsc
 
 %description
 A pocket arranger after the QY70: pick a style, play three keys for a chord and a band of eight follows, songs from sections, General MIDI sounds from Sonivox EAS, and a General MIDI module over MIDI in.
@@ -33,5 +33,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Wed Dec 30 2026 Yann Collette <ycollette.nospam@free.fr> - 0.6.5-1
-- update to Wed Dec 30 2026-1
+* Thu Dec 31 2026 Yann Collette <ycollette.nospam@free.fr> - 0.7-1
+- update to Thu Dec 31 2026-1

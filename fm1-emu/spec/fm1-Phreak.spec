@@ -1,13 +1,13 @@
 # Status: active
-# Tag: Firmware, Synthesizer
+# Tag: Firmware, Groove
 # Type: FM1
 # Category: Synthesizer
 # Screenshot: fm1-Phreak.webp
 
 Name: fm1-Phreak
-Version: 0.9.216
+Version: 0.9.220
 Release: 1%{?dist}
-Summary: Dub techno and drum machine firmware: stabs, chord and metal voices, an eight-lane drum rack with its own machines and step locks, a chord generator, dub delay and three LFOs. Based on Felucca.
+Summary: Groovebox for the FM-1: an 8-track drum rack with 23 synthesized machines (kicks, snares, metal, industrial) and 3 synth voices (stabs, FM, 303 acid, metal, analog). Deep editing, an advanced step sequencer with its own length, divider and probability per track, parameter locks, ratchets, slides…
 License: GPL-3.0
 URL: https://github.com/Phreak-o-Mat/Phreak
 ExclusiveArch: x86_64 aarch64
@@ -17,10 +17,10 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/phreak-0.9.216.fwsc
+Source0: https://thefirmwarehub.com/fw/phreak-0.9.220.fwsc
 
 %description
-Dub techno and drum machine firmware: stabs, chord and metal voices, an eight-lane drum rack with its own machines and step locks, a chord generator, dub delay and three LFOs. Based on Felucca.
+Groovebox for the FM-1: an 8-track drum rack with 23 synthesized machines (kicks, snares, metal, industrial) and 3 synth voices (stabs, FM, 303 acid, metal, analog). Deep editing, an advanced step sequencer with its own length, divider and probability per track, parameter locks, ratchets, slides…
 
 %prep
 %setup -T -c -n fm1-%{name}
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Wed Dec 30 2026 Yann Collette <ycollette.nospam@free.fr> - 0.9.216-1
-- update to Wed Dec 30 2026-1
+* Thu Dec 31 2026 Yann Collette <ycollette.nospam@free.fr> - 0.9.220-1
+- update to Thu Dec 31 2026-1

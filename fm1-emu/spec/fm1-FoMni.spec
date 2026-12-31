@@ -4,7 +4,7 @@
 # Category: Synthesizer
 
 Name: fm1-FoMni
-Version: 0.5.1
+Version: 0.5.2
 Release: 1%{?dist}
 Summary: A chord harp inspired by the Omnichord: strum the white keys, pick chords on the black ones.
 License: GPL-3.0
@@ -16,7 +16,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/fomni-0.5.1.fwsc
+Source0: https://thefirmwarehub.com/fw/fomni-0.5.2.fwsc
 
 %description
 A chord harp inspired by the Omnichord: strum the white keys, pick chords on the black ones.
@@ -33,5 +33,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Wed Dec 30 2026 Yann Collette <ycollette.nospam@free.fr> - 0.5.1-1
-- update to Wed Dec 30 2026-1
+* Thu Dec 31 2026 Yann Collette <ycollette.nospam@free.fr> - 0.5.2-1
+- update to Thu Dec 31 2026-1

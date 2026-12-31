@@ -5,7 +5,7 @@
 # Screenshot: fm1-Guru-600.webp
 
 Name: fm1-Guru-600
-Version: 1.10.0
+Version: 1.10.1
 Release: 1%{?dist}
 Summary: Updating from 1.6 or older? Install from the Guru-600 website or GitHub. FM-1 becomes Prophet-600. New in 1.10: six tracks, a six-column mixer, MIDI on six channels. 8 projects, 126 patterns, songs, chord follow, drum tuning; MIDI over Wi-Fi, Bluetooth MIDI and keyboard, Ableton Link. 322 sounds…
 License: GPL-3.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/guru600-1.10.0.fwsc
+Source0: https://thefirmwarehub.com/fw/guru600-1.10.1.fwsc
 
 %description
 Updating from 1.6 or older? Install from the Guru-600 website or GitHub. FM-1 becomes Prophet-600. New in 1.10: six tracks, a six-column mixer, MIDI on six channels. 8 projects, 126 patterns, songs, chord follow, drum tuning; MIDI over Wi-Fi, Bluetooth MIDI and keyboard, Ableton Link. 322 sounds…
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Wed Dec 30 2026 Yann Collette <ycollette.nospam@free.fr> - 1.10.0-1
-- update to Wed Dec 30 2026-1
+* Thu Dec 31 2026 Yann Collette <ycollette.nospam@free.fr> - 1.10.1-1
+- update to Thu Dec 31 2026-1

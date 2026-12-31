@@ -5,9 +5,9 @@
 # Screenshot: fm1-FM1-DJ3000.webp
 
 Name: fm1-FM1-DJ3000
-Version: 1.4
+Version: 2.0
 Release: 1.beta%{?dist}
-Summary: One DJ deck per FM-1 for rekordbox MP3s from a USB stick or a Mac: hot cues, loops, key lock. Up to six share one beat over WiFi (two tested). Made from DJ-FM 1500 by Francisco Outón. Presented by Element 83, a Bass Music Producer/DJ from the Pacific Northwest USA.
+Summary: Two pieces of gear, one firmware: choose DJ DECK or JAM FADER at power-on. Play rekordbox MP3s with hot cues, loops and key lock, in sync with other FM-1s over WiFi, or crossfade their decks from the keys. Presented by Element 83, Pacific Northwest USA. From DJ-FM 1500 by Francisco Outón.
 License: MPL-2.0
 URL: https://github.com/Element83-music/fm1-dj3000
 ExclusiveArch: x86_64 aarch64
@@ -17,10 +17,10 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/fm1dj3000-1.4-beta.fwsc
+Source0: https://thefirmwarehub.com/fw/fm1dj3000-2.0-beta.fwsc
 
 %description
-One DJ deck per FM-1 for rekordbox MP3s from a USB stick or a Mac: hot cues, loops, key lock. Up to six share one beat over WiFi (two tested). Made from DJ-FM 1500 by Francisco Outón. Presented by Element 83, a Bass Music Producer/DJ from the Pacific Northwest USA.
+Two pieces of gear, one firmware: choose DJ DECK or JAM FADER at power-on. Play rekordbox MP3s with hot cues, loops and key lock, in sync with other FM-1s over WiFi, or crossfade their decks from the keys. Presented by Element 83, Pacific Northwest USA. From DJ-FM 1500 by Francisco Outón.
 
 %prep
 %setup -T -c -n fm1-%{name}
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Wed Dec 30 2026 Yann Collette <ycollette.nospam@free.fr> - 1.4-1.beta
-- update to Wed Dec 30 2026-1
+* Thu Dec 31 2026 Yann Collette <ycollette.nospam@free.fr> - 2.0-1.beta
+- update to Thu Dec 31 2026-1

@@ -5,7 +5,7 @@
 # Screenshot: fm1-SUM-1.webp
 
 Name: fm1-SUM-1
-Version: 0.14.1
+Version: 0.14.2
 Release: 1%{?dist}
 Summary: 4-channel USB audio mixer & 4-port USB-MIDI controller with 3-band EQ, 16 FX (Vocoder, Auto-Tune, Choir, Anti-Feedback, reverb, dub echo, ducker), Quick Mix scenes, tuner, CC banks/MULTI/Hold/Layer, bidirectional BLE/USB MIDI, and a self-hosted + offline PWA web companion.
 License: MPL-2.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/sum1-0.14.1.fwsc
+Source0: https://thefirmwarehub.com/fw/sum1-0.14.2.fwsc
 
 %description
 4-channel USB audio mixer & 4-port USB-MIDI controller with 3-band EQ, 16 FX (Vocoder, Auto-Tune, Choir, Anti-Feedback, reverb, dub echo, ducker), Quick Mix scenes, tuner, CC banks/MULTI/Hold/Layer, bidirectional BLE/USB MIDI, and a self-hosted + offline PWA web companion.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Wed Dec 30 2026 Yann Collette <ycollette.nospam@free.fr> - 0.14.1-1
-- update to Wed Dec 30 2026-1
+* Thu Dec 31 2026 Yann Collette <ycollette.nospam@free.fr> - 0.14.2-1
+- update to Thu Dec 31 2026-1

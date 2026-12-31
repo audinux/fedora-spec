@@ -5,7 +5,7 @@
 # Screenshot: fm1-ThereWolf.webp
 
 Name: fm1-ThereWolf
-Version: 0.11.2
+Version: 0.12.0
 Release: 1%{?dist}
 Summary: An air theremin. Tilt an Android phone like a wand, play with a bare hand over its camera, or hover over the FM-1's own keys. Solo over songs it writes in twelve genres, strum strings in the air, sing chords, or scan a face and play its shape. Sixteen voices, and a browser version to try first.
 License: MPL-2.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/therewolf-0.11.2.fwsc
+Source0: https://thefirmwarehub.com/fw/therewolf-0.12.0.fwsc
 
 %description
 An air theremin. Tilt an Android phone like a wand, play with a bare hand over its camera, or hover over the FM-1's own keys. Solo over songs it writes in twelve genres, strum strings in the air, sing chords, or scan a face and play its shape. Sixteen voices, and a browser version to try first.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Wed Dec 30 2026 Yann Collette <ycollette.nospam@free.fr> - 0.11.2-1
-- update to Wed Dec 30 2026-1
+* Thu Dec 31 2026 Yann Collette <ycollette.nospam@free.fr> - 0.12.0-1
+- update to Thu Dec 31 2026-1

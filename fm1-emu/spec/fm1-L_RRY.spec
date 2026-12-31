@@ -5,9 +5,9 @@
 # Screenshot: fm1-L_RRY.webp
 
 Name: fm1-L_RRY
-Version: 0.3.3
-Release: 1.beta%{?dist}
-Summary: A stereo-field morphing synth. Five sources, two filters and two stereo dirt stages, each with its own pan, in 9 filter routings. True stereo chorus, delay and reverb keep every sound where it sits. A morph glides between two versions of every patch. 12-slot mod matrix. Best with headphones.
+Version: 1.0
+Release: 1%{?dist}
+Summary: Five sound sources, two filters, two dirt stages, and MORPH to glide between two versions of every patch. And you can pan every part of the sound. Best with headphones.
 License: GPL-3.0
 URL: https://github.com/oscillr/LRRY
 ExclusiveArch: x86_64 aarch64
@@ -17,10 +17,10 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/lrry-0.3.3-beta.fwsc
+Source0: https://thefirmwarehub.com/fw/lrry-1.0.fwsc
 
 %description
-A stereo-field morphing synth. Five sources, two filters and two stereo dirt stages, each with its own pan, in 9 filter routings. True stereo chorus, delay and reverb keep every sound where it sits. A morph glides between two versions of every patch. 12-slot mod matrix. Best with headphones.
+Five sound sources, two filters, two dirt stages, and MORPH to glide between two versions of every patch. And you can pan every part of the sound. Best with headphones.
 
 %prep
 %setup -T -c -n fm1-%{name}
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Wed Dec 30 2026 Yann Collette <ycollette.nospam@free.fr> - 0.3.3-1.beta
-- update to Wed Dec 30 2026-1
+* Thu Dec 31 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0-1
+- update to Thu Dec 31 2026-1

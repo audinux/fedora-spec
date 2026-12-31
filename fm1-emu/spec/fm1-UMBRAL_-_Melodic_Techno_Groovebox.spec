@@ -5,7 +5,7 @@
 # Screenshot: fm1-UMBRAL_-_Melodic_Techno_Groovebox.webp
 
 Name: fm1-UMBRAL_-_Melodic_Techno_Groovebox
-Version: 3.36
+Version: 3.48
 Release: 1%{?dist}
 Summary: Press PLAY and let the music unfold. UMBRAL turns your FM-1 into a self-playing melodic techno groovebox: drums, bass, synth and pads, always in key. Shape it with TENSION and SPACE, play chords and melodies, hold REC to build and release for the drop. Four sonic worlds. One instrument. All live.
 License: MPL-2.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/umbralmelodictechnogroov-3.36.fwsc
+Source0: https://thefirmwarehub.com/fw/umbralmelodictechnogroov-3.48.fwsc
 
 %description
 Press PLAY and let the music unfold. UMBRAL turns your FM-1 into a self-playing melodic techno groovebox: drums, bass, synth and pads, always in key. Shape it with TENSION and SPACE, play chords and melodies, hold REC to build and release for the drop. Four sonic worlds. One instrument. All live.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Wed Dec 30 2026 Yann Collette <ycollette.nospam@free.fr> - 3.36-1
-- update to Wed Dec 30 2026-1
+* Thu Dec 31 2026 Yann Collette <ycollette.nospam@free.fr> - 3.48-1
+- update to Thu Dec 31 2026-1

@@ -5,9 +5,9 @@
 # Screenshot: fm1-MBV-1.webp
 
 Name: fm1-MBV-1
-Version: 1.0.2
+Version: 1.0.4
 Release: 1%{?dist}
-Summary: A six-track shoegaze groovebox for the FM-1. Record a loop, double a part and change the ending. Queue scenes or switch songs on the next bar. Run glide guitar through reverse reverb and fuzz, or start with 32 editable songs, 256 sounds, 36 kits and 200 beats.
+Summary: A six-track shoegaze groovebox for the FM-1. Follow the sequence on the illuminated keys while you play. Layer reverse swells, fuzz and reverb across six pedals. Includes 256 sounds, 36 calibrated kits and 32 editable songs.
 License: GPL-3.0
 URL: https://github.com/krachmaninoff/MBV-1
 ExclusiveArch: x86_64 aarch64
@@ -17,10 +17,10 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/mbv1-1.0.2.fwsc
+Source0: https://thefirmwarehub.com/fw/mbv1-1.0.4.fwsc
 
 %description
-A six-track shoegaze groovebox for the FM-1. Record a loop, double a part and change the ending. Queue scenes or switch songs on the next bar. Run glide guitar through reverse reverb and fuzz, or start with 32 editable songs, 256 sounds, 36 kits and 200 beats.
+A six-track shoegaze groovebox for the FM-1. Follow the sequence on the illuminated keys while you play. Layer reverse swells, fuzz and reverb across six pedals. Includes 256 sounds, 36 calibrated kits and 32 editable songs.
 
 %prep
 %setup -T -c -n fm1-%{name}
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Wed Dec 30 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0.2-1
-- update to Wed Dec 30 2026-1
+* Thu Dec 31 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0.4-1
+- update to Thu Dec 31 2026-1

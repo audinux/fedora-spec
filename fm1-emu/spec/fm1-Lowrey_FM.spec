@@ -5,8 +5,8 @@
 # Screenshot: fm1-Lowrey_FM.webp
 
 Name: fm1-Lowrey_FM
-Version: 1.3
-Release: 1.beta%{?dist}
+Version: 1.4
+Release: 1%{?dist}
 Summary: A Lowrey home-organ firmware: the Lowrey, THRIFT and GLITCH organ banks, a Farfisa Compact (after Combo Model F) and a Hammond in an organs mode, SHAPES, a sampled xylophone, a Pocket Piano bank and OMNI, an Omnichord with a strum plate, plus a rhythm unit with built-in beats, a Volca-style drum…
 License: GPL-3.0
 URL: https://github.com/dialAdrone/Lowrey-FM-v-1.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/lowreyfmv11-1.3-beta.fwsc
+Source0: https://thefirmwarehub.com/fw/lowreyfmv11-1.4.fwsc
 
 %description
 A Lowrey home-organ firmware: the Lowrey, THRIFT and GLITCH organ banks, a Farfisa Compact (after Combo Model F) and a Hammond in an organs mode, SHAPES, a sampled xylophone, a Pocket Piano bank and OMNI, an Omnichord with a strum plate, plus a rhythm unit with built-in beats, a Volca-style drum…
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Wed Dec 30 2026 Yann Collette <ycollette.nospam@free.fr> - 1.3-1.beta
-- update to Wed Dec 30 2026-1
+* Thu Dec 31 2026 Yann Collette <ycollette.nospam@free.fr> - 1.4-1
+- update to Thu Dec 31 2026-1

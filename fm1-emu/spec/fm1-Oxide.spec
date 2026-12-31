@@ -5,7 +5,7 @@
 # Screenshot: fm1-Oxide.webp
 
 Name: fm1-Oxide
-Version: 1.4
+Version: 1.5
 Release: 1%{?dist}
 Summary: Two tape loops that slowly forget what you played. Play 14 instruments, let AUTO compose a phrase or load your own recording. Freeze, reverse or bounce the tapes from the HOME menu, or let Journey and Endless play a slowly changing piece by themselves.
 License: GPL-3.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/oxide-1.4.fwsc
+Source0: https://thefirmwarehub.com/fw/oxide-1.5.fwsc
 
 %description
 Two tape loops that slowly forget what you played. Play 14 instruments, let AUTO compose a phrase or load your own recording. Freeze, reverse or bounce the tapes from the HOME menu, or let Journey and Endless play a slowly changing piece by themselves.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Wed Dec 30 2026 Yann Collette <ycollette.nospam@free.fr> - 1.4-1
-- update to Wed Dec 30 2026-1
+* Thu Dec 31 2026 Yann Collette <ycollette.nospam@free.fr> - 1.5-1
+- update to Thu Dec 31 2026-1
