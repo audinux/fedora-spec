@@ -5,7 +5,7 @@
 # Screenshot: infinite.png
 
 Name: infinite
-Version: 2.5.0
+Version: 2.5.1
 Release: 4%{?dist}
 Summary: Infinite is a node-based audiovisual workstation — real-time GPU video compositing, procedural 3D geometry, modular synths, DSP, and VST3 plugin hosting
 License: MIT
@@ -16,7 +16,7 @@ Vendor:       Audinux
 Distribution: Audinux
 
 # Usage: ./infinite-source.sh <TAG>
-#        ./infinite-source.sh v2.5.0
+#        ./infinite-source.sh v2.5.1
 
 Source0: Infinite.tar.gz
 Source1: https://github.com/n1m21n/Infinite/releases/download/v%{version}/Field_Language_Manual.pdf
@@ -173,6 +173,9 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/%{name}.desktop
 %{_datadir}/infinite/starter-profile/*
 
 %changelog
+* Thu Dec 31 2026 Yann Collette <ycollette.nospam@free.fr> - 2.5.1-4
+- update to 2.5.1-4
+
 * Sun Dec 27 2026 Yann Collette <ycollette.nospam@free.fr> - 2.5.0-4
 - update to 2.5.0-4
 
