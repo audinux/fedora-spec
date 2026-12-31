@@ -8,14 +8,14 @@
 
 # Global variables for github repository
 %global commit0 ebb4b7223e34810aee505bad3977ac9d00d0ccba
-%global gittag0 2.1.4
+%global gittag0 2.2.0
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-VsWorld
-Version: 2.1.4
+Version: 2.2.0
 Release: 2%{?dist}
 Summary: VsWorld plugin for Rack
 License: GPL-2.0-or-later
@@ -62,7 +62,7 @@ BuildRequires: jq
 
 %description
 VsWorld plugin for Rack.
-Dynamic just intonation tuner
+Complex dynamic just intonation tuner
 
 %prep
 %setup -n Rack
@@ -154,5 +154,5 @@ cp -r VsWorld_plugin/dist/VsWorld/* %{buildroot}%{_libexecdir}/Rack2/plugins/VsW
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.1.4-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.2.0-1
 - initial specfile

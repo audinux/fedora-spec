@@ -8,14 +8,14 @@
 
 # Global variables for github repository
 %global commit0 62349ac7ee4fee1c8f914b68972f4588cbb9ff8b
-%global gittag0 2.3.0
+%global gittag0 2.3.2
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-ArhythmeticUnits-Fourier
-Version: 2.3.0
+Version: 2.3.2
 Release: 2%{?dist}
 Summary: ArhythmeticUnits-Fourier plugin for Rack
 License: GPL-2.0-or-later
@@ -154,5 +154,5 @@ cp -r ArhythmeticUnits-Fourier_plugin/dist/ArhythmeticUnits-Fourier/* %{buildroo
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.3.0-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.3.2-1
 - initial specfile

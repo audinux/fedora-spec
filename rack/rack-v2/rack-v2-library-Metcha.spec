@@ -8,14 +8,14 @@
 
 # Global variables for github repository
 %global commit0 58c000daf7c13a05f2a9f50f46dcb935c31fdc69
-%global gittag0 2.0.2
+%global gittag0 2.0.4
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-Metcha
-Version: 2.0.2
+Version: 2.0.4
 Release: 2%{?dist}
 Summary: Metcha plugin for Rack
 License: GPL-2.0-or-later
@@ -62,7 +62,7 @@ BuildRequires: jq
 
 %description
 Metcha plugin for Rack.
-Dual digital wavetable oscillator with display, join modes, chords, percussion, echo, vocoder, wavefolder and presets
+Dual digital wavetable oscillator with display, join modes, chords, percussion, delay and reverb, vocoder, wavefolder and presets
 
 %prep
 %setup -n Rack
@@ -154,5 +154,5 @@ cp -r Metcha_plugin/dist/Metcha/* %{buildroot}%{_libexecdir}/Rack2/plugins/Metch
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.0.2-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.0.4-1
 - initial specfile

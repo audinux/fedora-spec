@@ -8,14 +8,14 @@
 
 # Global variables for github repository
 %global commit0 22afee49eed5a7b2c4fd927939b487fd25aae4fa
-%global gittag0 2.0.2
+%global gittag0 2.0.5
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-FightingPint
-Version: 2.0.2
+Version: 2.0.5
 Release: 2%{?dist}
 Summary: FightingPint plugin for Rack
 License: GPL-2.0-or-later
@@ -154,5 +154,5 @@ cp -r FightingPint_plugin/dist/FightingPint/* %{buildroot}%{_libexecdir}/Rack2/p
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.0.2-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.0.5-1
 - initial specfile

@@ -8,14 +8,14 @@
 
 # Global variables for github repository
 %global commit0 2035563363f52270c6c35a13c2ce8988211fe124
-%global gittag0 2.6.009
+%global gittag0 2.6.010
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-CosineKitty-Sapphire
-Version: 2.6.009
+Version: 2.6.010
 Release: 2%{?dist}
 Summary: CosineKitty-Sapphire plugin for Rack
 License: GPL-2.0-or-later
@@ -154,5 +154,5 @@ cp -r CosineKitty-Sapphire_plugin/dist/CosineKitty-Sapphire/* %{buildroot}%{_lib
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.6.009-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.6.010-1
 - initial specfile

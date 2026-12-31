@@ -8,14 +8,14 @@
 
 # Global variables for github repository
 %global commit0 fa606d668abdccc5598263657ed0b961ddf19bab
-%global gittag0 2.2.1
+%global gittag0 2.4.1
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-KautenjaDSP-RackNES
-Version: 2.2.1
+Version: 2.4.1
 Release: 2%{?dist}
 Summary: KautenjaDSP-RackNES plugin for Rack
 License: GPL-2.0-or-later
@@ -62,7 +62,7 @@ BuildRequires: jq
 
 %description
 KautenjaDSP-RackNES plugin for Rack.
-A Nintendo Entertainment System emulator with CV
+Play nine bundled cartridges or load your own NES ROM. Control both players with keys, buttons and gates, and change game speed with CV.
 
 %prep
 %setup -n Rack
@@ -154,5 +154,5 @@ cp -r KautenjaDSP-RackNES_plugin/dist/KautenjaDSP-RackNES/* %{buildroot}%{_libex
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.2.1-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.4.1-1
 - initial specfile

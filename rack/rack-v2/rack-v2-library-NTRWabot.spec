@@ -8,14 +8,14 @@
 
 # Global variables for github repository
 %global commit0 9dbb67304e711530c927f7ac25359e31b8e55311
-%global gittag0 2.10.0
+%global gittag0 2.12.0
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-NTRWabot
-Version: 2.10.0
+Version: 2.12.0
 Release: 2%{?dist}
 Summary: NTRWabot plugin for Rack
 License: GPL-2.0-or-later
@@ -62,7 +62,7 @@ BuildRequires: jq
 
 %description
 NTRWabot plugin for Rack.
-HTTP bridge that lets Claude AI read and control your VCV Rack patch in real time. Connect it to Claude using the MCP Server + Skill available at https://www.patreon.com/c/nevertrustrobots
+HTTP bridge that lets Claude AI read and control your VCV Rack patch in real time. Connect it to Claude using the MCP Server + Skill available at https://nevertrustrobots.com
 
 %prep
 %setup -n Rack
@@ -154,5 +154,5 @@ cp -r NTRWabot_plugin/dist/NTRWabot/* %{buildroot}%{_libexecdir}/Rack2/plugins/N
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.10.0-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.12.0-1
 - initial specfile

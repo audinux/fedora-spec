@@ -7,15 +7,15 @@
 %define use_static_rtaudio 0
 
 # Global variables for github repository
-%global commit0 2dc98c93d68bcc4ca1d4673f36c3aaeb234932fa
-%global gittag0 2.0.2
+%global commit0 33b39eabff19c21a80a76899ad86be3c32365fd2
+%global gittag0 2.0.4
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-DeadAir
-Version: 2.0.2
+Version: 2.0.4
 Release: 2%{?dist}
 Summary: DeadAir plugin for Rack
 License: GPL-2.0-or-later
@@ -154,5 +154,5 @@ cp -r DeadAir_plugin/dist/DeadAir/* %{buildroot}%{_libexecdir}/Rack2/plugins/Dea
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.0.2-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.0.4-1
 - initial specfile
