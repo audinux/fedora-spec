@@ -8,14 +8,14 @@
 
 # Global variables for github repository
 %global commit0 7401a300a1f673f1ded126ae1efd85b954507c90
-%global gittag0 2.1.3
+%global gittag0 2.1.4
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-Tessera
-Version: 2.1.3
+Version: 2.1.4
 Release: 2%{?dist}
 Summary: Tessera plugin for Rack
 License: GPL-2.0-or-later
@@ -154,5 +154,5 @@ cp -r Tessera_plugin/dist/Tessera/* %{buildroot}%{_libexecdir}/Rack2/plugins/Tes
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.1.3-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.1.4-1
 - initial specfile

@@ -7,15 +7,15 @@
 %define use_static_rtaudio 0
 
 # Global variables for github repository
-%global commit0 473978985e28e2d0d5a9ac7b669f075330966850
-%global gittag0 2.5.1
+%global commit0 791c150f7fc725453d6c3e4c2eec9805c8bba9e9
+%global gittag0 2.8.1
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-ComingInSecond
-Version: 2.5.1
+Version: 2.8.1
 Release: 2%{?dist}
 Summary: ComingInSecond plugin for Rack
 License: GPL-2.0-or-later
@@ -154,5 +154,5 @@ cp -r ComingInSecond_plugin/dist/ComingInSecond/* %{buildroot}%{_libexecdir}/Rac
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.5.1-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.8.1-1
 - initial specfile
