@@ -1,13 +1,13 @@
 # Status: active
 # Tag: Synthesizer
-# Type: Plugin, Standalone, VST, VST3, CLAP
+# Type: Plugin, Standalone, CLAP
 # Category: Audio, Synthesizer, Tool
 
 %global debug_package %{nil}
 
 Name: fm1-emu
 Version: 0.6.1
-Release: 2%{?dist}
+Release: 3%{?dist}
 Summary: Emulator for the M-VAVE FM-1 pocket synth: runs its firmwares unchanged in the browser and natively
 License: MIT
 URL: https://github.com/joakimeriksson/fm1-emu
@@ -40,7 +40,7 @@ Requires: license-%{name}
 The M-VAVE FM-1 is a pocket FM synthesizer, and a small community writes its own firmwares for it:
 drum machines, grooveboxes, ambient generators, a chord harp. This project emulates the FM-1 itself,
 its CPU, screen, keys, knobs and audio, so every one of those firmwares runs unchanged in a browser,
-on a computer or as an instrument plugin in a DAW (AU, VST3). You can try a firmware before you
+on a computer or as an instrument plugin in a DAW (CLAP). You can try a firmware before you
 install it, write one without a synth on the desk, or just play.
 
 %package -n license-%{name}
@@ -49,14 +49,6 @@ License: MIT
 
 %description -n license-%{name}
 License and documentation for %{name}
-
-%package -n vst3-%{name}
-Summary: VST3 version of %{name}
-License: MIT
-Requires: license-%{name}
-
-%description -n vst3-%{name}
-VST3 version of %{name}
 
 %package -n clap-%{name}
 Summary: CLAP version of %{name}
@@ -102,9 +94,6 @@ install -m 755 -d %{buildroot}/%{_bindir}/
 install -m 755 target/release/fm1-emu %{buildroot}/%{_bindir}/
 install -m 755 target/release/fm1-live %{buildroot}/%{_bindir}/
 
-install -m 755 -d %{buildroot}%{_libdir}/vst3/fm1-plugin.vst3/Contents/%{_target}/
-install -m 755 crates/fm1-plugin/target/release/libfm1_plugin.so %{buildroot}%{_libdir}/vst3/fm1-plugin.vst3/Contents/%{_target}/
-
 install -m 755 -d %{buildroot}%{_libdir}/clap/
 install -m 755 crates/fm1-plugin/target/release/libfm1_plugin.so %{buildroot}%{_libdir}/clap/fm1-plugin.clap
 
@@ -115,13 +104,13 @@ install -m 755 crates/fm1-plugin/target/release/libfm1_plugin.so %{buildroot}%{_
 %doc README.md docs/*
 %license LICENSE
 
-%files -n vst3-%{name}
-%{_libdir}/vst3/*
-
 %files -n clap-%{name}
 %{_libdir}/clap/*
 
 %changelog
+* Thu Dec 31 2026 Yann Collette <ycollette.nospam@free.fr> - 0.6.1-3
+- update to 0.6.1-3 - remove vst3
+
 * Mon Dec 21 2026 Yann Collette <ycollette.nospam@free.fr> - 0.6.1-2
 - update to 0.6.1-2
 
