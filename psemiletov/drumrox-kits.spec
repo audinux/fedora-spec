@@ -4,7 +4,7 @@
 # Category: Synthesizer, Sequencer
 
 Name: drumrox-kits
-Version: 7.0.1
+Version: 8.0.0
 Release: 7%{?dist}
 Summary: A set of drumrox drum kits
 License: GPL-3.0-or-later
@@ -295,6 +295,14 @@ Requires: license-%{name}
 %description -n %{name}-RITM
 The RITM drumkit for %{name}
 
+%package -n %{name}-Tabla
+Summary: The Tabla drumkit for %{name}
+License: GPL-3.0-or-later
+Requires: license-%{name}
+
+%description -n %{name}-Tabla
+The Tabla drumkit for %{name}
+
 %prep
 %autosetup -n drum_sklad-%{version}
 
@@ -333,6 +341,7 @@ install -m 755 -d %{buildroot}/%{_datadir}/drumrox-kits/TamilMultiLayered/
 install -m 755 -d %{buildroot}/%{_datadir}/drumrox-kits/Technics_PCM_DP50/
 install -m 755 -d %{buildroot}/%{_datadir}/drumrox-kits/WatfordRhythmGenerator/
 install -m 755 -d %{buildroot}/%{_datadir}/drumrox-kits/Wooden/
+install -m 755 -d %{buildroot}/%{_datadir}/drumrox-kits/Table/
 
 cp -ra Cheetah\ SpecDrum\ Standard/* %{buildroot}/%{_datadir}/drumrox-kits/Cheetah_SpecDrum_Standard/
 cp -ra Cheetah\ SpecDrum\ Latin/* %{buildroot}/%{_datadir}/drumrox-kits/Cheetah_SpecDrum_Latin/
@@ -367,6 +376,7 @@ cp -ra Diskach/* %{buildroot}/%{_datadir}/drumrox-kits/Diskach/
 cp -ra Golden\ Farthing/* %{buildroot}/%{_datadir}/drumrox-kits/GoldenFarthing/
 cp -ra OM\ Kit/* %{buildroot}/%{_datadir}/drumrox-kits/OMKit/
 cp -ra RITM/* %{buildroot}/%{_datadir}/drumrox-kits/RITM/
+cp -ra Tabla/* %{buildroot}/%{_datadir}/drumrox-kits/Tabla/
 
 %files -n license-%{name}
 %doc README.md
@@ -471,7 +481,13 @@ cp -ra RITM/* %{buildroot}/%{_datadir}/drumrox-kits/RITM/
 %files -n %{name}-RITM
 %{_datadir}/drumrox-kits/RITM/*
 
+%files -n %{name}-Tabla
+%{_datadir}/drumrox-kits/Tabla/*
+
 %changelog
+* Fri Jan 01 2027 Yann Collette <ycollette.nospam@free.fr> - 8.0.0-7
+- update to 8.0.0-7
+
 * Mon Nov 30 2026 Yann Collette <ycollette.nospam@free.fr> - 7.0.1-7
 - update to 7.0.1-7
 
