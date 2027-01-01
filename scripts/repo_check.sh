@@ -1099,7 +1099,8 @@ https://github.com/ycollet/ribber
 https://github.com/mackie1985/SKUNK
 https://github.com/matricks/bam
 https://github.com/innermost47/grm-hand-pan
-https://github.com/innermost47/grm-monolith"
+https://github.com/innermost47/grm-monolith
+https://github.com/lolitemaultes/Gridline"
 
 # Missing repositories:
 # https://github.com/smbolton/stretchplayer (source on ycollet)
