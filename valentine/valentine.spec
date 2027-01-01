@@ -4,7 +4,7 @@
 # Category: Effect
 
 Name: valentine
-Version: 1.1.0
+Version: 1.2.0
 Release: 2%{?dist}
 Summary: An open source compressor meant to pump and breathe
 License: GPL-3.0-or-later
@@ -15,7 +15,7 @@ Vendor:       Audinux
 Distribution: Audinux
 
 # To get the sources:
-# ./source-valentine.sh v1.1.0
+# ./source-valentine.sh v1.2.0
 
 Source0: valentine.tar.gz
 Source1: source-valentine.sh
@@ -86,6 +86,9 @@ cp -ra %{__cmake_builddir}/Valentine_artefacts/Standalone/* %{buildroot}%{_bindi
 %{_libdir}/vst3/*
 
 %changelog
+* Fri Jan 01 2027 Yann Collette <ycollette.nospam@free.fr> - 1.2.0-2
+- update to 1.2.0-2
+
 * Thu Dec 31 2026 Yann Collette <ycollette.nospam@free.fr> - 1.1.0-2
 - update to 1.1.0-2
 
