@@ -4,7 +4,7 @@
 # Category: Synthesizer
 
 Name: fm1-OberVave
-Version: 4.0
+Version: 4.1
 Release: 1%{?dist}
 Summary: An 8-voice analog-style poly in the spirit of the classic American polys of 1979-84, now on four tracks: each its own sound, arp and sequence; a mixer with chorus, delay, plate reverb and drive sends, a master with DJ filter and compressor. Tracks start on the bar, patterns keep their sounds.
 License: GPL-3.0
@@ -16,7 +16,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/obervave-4.0.fwsc
+Source0: https://thefirmwarehub.com/fw/obervave-4.1.fwsc
 
 %description
 An 8-voice analog-style poly in the spirit of the classic American polys of 1979-84, now on four tracks: each its own sound, arp and sequence; a mixer with chorus, delay, plate reverb and drive sends, a master with DJ filter and compressor. Tracks start on the bar, patterns keep their sounds.
@@ -33,5 +33,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Wed Dec 30 2026 Yann Collette <ycollette.nospam@free.fr> - 4.0-1
-- update to Wed Dec 30 2026-1
+* Fri Jan 01 2027 Yann Collette <ycollette.nospam@free.fr> - 4.1-1
+- update to Fri Jan 01 2027-1

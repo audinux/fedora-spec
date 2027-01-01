@@ -5,7 +5,7 @@
 # Screenshot: fm1-Rasterbloom.webp
 
 Name: fm1-Rasterbloom
-Version: 1.0
+Version: 1.1
 Release: 1%{?dist}
 Summary: A video synthesizer that makes no sound: the FM-1 sends its picture to a computer as a USB camera. Play 36 picture sources on two layers, throw effects on the black keys, and let a 16-step sequencer hit on the beat, with LFOs, a pattern that grows by itself and eight scenes.
 License: GPL-3.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/rasterbloom-1.0.fwsc
+Source0: https://thefirmwarehub.com/fw/rasterbloom-1.1.fwsc
 
 %description
 A video synthesizer that makes no sound: the FM-1 sends its picture to a computer as a USB camera. Play 36 picture sources on two layers, throw effects on the black keys, and let a 16-step sequencer hit on the beat, with LFOs, a pattern that grows by itself and eight scenes.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Thu Dec 31 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0-1
-- update to Thu Dec 31 2026-1
+* Fri Jan 01 2027 Yann Collette <ycollette.nospam@free.fr> - 1.1-1
+- update to Fri Jan 01 2027-1

@@ -5,9 +5,9 @@
 # Screenshot: fm1-Terykons.webp
 
 Name: fm1-Terykons
-Version: 1.14.0
+Version: 1.16.0
 Release: 1%{?dist}
-Summary: Press PLAY and techno starts: six styles inside, each with a whole song. Hold FX to mute, cut, loop and stop the beat like a tape. Then make your own: eight tracks, Plaits' engines, locks on every step, every track into your DAW over USB. On the screen a Ukrainian coal mine, its heaps growing with…
+Summary: Press PLAY and techno starts: six styles inside, each with a whole song. Hold FX to mute, cut, loop and stop the beat like a tape. Then make your own: eight tracks, Plaits' engines, locks on every step, every track into your DAW over USB. On screen a Ukrainian coal mine; its heaps grow as you play.
 License: GPL-3.0
 URL: https://github.com/gravkode/gravkode-fm1
 ExclusiveArch: x86_64 aarch64
@@ -17,10 +17,10 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/terykons-1.14.0.fwsc
+Source0: https://thefirmwarehub.com/fw/terykons-1.16.0.fwsc
 
 %description
-Press PLAY and techno starts: six styles inside, each with a whole song. Hold FX to mute, cut, loop and stop the beat like a tape. Then make your own: eight tracks, Plaits' engines, locks on every step, every track into your DAW over USB. On the screen a Ukrainian coal mine, its heaps growing with…
+Press PLAY and techno starts: six styles inside, each with a whole song. Hold FX to mute, cut, loop and stop the beat like a tape. Then make your own: eight tracks, Plaits' engines, locks on every step, every track into your DAW over USB. On screen a Ukrainian coal mine; its heaps grow as you play.
 
 %prep
 %setup -T -c -n fm1-%{name}
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Thu Dec 31 2026 Yann Collette <ycollette.nospam@free.fr> - 1.14.0-1
-- update to Thu Dec 31 2026-1
+* Fri Jan 01 2027 Yann Collette <ycollette.nospam@free.fr> - 1.16.0-1
+- update to Fri Jan 01 2027-1

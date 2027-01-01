@@ -5,7 +5,7 @@
 # Screenshot: fm1-Hyperlands.webp
 
 Name: fm1-Hyperlands
-Version: 1.1.5
+Version: 1.1.7
 Release: 1%{?dist}
 Summary: A four-track synth and sequencer for industrial, EBM, darkwave and synthpop. Start from one of 10 genre-inspired patterns, shape 200 sounds and 13 drum kits, add circuit bends, arrange full songs and play them live with mutes, fills and filter sweeps.
 License: GPL-3.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/hyperlands-1.1.5.fwsc
+Source0: https://thefirmwarehub.com/fw/hyperlands-1.1.7.fwsc
 
 %description
 A four-track synth and sequencer for industrial, EBM, darkwave and synthpop. Start from one of 10 genre-inspired patterns, shape 200 sounds and 13 drum kits, add circuit bends, arrange full songs and play them live with mutes, fills and filter sweeps.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Thu Dec 31 2026 Yann Collette <ycollette.nospam@free.fr> - 1.1.5-1
-- update to Thu Dec 31 2026-1
+* Fri Jan 01 2027 Yann Collette <ycollette.nospam@free.fr> - 1.1.7-1
+- update to Fri Jan 01 2027-1

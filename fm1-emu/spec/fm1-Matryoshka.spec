@@ -5,7 +5,7 @@
 # Screenshot: fm1-Matryoshka.webp
 
 Name: fm1-Matryoshka
-Version: 1.47.0
+Version: 1.49.0
 Release: 1%{?dist}
 Summary: A modular synth for the FM-1: 30 factory patches built from nested modules, from classic polysynths to drum machines, each played with four knobs per page, plus a step sequencer with patterns and songs. Build your own patches in the browser editor and send them to the FM-1 over USB.
 License: GPL-3.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/matryoshka-1.47.0.fwsc
+Source0: https://thefirmwarehub.com/fw/matryoshka-1.49.0.fwsc
 
 %description
 A modular synth for the FM-1: 30 factory patches built from nested modules, from classic polysynths to drum machines, each played with four knobs per page, plus a step sequencer with patterns and songs. Build your own patches in the browser editor and send them to the FM-1 over USB.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Thu Dec 31 2026 Yann Collette <ycollette.nospam@free.fr> - 1.47.0-1
-- update to Thu Dec 31 2026-1
+* Fri Jan 01 2027 Yann Collette <ycollette.nospam@free.fr> - 1.49.0-1
+- update to Fri Jan 01 2027-1

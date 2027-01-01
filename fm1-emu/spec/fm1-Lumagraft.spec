@@ -5,7 +5,7 @@
 # Screenshot: fm1-Lumagraft.webp
 
 Name: fm1-Lumagraft
-Version: 1.0
+Version: 1.0.1
 Release: 1%{?dist}
 Summary: A video synthesizer: no sound, only pictures. You build a picture live from a chain of small nodes, strongly influenced by hydra, and play it with the knobs, lists of steps, LFOs, trigger keys and effects. The picture goes to a computer as a USB camera.
 License: GPL-3.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/lumagraft-1.0.fwsc
+Source0: https://thefirmwarehub.com/fw/lumagraft-1.0.1.fwsc
 
 %description
 A video synthesizer: no sound, only pictures. You build a picture live from a chain of small nodes, strongly influenced by hydra, and play it with the knobs, lists of steps, LFOs, trigger keys and effects. The picture goes to a computer as a USB camera.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Thu Dec 31 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0-1
-- update to Thu Dec 31 2026-1
+* Fri Jan 01 2027 Yann Collette <ycollette.nospam@free.fr> - 1.0.1-1
+- update to Fri Jan 01 2027-1

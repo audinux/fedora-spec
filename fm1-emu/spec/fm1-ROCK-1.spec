@@ -5,9 +5,9 @@
 # Screenshot: fm1-ROCK-1.webp
 
 Name: fm1-ROCK-1
-Version: 1.0.3
+Version: 1.0.5
 Release: 1%{?dist}
-Summary: Play guitar with a virtual rock band. Generate full songs. Export MIDI files. Choose from 22 rock styles and follow the full-screen guitar guide on your FM-1. Green targets show where to land as the chord changes. Download multitrack MIDI and print chord sheets with PC Song Manager. Press SEL +…
+Summary: Play guitar with a virtual rock band. Generate full songs. Export MIDI files. Choose from 22 rock styles and follow the chords and solo guide on your FM-1. Download multitrack MIDI and print chord sheets with PC Song Manager. Press SEL + PLAY for a rock jukebox with Smart DJ.
 License: GPL-3.0
 URL: https://github.com/youlsaion/ROCK-1
 ExclusiveArch: x86_64 aarch64
@@ -17,10 +17,10 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/rock1-1.0.3.fwsc
+Source0: https://thefirmwarehub.com/fw/rock1-1.0.5.fwsc
 
 %description
-Play guitar with a virtual rock band. Generate full songs. Export MIDI files. Choose from 22 rock styles and follow the full-screen guitar guide on your FM-1. Green targets show where to land as the chord changes. Download multitrack MIDI and print chord sheets with PC Song Manager. Press SEL +…
+Play guitar with a virtual rock band. Generate full songs. Export MIDI files. Choose from 22 rock styles and follow the chords and solo guide on your FM-1. Download multitrack MIDI and print chord sheets with PC Song Manager. Press SEL + PLAY for a rock jukebox with Smart DJ.
 
 %prep
 %setup -T -c -n fm1-%{name}
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Thu Dec 31 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0.3-1
-- update to Thu Dec 31 2026-1
+* Fri Jan 01 2027 Yann Collette <ycollette.nospam@free.fr> - 1.0.5-1
+- update to Fri Jan 01 2027-1

@@ -5,7 +5,7 @@
 # Screenshot: fm1-Gravitone_Prism.webp
 
 Name: fm1-Gravitone_Prism
-Version: 1.0.2
+Version: 1.0.3
 Release: 1%{?dist}
 Summary: Gravitone Prism is an original six-voice polyphonic synth. Three oscillators per voice, frequency and cross-modulation, a ten-slot modulation matrix, spatial and distortion effects, chord strum and arpeggiator. Open the cheat sheet for the Factory Patch Installer.
 License: GPL-3.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/gravitoneprism-1.0.2.fwsc
+Source0: https://thefirmwarehub.com/fw/gravitoneprism-1.0.3.fwsc
 
 %description
 Gravitone Prism is an original six-voice polyphonic synth. Three oscillators per voice, frequency and cross-modulation, a ten-slot modulation matrix, spatial and distortion effects, chord strum and arpeggiator. Open the cheat sheet for the Factory Patch Installer.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Thu Dec 31 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0.2-1
-- update to Thu Dec 31 2026-1
+* Fri Jan 01 2027 Yann Collette <ycollette.nospam@free.fr> - 1.0.3-1
+- update to Fri Jan 01 2027-1

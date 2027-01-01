@@ -5,7 +5,7 @@
 # Screenshot: fm1-DUELL.webp
 
 Name: fm1-DUELL
-Version: 1.7.2
+Version: 1.7.3
 Release: 1%{?dist}
 Summary: Two synths at once on your FM-1: layer them, split the keys, or put one in each ear. Load DUELLGANGER and play 128 sounds inspired by famous synths and records. Then turn MORPH and hear each one become something else.
 License: GPL-3.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/duell-1.7.2.fwsc
+Source0: https://thefirmwarehub.com/fw/duell-1.7.3.fwsc
 
 %description
 Two synths at once on your FM-1: layer them, split the keys, or put one in each ear. Load DUELLGANGER and play 128 sounds inspired by famous synths and records. Then turn MORPH and hear each one become something else.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Thu Dec 31 2026 Yann Collette <ycollette.nospam@free.fr> - 1.7.2-1
-- update to Thu Dec 31 2026-1
+* Fri Jan 01 2027 Yann Collette <ycollette.nospam@free.fr> - 1.7.3-1
+- update to Fri Jan 01 2027-1

@@ -2,10 +2,9 @@
 # Tag: Firmware, Groove
 # Type: FM1
 # Category: Synthesizer
-# Screenshot: fm1-CUMBIA.webp
 
 Name: fm1-CUMBIA
-Version: 1.2.2
+Version: 1.2.3
 Release: 1%{?dist}
 Summary: A cumbia generator in the Monterrey Colombian tradition: roll the die for a new song with accordion, bass, guacharaca and congas, throw in sonidero shouts with echo, and slow it all down like a cumbia rebajada. Tribute to Celso Piña and Sonido Dueñez.
 License: GPL-3.0
@@ -17,7 +16,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/cumbia-1.2.2.fwsc
+Source0: https://thefirmwarehub.com/fw/cumbia-1.2.3.fwsc
 
 %description
 A cumbia generator in the Monterrey Colombian tradition: roll the die for a new song with accordion, bass, guacharaca and congas, throw in sonidero shouts with echo, and slow it all down like a cumbia rebajada. Tribute to Celso Piña and Sonido Dueñez.
@@ -34,5 +33,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Wed Dec 30 2026 Yann Collette <ycollette.nospam@free.fr> - 1.2.2-1
-- update to Wed Dec 30 2026-1
+* Fri Jan 01 2027 Yann Collette <ycollette.nospam@free.fr> - 1.2.3-1
+- update to Fri Jan 01 2027-1
