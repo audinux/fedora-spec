@@ -110,6 +110,7 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/io.github.dguedry.Sta
 %{_datadir}/stagerig/phrases/Licks/*
 %{_datadir}/stagerig/notation/*
 %{_udevrulesdir}/70-stagerig-komplete-kontrol.rules
+%{_udevrulesdir}/70-stagerig-processor-awake.rules
 %{_mandir}/man1/*
 
 %changelog
