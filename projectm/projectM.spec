@@ -5,7 +5,7 @@
 
 Name: projectM-mao
 Version: 4.1.8
-Release: 15%{?dist}
+Release: 16%{?dist}
 Summary: The libraries for the projectM music visualization plugin
 License: LGPL-2.1-or-later
 URL: https://github.com/projectM-visualizer/projectm
@@ -207,32 +207,37 @@ Categories=AudioVideo;Audio;
 Terminal=false
 EOF
 
-desktop-file-install --dir=%{buildroot}%{_datadir}/applications projectM-mao-jack.desktop
-desktop-file-install --dir=%{buildroot}%{_datadir}/applications projectM-mao-pulse.desktop
-desktop-file-install --dir=%{buildroot}%{_datadir}/applications projectM-mao-sdl.desktop
-desktop-file-install --dir=%{buildroot}%{_datadir}/applications projectM-mao-alsa.desktop
+desktop-file-install --dir=%{buildroot}/%{_datadir}/applications projectM-mao-jack.desktop
+desktop-file-install --dir=%{buildroot}/%{_datadir}/applications projectM-mao-pulse.desktop
+desktop-file-install --dir=%{buildroot}/%{_datadir}/applications projectM-mao-sdl.desktop
+desktop-file-install --dir=%{buildroot}/%{_datadir}/applications projectM-mao-alsa.desktop
 
-install -m 755 -d %{buildroot}%{_datadir}/projectM-mao/presets/
-find . -name "*.milk" -exec cp {} %{buildroot}%{_datadir}/projectM-mao/presets/ \;
-find %{buildroot}%{_datadir}/projectM-mao/presets/ -name "*.milk" -exec chmod a-x {} \;
+install -m 755 -d %{buildroot}/%{_datadir}/projectM-mao/presets/
+find . -name "*.milk" -exec cp {} %{buildroot}/%{_datadir}/projectM-mao/presets/ \;
+find %{buildroot}/%{_datadir}/projectM-mao/presets/ -name "*.milk" -exec chmod a-x {} \;
 
 # fix config.inp path and font path
-cp %{SOURCE2} %{buildroot}%{_datadir}/projectM-mao/
+cp %{SOURCE2} %{buildroot}/%{_datadir}/projectM-mao/
 
 # Install some documentations for Milkdrop
-install -m 755 -d %{buildroot}%{_datadir}/projectM-mao/doc/
-cp %{SOURCE1} %{buildroot}%{_datadir}/projectM-mao/doc/
-cp %{SOURCE3} %{buildroot}%{_datadir}/projectM-mao/doc/
-cp %{SOURCE4} %{buildroot}%{_datadir}/projectM-mao/doc/
+install -m 755 -d %{buildroot}/%{_datadir}/projectM-mao/doc/
+cp %{SOURCE1} %{buildroot}/%{_datadir}/projectM-mao/doc/
+cp %{SOURCE3} %{buildroot}/%{_datadir}/projectM-mao/doc/
+cp %{SOURCE4} %{buildroot}/%{_datadir}/projectM-mao/doc/
+
+# Install the pkgconfig files
+install -m 755 -d %{buildroot}/%{_libdir}/pkgconfig/
+install -m 644 %{__cmake_builddir}/src/libprojectM/projectM-4.pc %{buildroot}/%{_libdir}/pkgconfig/
+install -m 644 %{__cmake_builddir}/src/libprojectM/projectM-4-debug.pc %{buildroot}/%{_libdir}/pkgconfig/
 
 # Remove rpath
-chrpath --delete %{buildroot}%{_bindir}/projectM-mao-sdl
+chrpath --delete %{buildroot}/%{_bindir}/projectM-mao-sdl
 
 %check
-desktop-file-validate %{buildroot}%{_datadir}/applications/projectM-mao-jack.desktop
-desktop-file-validate %{buildroot}%{_datadir}/applications/projectM-mao-pulse.desktop
-desktop-file-validate %{buildroot}%{_datadir}/applications/projectM-mao-sdl.desktop
-desktop-file-validate %{buildroot}%{_datadir}/applications/projectM-mao-alsa.desktop
+desktop-file-validate %{buildroot}/%{_datadir}/applications/projectM-mao-jack.desktop
+desktop-file-validate %{buildroot}/%{_datadir}/applications/projectM-mao-pulse.desktop
+desktop-file-validate %{buildroot}/%{_datadir}/applications/projectM-mao-sdl.desktop
+desktop-file-validate %{buildroot}/%{_datadir}/applications/projectM-mao-alsa.desktop
 
 %files
 %doc README.md
@@ -246,6 +251,7 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/projectM-mao-alsa.des
 %{_includedir}/*
 %{_libdir}/libproject*.so
 %{_libdir}/cmake/*
+%{_libdir}/pkgconfig/*
 
 %files -n projectM-mao-jack
 %{_bindir}/projectM-mao-jack
@@ -267,6 +273,9 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/projectM-mao-alsa.des
 %{_datadir}/projectM-mao/doc/*
 
 %changelog
+* Sat Jan 02 2027 Yann Collette <ycollette.nospam@free.fr> - 4.1.8-16
+- update to 4.1.8-16 - install pkgconfig files
+
 * Tue Oct 06 2026 Yann Collette <ycollette.nospam@free.fr> - 4.1.8-13
 - update to 4.1.8-13
 
