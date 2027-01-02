@@ -8,7 +8,7 @@ Name: fm1-Porchlight
 Version: 0.7.0
 Release: 1%{?dist}
 Summary: An emo band in your hand. Porchlight turns the M-VAVE FM-1 into a Midwest emo groovebox, with two guitars, bass, drums, trumpet and more. Explore 25 presets, 100 arrangements and 256 variation settings. Play, tweak and build your own songs, or plug in your guitar and take the lead.
-License: MIT
+License: GPL-3.0-only
 URL: https://github.com/andreashxc/porchlight
 ExclusiveArch: x86_64 aarch64
 
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Wed Dec 30 2026 Yann Collette <ycollette.nospam@free.fr> - 0.7.0-1
-- update to Wed Dec 30 2026-1
+* Sat Jan 02 2027 Yann Collette <ycollette.nospam@free.fr> - 0.7.0-1
+- update to Sat Jan 02 2027-1
