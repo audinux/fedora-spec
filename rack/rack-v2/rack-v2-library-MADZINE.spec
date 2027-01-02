@@ -8,14 +8,14 @@
 
 # Global variables for github repository
 %global commit0 63659c591ec92be7e9bfeb99d91d080addaabdcf
-%global gittag0 2.9.0
+%global gittag0 2.9.1
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-MADZINE
-Version: 2.9.0
+Version: 2.9.1
 Release: 2%{?dist}
 Summary: MADZINE plugin for Rack
 License: GPL-2.0-or-later
@@ -158,5 +158,5 @@ cp -r MADZINE_plugin/dist/MADZINE/* %{buildroot}%{_libexecdir}/Rack2/plugins/MAD
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.9.0-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.9.1-1
 - initial specfile

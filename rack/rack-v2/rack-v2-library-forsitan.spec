@@ -8,14 +8,14 @@
 
 # Global variables for github repository
 %global commit0 fb505602eaa9213f627e8b10673642bfd715211e
-%global gittag0 2.17.4
+%global gittag0 2.18.0
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # Disable production of debug package.
 %global debug_package %{nil}
 
 Name: rack-v2-forsitan
-Version: 2.17.4
+Version: 2.18.0
 Release: 2%{?dist}
 Summary: forsitan plugin for Rack
 License: GPL-2.0-or-later
@@ -154,5 +154,5 @@ cp -r forsitan_plugin/dist/forsitan/* %{buildroot}%{_libexecdir}/Rack2/plugins/f
 %{_libexecdir}/*
 
 %changelog
-* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.17.4-1
+* Tue Nov 30 2021 Yann Collette <ycollette.nospam@free.fr> - 2.18.0-1
 - initial specfile
