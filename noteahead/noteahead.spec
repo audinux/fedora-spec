@@ -4,7 +4,7 @@
 # Category: DAW, MIDI
 
 Name: noteahead
-Version: 14.2.1
+Version: 14.2.2
 Release: 1%{?dist}
 Summary: A simple MIDI tracker and sequencer
 License: GPL-2.0-or-later
@@ -73,6 +73,9 @@ appstream-util validate-relax --nonet %{buildroot}/%{_datadir}/metainfo/noteahea
 %{_datadir}/mime/packages/noteahead.xml
 
 %changelog
+* Sat Jan 02 2027 Yann Collette <ycollette.nospam@free.fr> - 14.2.2-1
+- update to 14.2.2-1
+
 * Thu Dec 31 2026 Yann Collette <ycollette.nospam@free.fr> - 14.2.1-1
 - update to 14.2.1-1
 
