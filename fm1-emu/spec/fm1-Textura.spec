@@ -5,7 +5,7 @@
 # Screenshot: fm1-Textura.webp
 
 Name: fm1-Textura
-Version: 0.3.9
+Version: 0.3.10
 Release: 1%{?dist}
 Summary: A field-recording synthesizer for ambient music: rain, streams, fire, sand and stones, ice, wood, wind, thunder, insects and birds, computed live from physical models, no samples. Four lanes play at once, then a compressor, drive, filter, grain delay and reverb shape them.
 License: GPL-3.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/textura-0.3.9.fwsc
+Source0: https://thefirmwarehub.com/fw/textura-0.3.10.fwsc
 
 %description
 A field-recording synthesizer for ambient music: rain, streams, fire, sand and stones, ice, wood, wind, thunder, insects and birds, computed live from physical models, no samples. Four lanes play at once, then a compressor, drive, filter, grain delay and reverb shape them.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Wed Dec 30 2026 Yann Collette <ycollette.nospam@free.fr> - 0.3.9-1
-- update to Wed Dec 30 2026-1
+* Sat Jan 02 2027 Yann Collette <ycollette.nospam@free.fr> - 0.3.10-1
+- update to Sat Jan 02 2027-1

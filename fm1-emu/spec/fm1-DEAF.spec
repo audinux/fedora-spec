@@ -6,7 +6,7 @@
 
 Name: fm1-DEAF
 Version: 1.0
-Release: 1.beta2%{?dist}
+Release: 1.beta3%{?dist}
 Summary: Hip-hop chord firmware, built on Felucca. CoralFlower-style chord mode on the home screen, every Felucca synth and sound, hip-hop drum kits, and a BUNKER zombie interface that moves to the beat. Beta.
 License: GPL-3.0
 URL: https://github.com/gilhorevai/DEAF
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/deaf-1.0-beta2.fwsc
+Source0: https://thefirmwarehub.com/fw/deaf-1.0-beta3.fwsc
 
 %description
 Hip-hop chord firmware, built on Felucca. CoralFlower-style chord mode on the home screen, every Felucca synth and sound, hip-hop drum kits, and a BUNKER zombie interface that moves to the beat. Beta.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Wed Dec 30 2026 Yann Collette <ycollette.nospam@free.fr> - 1.0-1.beta2
-- update to Wed Dec 30 2026-1
+* Sat Jan 02 2027 Yann Collette <ycollette.nospam@free.fr> - 1.0-1.beta3
+- update to Sat Jan 02 2027-1

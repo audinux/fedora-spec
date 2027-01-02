@@ -5,7 +5,7 @@
 # Screenshot: fm1-Overfall_FM.webp
 
 Name: fm1-Overfall_FM
-Version: 0.7.8
+Version: 1.0.1
 Release: 1%{?dist}
 Summary: A live groovebox for the FM-1, a smaller Overfall: build a groove track by track, the composer writes each part when you ask, edit steps live on the keys, save patterns and chain them into a song. Overfall's sounds, kits and styles, on Felucca.
 License: GPL-3.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/overfallfm-0.7.8.fwsc
+Source0: https://thefirmwarehub.com/fw/overfallfm-1.0.1.fwsc
 
 %description
 A live groovebox for the FM-1, a smaller Overfall: build a groove track by track, the composer writes each part when you ask, edit steps live on the keys, save patterns and chain them into a song. Overfall's sounds, kits and styles, on Felucca.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Wed Dec 30 2026 Yann Collette <ycollette.nospam@free.fr> - 0.7.8-1
-- update to Wed Dec 30 2026-1
+* Sat Jan 02 2027 Yann Collette <ycollette.nospam@free.fr> - 1.0.1-1
+- update to Sat Jan 02 2027-1

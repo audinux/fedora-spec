@@ -2,12 +2,12 @@
 # Tag: Firmware, Groove
 # Type: FM1
 # Category: Synthesizer
-# Screenshot: fm1-PERF-1.webp
+# Screenshot: fm1-PERF-1.png
 
 Name: fm1-PERF-1
-Version: 1.1.0
+Version: 2.0.0
 Release: 1%{?dist}
-Summary: A groovebox that plays itself while you steer it: 22 genres and 220 pieces that play like tracks, with builds, breakdowns and fills. Pad, bass, 303-style acid and DX7 pluck voices, 21 drum kits plus your own samples, an auto-DJ, effects on the keys, chords from a MIDI keyboard and a web studio…
+Summary: Press PLAY and PERF-1 writes a whole song. Ride the acid filter, trigger a breakdown and call the drop. Keep a favourite take or play a new one. Choose from 230 pieces across 23 genres and let Mix Set blend them into a live set.
 License: GPL-3.0
 URL: https://github.com/deamonSLINKY/PERF-1
 ExclusiveArch: x86_64 aarch64
@@ -17,10 +17,10 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/perf1-1.1.0.fwsc
+Source0: https://thefirmwarehub.com/fw/perf1-2.0.0.fwsc
 
 %description
-A groovebox that plays itself while you steer it: 22 genres and 220 pieces that play like tracks, with builds, breakdowns and fills. Pad, bass, 303-style acid and DX7 pluck voices, 21 drum kits plus your own samples, an auto-DJ, effects on the keys, chords from a MIDI keyboard and a web studio…
+Press PLAY and PERF-1 writes a whole song. Ride the acid filter, trigger a breakdown and call the drop. Keep a favourite take or play a new one. Choose from 230 pieces across 23 genres and let Mix Set blend them into a live set.
 
 %prep
 %setup -T -c -n fm1-%{name}
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Wed Dec 30 2026 Yann Collette <ycollette.nospam@free.fr> - 1.1.0-1
-- update to Wed Dec 30 2026-1
+* Sat Jan 02 2027 Yann Collette <ycollette.nospam@free.fr> - 2.0.0-1
+- update to Sat Jan 02 2027-1

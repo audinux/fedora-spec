@@ -5,7 +5,7 @@
 # Screenshot: fm1-kidfm.webp
 
 Name: fm1-kidfm
-Version: 1.1.0
+Version: 1.3.0
 Release: 1%{?dist}
 Summary: A groovebox a child can use, built on SLOOP: four tracks on four buttons, loops recorded by ear, keys locked to a scale, MAGIC patterns, a step grid, hold-a-key JAM effects, and KEEP, which turns what was just played into the loop. The full SLOOP stays behind a grown-up lock.
 License: GPL-3.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/kidfm-1.1.0.fwsc
+Source0: https://thefirmwarehub.com/fw/kidfm-1.3.0.fwsc
 
 %description
 A groovebox a child can use, built on SLOOP: four tracks on four buttons, loops recorded by ear, keys locked to a scale, MAGIC patterns, a step grid, hold-a-key JAM effects, and KEEP, which turns what was just played into the loop. The full SLOOP stays behind a grown-up lock.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Fri Jan 01 2027 Yann Collette <ycollette.nospam@free.fr> - 1.1.0-1
-- update to Fri Jan 01 2027-1
+* Sat Jan 02 2027 Yann Collette <ycollette.nospam@free.fr> - 1.3.0-1
+- update to Sat Jan 02 2027-1

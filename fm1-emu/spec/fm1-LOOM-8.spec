@@ -5,7 +5,7 @@
 # Screenshot: fm1-LOOM-8.webp
 
 Name: fm1-LOOM-8
-Version: 0.47
+Version: 0.48
 Release: 1%{?dist}
 Summary: A pocket groovebox inspired by the OP-XY: eight tracks on nine synths, three sample engines, a drum kit of eleven sounds, or MIDI out. A sequencer of up to 256 steps with tricks and locks, weave, a conductor for chords, throws, scenes and a song, and your own samples from the browser.
 License: MPL-2.0
@@ -17,7 +17,7 @@ Distribution: Audinux
 
 BuildArch: noarch
 
-Source0: https://thefirmwarehub.com/fw/loom-0.47.fwsc
+Source0: https://thefirmwarehub.com/fw/loom-0.48.fwsc
 
 %description
 A pocket groovebox inspired by the OP-XY: eight tracks on nine synths, three sample engines, a drum kit of eleven sounds, or MIDI out. A sequencer of up to 256 steps with tricks and locks, weave, a conductor for chords, throws, scenes and a song, and your own samples from the browser.
@@ -34,5 +34,5 @@ install -m644 %{SOURCE0} %{buildroot}/%{_datadir}/fm1-firmware/
 %{_datadir}/fm1-firmware/*
 
 %changelog
-* Fri Jan 01 2027 Yann Collette <ycollette.nospam@free.fr> - 0.47-1
-- update to Fri Jan 01 2027-1
+* Sat Jan 02 2027 Yann Collette <ycollette.nospam@free.fr> - 0.48-1
+- update to Sat Jan 02 2027-1
