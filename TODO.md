@@ -568,6 +568,8 @@
 | Gridline                                 | https://github.com/lolitemaultes/Gridline                                                                                                                   |
 | cantus-daw                               | https://github.com/luis314159/cantus-daw                                                                                                                    |
 | feathers                                 | https://github.com/owlet-labs/feathers                                                                                                                      |
+| OpenDrop-VJ                              | https://github.com/kushiemoon-dev/OpenDrop-VJ                                                                                                               |
+| lactea                                   | https://github.com/M0Rf30/lactea                                                                                                                            |
 
 Check the following URL:
 - https://github.com/jmantra/LogicalArdour
