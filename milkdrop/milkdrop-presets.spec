@@ -24,6 +24,8 @@ Source6: http://ycollette.free.fr/Milkdrop/milkdrop-vlc-presets.zip
 Source7: http://spiegelmc.com.s3.amazonaws.com/pub/projectm_presets.zip
 Source8: http://ycollette.free.fr/Milkdrop/CreamOfTheCrop_20200216.zip
 
+# Add https://github.com/projectM-visualizer/presets-cream-of-the-crop
+
 BuildArch: noarch
 
 BuildRequires: p7zip
