@@ -1100,7 +1100,8 @@ https://github.com/mackie1985/SKUNK
 https://github.com/matricks/bam
 https://github.com/innermost47/grm-hand-pan
 https://github.com/innermost47/grm-monolith
-https://github.com/lolitemaultes/Gridline"
+https://github.com/lolitemaultes/Gridline
+https://github.com/M0Rf30/lactea"
 
 # Missing repositories:
 # https://github.com/smbolton/stretchplayer (source on ycollet)
