@@ -341,7 +341,7 @@ install -m 755 -d %{buildroot}/%{_datadir}/drumrox-kits/TamilMultiLayered/
 install -m 755 -d %{buildroot}/%{_datadir}/drumrox-kits/Technics_PCM_DP50/
 install -m 755 -d %{buildroot}/%{_datadir}/drumrox-kits/WatfordRhythmGenerator/
 install -m 755 -d %{buildroot}/%{_datadir}/drumrox-kits/Wooden/
-install -m 755 -d %{buildroot}/%{_datadir}/drumrox-kits/Table/
+install -m 755 -d %{buildroot}/%{_datadir}/drumrox-kits/Tabla/
 
 cp -ra Cheetah\ SpecDrum\ Standard/* %{buildroot}/%{_datadir}/drumrox-kits/Cheetah_SpecDrum_Standard/
 cp -ra Cheetah\ SpecDrum\ Latin/* %{buildroot}/%{_datadir}/drumrox-kits/Cheetah_SpecDrum_Latin/
