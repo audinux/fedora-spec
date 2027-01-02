@@ -26,6 +26,7 @@ BuildRequires: alsa-lib-devel
 BuildRequires: rubberband-devel
 BuildRequires: xcb-util-keysyms-devel
 BuildRequires: libXcursor-devel
+BuildRequires: desktop-file-utils
 
 %description
 A free, open source music workstation built around the grid.
@@ -44,10 +45,46 @@ written from scratch in C++17 and built to run everywhere.
 
 %cmake_install
 
+desktop-file-install                         \
+  --delete-original                          \
+  --dir=%{buildroot}/%{_datadir}/applications \
+  %{buildroot}/%{_datadir}/applications/%{name}.desktop
+
+%check
+desktop-file-validate %{buildroot}/%{_datadir}/applications/%{name}.desktop
+
 %files
 %doc README.md CHANGELOG.md
 %license LICENSE
 %{_bindir}/*
+%{_datadir}/
+%{_datadir}/applications/gridline.desktop
+%{_datadir}/gridline/assets/brand/*
+%{_datadir}/gridline/assets/demo/*
+%{_datadir}/gridline/assets/fonts/*
+%{_datadir}/gridline/assets/help/*
+%{_datadir}/gridline/assets/hrir/*
+%{_datadir}/gridline/assets/i18n/*
+%{_datadir}/gridline/assets/icons/*
+%{_datadir}/gridline/assets/linux/*
+%{_datadir}/gridline/assets/midi/*
+%{_datadir}/gridline/assets/scripts/*
+%{_datadir}/gridline/assets/sounds/*
+%{_datadir}/gridline/assets/templates/*
+%{_datadir}/gridline/assets/wordmarks/*
+%{_datadir}/gridline/licences/*
+%{_datadir}/icons/hicolor/128x128/apps/gridline.png
+%{_datadir}/icons/hicolor/16x16/apps/gridline.png
+%{_datadir}/icons/hicolor/24x24/apps/gridline.png
+%{_datadir}/icons/hicolor/256x256/apps/gridline.png
+%{_datadir}/icons/hicolor/32x32/apps/gridline.png
+%{_datadir}/icons/hicolor/48x48/apps/gridline.png
+%{_datadir}/icons/hicolor/512x512/apps/gridline.png
+%{_datadir}/icons/hicolor/64x64/apps/gridline.png
+%{_datadir}/icons/hicolor/96x96/apps/gridline.png
+%{_datadir}/icons/hicolor/scalable/apps/gridline.svg
+%{_datadir}/metainfo/com.lolitemaultes.Gridline.metainfo.xml
+%{_datadir}/mime/packages/gridline.xml
 
 %changelog
 * Fri Jan 01 2027 Yann Collette <ycollette.nospam@free.fr> - 0.8.0-1
