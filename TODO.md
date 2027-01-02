@@ -565,7 +565,6 @@
 | HippoPlayer                              | https://github.com/HippoPlayer/HippoPlayer                                                                                                                  |
 | rtpmidid                                 | https://github.com/davidmoreno/rtpmidid                                                                                                                     |
 | altar                                    | https://github.com/iamlamprey/altar                                                                                                                         |
-| Gridline                                 | https://github.com/lolitemaultes/Gridline                                                                                                                   |
 | cantus-daw                               | https://github.com/luis314159/cantus-daw                                                                                                                    |
 | feathers                                 | https://github.com/owlet-labs/feathers                                                                                                                      |
 | OpenDrop-VJ                              | https://github.com/kushiemoon-dev/OpenDrop-VJ                                                                                                               |
